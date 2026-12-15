@@ -237,7 +237,7 @@ FOOTER = '''<footer class="pie">
     <a href="../herramientas/kana.html">Kana</a>
     <a href="../gramatica/index.html">Para profes y curiosos</a>
   </nav>
-  <p>日本語 — Japonés para Todos · Voz: VOICEVOX:No.7</p>
+  <p>日本語 — Japonés para Todos · Voz sintética: Amazon Polly (Kazuha)</p>
 </footer>'''
 
 

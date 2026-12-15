@@ -1,4 +1,4 @@
-// Tabla de kana: reproduce el audio (VOICEVOX:No.7); si falta, usa la voz del navegador.
+// Tabla de kana: reproduce el audio (Amazon Polly, voz Kazuha); si falta, usa la voz del navegador.
 (function () {
   var actual = null;
   function hablar(texto) {

@@ -1,5 +1,5 @@
 // practica.js — «Ponte a prueba»: escuchar una frase y elegir su significado.
-// Sin notas guardadas. Usa el mismo audio (VOICEVOX:No.7) y, si falta, la voz del navegador.
+// Sin notas guardadas. Usa el mismo audio (Amazon Polly, voz Kazuha) y, si falta, la voz del navegador.
 (function () {
   var datosEl = document.getElementById('p-datos');
   if (!datosEl) return;
