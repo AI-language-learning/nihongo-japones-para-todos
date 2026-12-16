@@ -21,7 +21,7 @@
 | 否定形容詞「ない」 | negativo（adjetivo negativo） | — | partícula negativa |
 | 意志詞「う・よう」 | volitivo | — | — |
 | 仮定詞「ば」 | supositivo | — | — |
-| 後置詞 | posposición | — | partícula, partícula de caso |
+| 後置詞 | posposición | — | partícula, partícula de caso ／ 2026-12-16 決定：多くの教科書は partícula を使うが、本サイトの学習者向け本文では採用しない。DS-COMP-01 で「Muchos libros las llaman «partículas»; en este sitio no usamos ese término.」と明記した。語の表の「clase」欄も posposición にした |
 | 補語 | complemento | — | sujeto, objeto directo / indirecto |
 | 主格補語（〜が） | complemento nominativo | — | sujeto |
 | 文末表現 | expresiones finales | — | partícula final |
@@ -49,8 +49,9 @@
 | ます **【未決】** | 用語表は honorativo。基礎文書と文法リファレンスは marcador de cortesía |
 | 名詞 **【未決】** | 用語表は nominal（N）。文法リファレンスに nombre、レッスンとデータベースに sustantivo |
 | は **【決定 2026-11-12】** | 学習者向けは tópico に統一。tema は使わない |
-| が の説明 **【決定 2026-11-12】** | 学習者向けは「información nueva（新しい情報）」で説明する。文法ガイドは「述語が指す要素」「同定」のまま。両者を行き来できるようにする |
-| 文体 **【未決】** | 文法リファレンスは estilo ordinario / estilo cortés。データベースは forma llana、registro llano、informal |
+| が の説明 **【改訂 2026-12-16】** | 学習者向けも文法ガイドと同じく「complemento nominativo（主格補語）」で説明する（COMP-02 で初出時に定義）。2026-11-12 の「información nueva」方式は廃止。は は tópico。ガイドの「foco・同定」の扱いは検討中（直し方の案あり） |
+| 既知・未知 | 2026-12-16 決定：は・が の説明に「既知／未知（conocido／desconocido）」「新／旧」の対立は使わない。理由：「何について話すか」は、聞き手が「その何が何を指すか」を分かっていること（話者と聞き手の共通理解）を前提とする。その何が実際どういうものかを知らなくてもよく、「今、何について話しているか」が分かっていれば足りる。既知／未知で語ると学習者に分かりにくくなる |
+| 文体（学習者向け本文） | 2026-12-16 決定：forma básica（基本形・普通形）／ forma cortés（です・ます）。「tono llano」「forma llana」「registro llano」は使わない。ます の呼び方は未決 |
 | 直訳（lit.）**【未決】** | 修正メモの方針は日本語の語順のまま示す形：«En cuanto a ella, la cabeza, buena» |
 
 ## 4. 説明の方針（確定）
@@ -99,7 +100,7 @@
 | 表の例文訳 | 三人称単数に統一 |
 | 引用符 | スペイン語本文は « »、日本語は「 」 |
 | 配色 | 白地、柿色（強調と音声ボタン）、青緑、黄。黒背景は使わない |
-| 説明文中の日本語 | 2026-11-16 決定：説明文（lead・descubrimiento・sistematización・nota）の中の日本語語句は、常にローマ字。文字表示の切り替え（かな・漢字）には従わせない。単元8〜10の見直し時（2027年3月まで）に再検討する。協力者の指摘による |
+| 説明文中の日本語 | 2026-11-16 決定：説明文（lead・descubrimiento・sistematización・nota）の中の日本語語句は、常にローマ字。文字表示の切り替え（かな・漢字）には従わせない。単元8〜10の見直し時（2027年3月まで）に再検討する。協力者の指摘による ／ 2026-12-16 再検討（単元8〜10を確認）：A1 の間はローマ字のままにする。仮名・漢字は例文カードと語の表で示す。A2 以降で再検討する |
 | 単元2の例文 | 2026-11-16 決定：ご飯→りんご（arroz と comida の両方に取れるため。ひらがなのみ）。導入文は「Empezamos…」（nosotros）。協力者の指摘による |
 | 音声 | 2026-12-15 決定：合成音声を VOICEVOX:No.7 から Amazon Polly（Kazuha, neural）に変更。文ごとに「アクセント指定（A）」か「自動（B）」を、著者が聞いて選んだ。詳細は `audio/LEEME-audio.md` |
 

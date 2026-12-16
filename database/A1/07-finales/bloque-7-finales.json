@@ -1,9 +1,9 @@
 {
   "bloque": 7,
   "título": "文末表現 — Las expresiones finales",
-  "descripción": "Las expresiones finales modifican todo el predicado y expresan la actitud del hablante. Son opcionales pero determinan el tono pragmático del enunciado. A1 cubre: よ (informar/afirmar), ね (confirmar/buscar empatía), か (preguntar en registro llano), な (monólogo/exclamación), y la combinación よね.",
+  "descripción": "Las expresiones finales modifican todo el predicado y expresan la actitud del hablante. Son opcionales pero determinan el tono pragmático del enunciado. A1 cubre: よ (informar/afirmar), ね (confirmar/buscar empatía), か (preguntar con la forma básica), な (monólogo/exclamación), y la combinación よね.",
   "principio_organizador": "Las expresiones finales operan sobre la relación entre hablante y oyente, no sobre el contenido proposicional. El predicado 食べる puede ser 食べる (neutral), 食べるよ (te informo), 食べるね (¿verdad?/confirmando), 食べるか (¿comes? — masculino/brusco), 食べるな (prohibición), 食べるかな (me pregunto si...). Cada expresión final cambia la función comunicativa, no el significado léxico.",
-  "nota_registro": "か en registro llano (sin です/ます) tiene valores distintos según el género y el tono: pregunta directa (neutro), retórica, o marcadamente masculino/brusco. En el habla cotidiana, la pregunta informal frecuente es la entonación ascendente sin か. Esta distribución se señala en cada entrada.",
+  "nota_registro": "か con la forma básica (sin です/ます) tiene valores distintos según el género y el tono: pregunta directa (neutro), retórica, o marcadamente masculino/brusco. En el habla cotidiana, la pregunta informal frecuente es la entonación ascendente sin か. Esta distribución se señala en cada entrada.",
 
   "nota_sobre_notación_↑": "En A1-7-011, expresiones_finales contiene '↑' en lugar de una partícula. Esto indica que la función de pregunta se realiza únicamente mediante entonación ascendente, sin ninguna partícula final escrita. '↑' es la única entrada del sistema que representa un recurso prosódico puro — todos los demás valores de expresiones_finales son partículas escritas (よ, ね, か, な, よね, かな). Esta distinción es pedagógicamente relevante: demuestra que en japonés informal la entonación puede sustituir completamente a か como marcador de pregunta.",
   "conjuntos": [
@@ -34,9 +34,9 @@
     {
       "id": "DS-FIN-04",
       "título": "か — preguntar (y sus variantes)",
-      "objetivo": "か en registro llano marca pregunta. Con entonación descendente: pregunta directa (o retórica). Con entonación ascendente: pregunta más suave. La entonación ascendente sin か es la forma más frecuente en habla informal.",
+      "objetivo": "か con la forma básica marca pregunta. Con entonación descendente: pregunta directa (o retórica). Con entonación ascendente: pregunta más suave. La entonación ascendente sin か es la forma más frecuente en habla informal.",
       "descubrimiento": "行くか / 食べるか / 大丈夫か. ¿En qué situaciones usarías か? ¿Suena igual que la entonación ascendente sin か?",
-      "sistematización": "か: (1) pregunta directa en registro llano (puede sonar brusco); (2) pregunta retórica; (3) con かな = pregunta a uno mismo. En habla informal cotidiana, la entonación ascendente sin か es más frecuente y más neutra.",
+      "sistematización": "か: (1) pregunta directa con la forma básica (puede sonar brusco); (2) pregunta retórica; (3) con かな = pregunta a uno mismo. En habla informal cotidiana, la entonación ascendente sin か es más frecuente y más neutra.",
       "ids_entradas": ["A1-7-011","A1-7-012","A1-7-013"]
     },
     {
@@ -233,7 +233,7 @@
       "descubrimiento": "行く？ — entonación ascendente sin か. En habla informal cotidiana, la entonación ascendente es la forma de preguntar más neutra y frecuente.",
       "sistematización": "Pregunta informal más frecuente: entonación ascendente sin か. 行くか sería más brusco o marcadamente masculino en muchos contextos.",
       "vocabulario": [{"jp": "行く","furigana": "いく","es": "ir","clase": "V","grupo": 1,"jlpt": "N5"}],
-      "notas_hispanohablante": "En japonés informal, la forma más frecuente de hacer preguntas es simplemente subir la entonación. か en registro llano puede sonar brusco o masculino. Nota sobre la notación: '↑' en expresiones_finales indica que no hay partícula escrita — la pregunta se expresa solo por la entonación ascendente. Es el único caso del sistema donde expresiones_finales contiene un símbolo prosódico en lugar de una partícula.",
+      "notas_hispanohablante": "En japonés informal, la forma más frecuente de hacer preguntas es simplemente subir la entonación. か con la forma básica puede sonar brusco o masculino. Nota sobre la notación: '↑' en expresiones_finales indica que no hay partícula escrita — la pregunta se expresa solo por la entonación ascendente. Es el único caso del sistema donde expresiones_finales contiene un símbolo prosódico en lugar de una partícula.",
       "interferencia_española": false,
       "pares_contraste": ["A1-7-012","A1-7-013"],
       "calidad": {"naturalidad": 3,"validado": false},
@@ -247,8 +247,8 @@
       "situación": {"descripción": "Alguien se cae. Le preguntas directamente si está bien. Registro masculino informal.","tipo": "preguntar con urgencia directa","entorno": "cualquiera"},
       "predicado": {"núcleo": "大丈夫","clase": "Na","expresiones_funcionales": [],"expresiones_finales": ["か"]},
       "complementos": [],"tópico": null,"registro": "informal-masculino",
-      "descubrimiento": "大丈夫か — か en registro llano. ¿Suena igual que 大丈夫？ con entonación ascendente?",
-      "sistematización": "か en registro llano: pregunta directa. En muchos contextos suena brusco o marcadamente masculino. Las mujeres y en general en el registro neutro prefieren entonación ascendente o ですか. Pero en situaciones de urgencia o entre amigos íntimos, か es natural.",
+      "descubrimiento": "大丈夫か — か con la forma básica. ¿Suena igual que 大丈夫？ con entonación ascendente?",
+      "sistematización": "か con la forma básica: pregunta directa. En muchos contextos suena brusco o marcadamente masculino. Las mujeres y en general en el registro neutro prefieren entonación ascendente o ですか. Pero en situaciones de urgencia o entre amigos íntimos, か es natural.",
       "vocabulario": [{"jp": "大丈夫","furigana": "だいじょうぶ","es": "sin problema / está bien","clase": "Na","jlpt": "N4"}],
       "notas_hispanohablante": "か en llano ≠ neutral en todos los contextos. Como '¿Bien?' dicho muy secamente en español. La neutralidad es 大丈夫？ (con entonación ascendente) o 大丈夫ですか？",
       "interferencia_española": false,
@@ -331,8 +331,8 @@
       "situación": {"descripción": "En un contexto formal, preguntas cortésmente si alguien va a asistir.","tipo": "preguntar — registro formal","entorno": "trabajo o situación formal"},
       "predicado": {"núcleo": "行く","clase": "V","grupo": 1,"expresiones_funcionales": ["ます"],"expresiones_finales": ["か"]},
       "complementos": [],"tópico": null,"registro": "formal",
-      "descubrimiento": "行きますか — ます (cortés) + か (pregunta). ¿か en registro cortés suena diferente que か en registro llano?",
-      "sistematización": "か con ます: neutral y cortés. Muy distinto de か en registro llano (que puede sonar brusco). Con ます, か es la forma estándar de preguntar formalmente.",
+      "descubrimiento": "行きますか — ます (cortés) + か (pregunta). ¿か en registro cortés suena diferente que か con la forma básica?",
+      "sistematización": "か con ます: neutral y cortés. Muy distinto de か con la forma básica (que puede sonar brusco). Con ます, か es la forma estándar de preguntar formalmente.",
       "vocabulario": [{"jp": "行く","furigana": "いく","es": "ir","clase": "V","grupo": 1,"jlpt": "N5"}],
       "notas_hispanohablante": "行きますか es la forma estándar de preguntar en japonés formal. Mucho más neutra que 行くか (llano, potencialmente brusco).",
       "interferencia_española": false,

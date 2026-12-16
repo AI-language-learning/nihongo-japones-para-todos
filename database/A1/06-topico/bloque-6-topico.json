@@ -190,7 +190,7 @@
       "sistematización": "も marca adición: 'también X'. は puede implicar contraste ('X sí, pero...'). も no implica restricción — añade sin excluir. Los dos marcadores de tópico básicos de A1: は (contraste posible) y も (adición sin exclusión).",
       "vocabulario": [
         {"jp": "犬","furigana": "いぬ","es": "perro","clase": "N","jlpt": "N5"},
-        {"jp": "も","furigana": "も","es": "también / incluso","clase": "partícula","jlpt": "N5"}
+        {"jp": "も","furigana": "も","es": "también / incluso","clase": "posposición","jlpt": "N5"}
       ],
       "notas_hispanohablante": "も = 'también'. Contrasta con は: は puede decir 'esto sí, pero...'; も dice 'esto también'. En español 'también' vs el énfasis de 'esto sí'.",
       "interferencia_española": false,

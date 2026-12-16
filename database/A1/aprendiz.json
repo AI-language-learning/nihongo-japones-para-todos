@@ -110,7 +110,7 @@
     "A1-5-014": "Tomodachi ni hanasu: ni marca a quién se lo dices (tomodachi). En español lo expresas con «a» o «le».",
     "A1-5-019": "Una frase puede llevar varias posposiciones: kafe de (dónde) y kōhī o (qué). La posposición depende de la función de la palabra en la frase, no de la palabra misma.",
     "A1-5-025": "Nihongo ga wakaru es un estado («entiendo japonés»). Nihongo o hanasu es una acción («hablo japonés»).",
-    "A1-6-002": "Neko wa suki da y neko ga suki da se traducen igual, pero no son lo mismo. Con wa marcas a los gatos como el tema; con ga los presentas como información nueva.",
+    "A1-6-002": "Neko wa suki da y neko ga suki da se traducen igual, pero no son lo mismo. Con wa marcas a los gatos como el tema; con ga los marcas como complemento nominativo de suki da.",
     "A1-6-003": "Watashi wa gakusei da significa «soy estudiante». Watashi significa «yo» y es el tema: de quién vas a hablar.",
     "A1-6-005": "Nihongo wa wakaru suena a «el japonés sí lo entiendo» (quizá otras lenguas no). Nihongo ga wakaru es neutro.",
     "A1-6-007": "Mo significa «también»: suma algo a lo que ya has dicho. Con wa marcas el tema; con mo añades otro.",
@@ -120,11 +120,11 @@
     "A1-6-012": "No convierte el adjetivo atsui en un nombre («lo caluroso», «el calor»). Con un nombre, ya puede llevar wa.",
     "A1-6-013": "En español «me llamo Tanaka» no distingue. En japonés, wa y ga cambian el sentido.",
     "A1-6-014": "Ga sirve para responder «¿quién es X?» y señalar a esa persona.",
-    "A1-6-015": "Dare ga kita? Con dare («quién») va ga: la respuesta es información nueva.",
+    "A1-6-015": "Dare ga kita? Con dare («quién») va ga: pregunta por el complemento nominativo de kita.",
     "A1-7-005": "Atsui ne significa «hace calor, ¿verdad?». Es una de las palabras más usadas al hablar.",
     "A1-7-007": "Soo da ne significa «sí, tienes razón». Es la respuesta de acuerdo más frecuente.",
     "A1-7-009": "Daijoobu da yo ne significa «está bien, ¿verdad?»: afirmas y buscas acuerdo.",
-    "A1-7-011": "Iku? es la forma más común de preguntar en tono llano: subes la voz y ya está.",
+    "A1-7-011": "Iku? es la forma más común de preguntar con la forma básica: subes la voz y ya está.",
     "A1-7-012": "Daijoobu ka suena seco y directo, sin suavizar la pregunta. Lo neutro es daijoobu? con voz ascendente.",
     "A1-7-013": "Iku ka na significa «¿iré?» o «me pregunto si voy». No pregunta a nadie.",
     "A1-7-014": "Oishii na significa «qué rico…» dicho para ti. Yo habla al otro para informar; ne, para compartir; na, para ti.",
@@ -279,14 +279,14 @@
     "título": "Koohii o nomu: o va detrás de lo que bebes o comes",
     "lead": "Con o añades lo que comes, bebes, lees, etc. Va siempre detrás de la palabra.",
     "descubrimiento": "Escucha: koohii o nomu, gohan o taberu, hon o yomu, ongaku o kiku.\n\n¿Dónde está o? ¿Qué tienen en común los verbos?",
-    "sistematización": "**O** va pegada **detrás** del nombre que recibe la acción: koohii **o** nomu («bebo café»).\n\nMarca lo que recibe la acción: lo que bebes, comes, lees o escuchas.\n\nEl orden es siempre: **nombre + o + verbo**.\n\nA estas palabras pequeñas que van detrás las llamamos **posposiciones**.",
+    "sistematización": "**O** va pegada **detrás** del nombre que recibe la acción: koohii **o** nomu («bebo café»).\n\nMarca lo que recibe la acción: lo que bebes, comes, lees o escuchas.\n\nEl orden es siempre: **nombre + o + verbo**.\n\nA estas palabras pequeñas que van detrás las llamamos **posposiciones**. Muchos libros las llaman «partículas»; en este sitio no usamos ese término.",
     "nota": "El español usa preposiciones delante («de café», «a María»). El japonés usa posposiciones detrás de la palabra: koohii o. Pero o no equivale a una preposición: marca lo que recibe la acción."
   },
   "DS-COMP-02": {
     "título": "Nihongo ga wakaru: ga con entender, gustar o querer",
-    "lead": "Con entender, gustar o querer, usas ga en lugar de o. No es arbitrario: estas palabras describen un estado, no una acción.",
+    "lead": "Con wakaru («entender»), hoshii («querer») y suki da, usas ga en lugar de o. No es arbitrario: describen un estado, no una acción.",
     "descubrimiento": "Escucha: nihongo ga wakaru, neko ga suki da, mizu ga hoshii.\n\n¿Dice la frase japonesa quién entiende o quién quiere? ¿Qué traducción usa el español?",
-    "sistematización": "**Ga** marca lo que provoca el estado: lo que entiendes, lo que te gusta, lo que quieres.\n\nQuién lo siente no se dice: lo pone la situación.\n\nCon wakaru, suki da y hoshii se usa **ga**, no o.",
+    "sistematización": "**Ga** marca lo que provoca el estado: lo que entiendes, lo que quieres o lo que sientes (suki da). A esa palabra la llamamos **complemento nominativo**.\n\nQuién lo siente no se dice: lo pone la situación.\n\nCon wakaru, suki da y hoshii se usa **ga**, no o.",
     "nota": "En español «entiendo japonés» parece una acción sobre el japonés. En japonés, entender es un estado: por eso lleva ga."
   },
   "DS-COMP-03": {
@@ -294,7 +294,7 @@
     "lead": "Ni señala un punto: adónde vas, dónde estás o a qué hora.",
     "descubrimiento": "Escucha: Tookyoo ni iku, heya ni iru, Nihon ni sumu, shichiji ni okiru.\n\n¿Qué tienen en común las palabras antes de ni? Marcan un punto: un destino, un lugar donde estás o una hora.",
     "sistematización": "Ni marca un **punto**:\n\n**Destino**: Tookyoo ni iku («voy a Tokio»).\n\n**Lugar donde estás o vives**: heya ni iru, Nihon ni sumu.\n\n**Hora**: shichiji ni okiru («me levanto a las 7»).\n\nEn los tres casos es un punto. Para el lugar donde haces algo se usa **de** (lección siguiente).",
-    "nota": "En español «a» sirve para el destino, la hora y a quién: «voy a Tokio», «a las 7», «hablo a un amigo». En japonés, ni cubre todo eso."
+    "nota": "En español «a» sirve para el destino, la hora y a quién. Por ejemplo: «voy a Tokio», «a las 7», «hablo a un amigo». En japonés, ni cubre todo eso."
   },
   "DS-COMP-04": {
     "título": "Toshokan de benkyoo suru: de es el escenario",
@@ -319,14 +319,14 @@
     "título": "Sushi wa oishii: wa dice de qué hablas",
     "lead": "Wa elige el tema de la frase: «hablando de esto…».",
     "descubrimiento": "Escucha: sushi wa oishii, neko wa suki da, watashi wa gakusei da.\n\nEn cada frase, la palabra con wa es el tema. ¿Cambia el sentido si pones ga?",
-    "sistematización": "**Wa** señala el **tópico**: de qué estás hablando.\n\nEs como decir «en cuanto al sushi…» o «hablando del sushi…».\n\nNo dice qué papel tiene esa palabra en la acción. Eso se entiende por el resto de la frase.\n\nCon **ga**, en cambio, presentas **información nueva**.",
-    "nota": "En español «el sushi está rico» no marca si el sushi ya era el tema. Tampoco marca si lo mencionas por primera vez. En japonés sí: wa o ga."
+    "sistematización": "**Wa** señala el **tópico**: de qué estás hablando.\n\nEs como decir «en cuanto al sushi…» o «hablando del sushi…».\n\nNo dice qué papel tiene esa palabra en la acción. Eso se entiende por el resto de la frase.\n\nCon **ga**, en cambio, marcas el **complemento nominativo**: la palabra a la que apunta el predicado.",
+    "nota": "En español «el sushi está rico» no lleva ninguna marca de tema. En japonés sí: wa marca el tema y ga marca el complemento nominativo."
   },
   "DS-TOP-02": {
     "título": "Nihongo wa wakaru: wa en lugar de ga",
     "lead": "Si cambias ga por wa, la palabra pasa a ser el tema: aquello de lo que vas a hablar.",
     "descubrimiento": "Compara: nihongo ga wakaru y nihongo wa wakaru. Neko ga suki da y neko wa suki da.\n\n¿Cómo cambia el sentido?",
-    "sistematización": "Con **ga**, la palabra es información nueva.\n\nCon **wa**, marcas la palabra como el tema: aquello de lo que vas a hablar."
+    "sistematización": "Con **ga**, la palabra es el **complemento nominativo**: la que señala el predicado.\n\nCon **wa**, marcas la palabra como el tema: aquello de lo que vas a hablar."
   },
   "DS-TOP-03": {
     "título": "Niku wa tabenai: wa en lugar de o",
@@ -342,9 +342,9 @@
   },
   "DS-TOP-05": {
     "título": "Watashi wa Tanaka desu, watashi ga Tanaka desu",
-    "lead": "Wa presenta; ga señala. Compara las dos frases.",
+    "lead": "Wa marca el tema; ga marca el complemento nominativo. Compara las dos frases.",
     "descubrimiento": "Escucha: watashi wa Tanaka desu y watashi ga Tanaka desu. Y también: dare ga kita? Tanaka-san ga kita.\n\n¿Por qué lleva ga la pregunta «¿quién vino?»?",
-    "sistematización": "**Watashi wa Tanaka desu**: «me llamo Tanaka». Te presentas con naturalidad.\n\n**Watashi ga Tanaka desu**: «yo soy Tanaka» (y no otro). Respondes a «¿quién es Tanaka?».\n\nCon **dare** («quién») y **nani** («qué»), dos palabras nuevas, se usa **ga**, porque la respuesta es información nueva."
+    "sistematización": "**Watashi wa Tanaka desu**: «me llamo Tanaka». Te presentas con naturalidad.\n\n**Watashi ga Tanaka desu**: «yo soy Tanaka» (y no otro). Respondes a «¿quién es Tanaka?».\n\nCon **dare** («quién») y **nani** («qué»), dos palabras nuevas, se usa **ga**: preguntan por el complemento nominativo del predicado."
   },
   "DS-FIN-01": {
     "título": "Iku yo: yo avisa de algo que tú sabes",
@@ -367,9 +367,9 @@
   },
   "DS-FIN-04": {
     "título": "Iku? Iku ka? Iku ka na?: preguntar",
-    "lead": "Para preguntar en tono llano, basta con subir la voz. Ka suena más directo.",
+    "lead": "Para preguntar con la forma básica, basta con subir la voz. Ka suena más directo.",
     "descubrimiento": "Escucha: iku?, daijoobu ka, iku ka na.\n\n¿En qué situación dirías ka? ¿Suena igual que subir la voz sin ka?",
-    "sistematización": "En una conversación corriente, con subir la voz al final basta para preguntar: **iku?**\n\n**Ka** en tono llano suena directo, a veces incluso seco: daijoobu ka.\n\n**Ka na** es una duda para ti mismo: «¿iré?».\n\nCon la forma cortés, **ka** suena neutro: ikimasu ka."
+    "sistematización": "En una conversación corriente, con subir la voz al final basta para preguntar: **iku?**\n\n**Ka** con la forma básica suena directo, a veces incluso seco: daijoobu ka.\n\n**Ka na** es una duda para ti mismo: «¿iré?».\n\nCon la forma cortés, **ka** suena neutro: ikimasu ka."
   },
   "DS-FIN-05": {
     "título": "Oishii na, iku na: na tiene dos usos",
