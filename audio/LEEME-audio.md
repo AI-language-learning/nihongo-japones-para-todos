@@ -12,6 +12,7 @@ de almacenamiento (siempre sujeto a los Términos de servicio de AWS).
     El autor escuchó y eligió la que coincide con el acento objetivo. Resultado: `seleccion-frases.json` (A: 121, B: 57, ×: 1 → se resolvió en `2-resto.html`).
   - `2-resto.html`: A1-7-016, unidad 2 (E2-001…004), frases sueltas (`audio/extra/`) y los 107 kana (`audio/kana/`).
     Para los kana: **K** = katakana en `pron-kana`, **H** = hiragana tal cual.
+- `3-tei-te.html` (2026-12-17): las 9 frases de ている y て (A1-8-*, A1-9-*). El autor eligió A en las 9 (`seleccion-tei-te.json`).
 - Los ZIP generados por las páginas se copiaron a `audio/` con los mismos nombres de archivo.
 
 ## Importante

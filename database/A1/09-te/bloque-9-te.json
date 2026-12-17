@@ -1,0 +1,172 @@
+{
+  "bloque": 9,
+  "título": "て — Tabete, neru",
+  "entradas": [
+    {
+      "id": "A1-9-001",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "食べて、寝る。",
+      "furigana": "たべて、ねる。",
+      "romaji": "Tabete, neru.",
+      "español": "Como y me acuesto.",
+      "audio_text": "食べて、寝る",
+      "situación": {
+        "descripción": "Cuentas tu noche."
+      },
+      "vocabulario": [
+        {
+          "jp": "食べる",
+          "furigana": "たべる",
+          "es": "comer",
+          "clase": "V"
+        },
+        {
+          "jp": "寝る",
+          "furigana": "ねる",
+          "es": "acostarse, dormir",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-002",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "起きて、顔を洗う。",
+      "furigana": "おきて、かおをあらう。",
+      "romaji": "Okite, kao o arau.",
+      "español": "Me levanto y me lavo la cara.",
+      "audio_text": "起きて、顔を洗う",
+      "situación": {
+        "descripción": "Cuentas tu mañana."
+      },
+      "vocabulario": [
+        {
+          "jp": "起きる",
+          "furigana": "おきる",
+          "es": "levantarse",
+          "clase": "V"
+        },
+        {
+          "jp": "顔",
+          "furigana": "かお",
+          "es": "cara",
+          "clase": "N"
+        },
+        {
+          "jp": "洗う",
+          "furigana": "あらう",
+          "es": "lavar",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-003",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "A",
+      "japonés": "安くて、おいしい。",
+      "furigana": "やすくて、おいしい。",
+      "romaji": "Yasukute, oishii.",
+      "español": "Es barato y está rico.",
+      "audio_text": "安くて、おいしい",
+      "situación": {
+        "descripción": "Hablas de un restaurante."
+      },
+      "vocabulario": [
+        {
+          "jp": "安い",
+          "furigana": "やすい",
+          "es": "barato",
+          "clase": "A"
+        },
+        {
+          "jp": "おいしい",
+          "furigana": "おいしい",
+          "es": "rico",
+          "clase": "A"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-004",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "Na",
+      "japonés": "静かで、きれいだ。",
+      "furigana": "しずかで、きれいだ。",
+      "romaji": "Shizuka de, kirei da.",
+      "español": "Es tranquilo y bonito.",
+      "audio_text": "静かで、きれいだ",
+      "situación": {
+        "descripción": "Describes un barrio."
+      },
+      "vocabulario": [
+        {
+          "jp": "静か",
+          "furigana": "しずか",
+          "es": "tranquilo",
+          "clase": "Na"
+        },
+        {
+          "jp": "きれい",
+          "furigana": "きれい",
+          "es": "bonito",
+          "clase": "Na"
+        }
+      ],
+      "sin_hueco": true
+    },
+    {
+      "id": "A1-9-005",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "A",
+      "japonés": "楽しくて、時間を忘れた。",
+      "furigana": "たのしくて、じかんをわすれた。",
+      "romaji": "Tanoshikute, jikan o wasureta.",
+      "español": "Lo pasé tan bien que se me olvidó la hora.",
+      "audio_text": "楽しくて、時間を忘れた",
+      "situación": {
+        "descripción": "Cuentas una fiesta."
+      },
+      "vocabulario": [
+        {
+          "jp": "楽しい",
+          "furigana": "たのしい",
+          "es": "divertido",
+          "clase": "A"
+        },
+        {
+          "jp": "時間",
+          "furigana": "じかん",
+          "es": "tiempo, hora",
+          "clase": "N"
+        },
+        {
+          "jp": "忘れる",
+          "furigana": "わすれる",
+          "es": "olvidar",
+          "clase": "V"
+        }
+      ]
+    }
+  ],
+  "conjuntos": [
+    {
+      "id": "DS-TE-01",
+      "título": "て — Tabete, neru",
+      "ids_entradas": [
+        "A1-9-001",
+        "A1-9-002",
+        "A1-9-003",
+        "A1-9-004",
+        "A1-9-005"
+      ]
+    }
+  ]
+}

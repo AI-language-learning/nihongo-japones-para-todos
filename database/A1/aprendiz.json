@@ -382,5 +382,17 @@
     "lead": "\"Yo\", ne, yo ne y ka también se usan con desu y masu.",
     "descubrimiento": "Escucha: ikimasu ka, daijoobu desu yo, oishii desu ne.\n\n¿Cambia el significado al hablar con cortesía?",
     "sistematización": "\"Yo\", **ne** y **yo ne** van detrás de desu o masu sin cambiar de sentido.\n\n**Ka** sí cambia de tono: ikimasu ka es neutro y educado, mientras que iku ka puede sonar seco."
+  },
+  "DS-TEI-01": {
+    "título": "Tabete iru: entrar y quedarse",
+    "lead": "Te + iru: entras en una situación y te quedas en ella.",
+    "descubrimiento": "Todas acaban en **iru**.\n\n¿En cuáles sigue la acción? ¿En cuáles queda solo el resultado?",
+    "sistematización": "Con **te** has entrado en la situación; con **iru** sigues dentro de ella.\n\n**Te** cambia como **ta**: tabeta → tabete, oita → oite, yonda → yonde.\n\n**Tabete iru**: comer dura, así que sigues comiendo.\n\n**Aite iru**: abrirse ocurre de golpe, así que lo que dura es el resultado: está abierto.\n\nAl cambiar el final, cambias lo que dices: tabete ita (estaba comiendo), tabete inai (no estoy comiendo / todavía no he comido).\n\n**Ojo** con shiru: para decir que no, se usa **shiranai** (no sé, no lo conozco); «shitte inai» normalmente no se dice. Tanaka-san o shitte iru? Uun, shiranai."
+  },
+  "DS-TE-01": {
+    "título": "Tabete, neru: la frase todavía no termina",
+    "lead": "Ya conoces te por tabete iru. Con te también puedes unir dos partes en una sola oración.",
+    "descubrimiento": "¿Dónde termina cada frase?\n\nCompara **taberu** con **tabete**. ¿Puedes parar en tabete?",
+    "sistematización": "**Te** (o **de**) fija una parte como base de lo que sigue, **sin cerrar la oración**. El final decide el tiempo: tabete, neru (como y me acuesto); tabete, neta (comí y me acosté).\n\nCon acciones, lo primero ocurre y después lo segundo: tabete, neru.\n\nCon cualidades, las dos valen a la vez: yasukute, oishii.\n\nA veces lo primero es la razón de lo segundo: tanoshikute, jikan o wasureta. La relación la da el contexto."
   }
 }

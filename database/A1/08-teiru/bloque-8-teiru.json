@@ -1,0 +1,130 @@
+{
+  "bloque": 8,
+  "título": "ている — Tabete iru",
+  "entradas": [
+    {
+      "id": "A1-8-001",
+      "bloque": 8,
+      "conjunto": "DS-TEI-01",
+      "clase": "V",
+      "japonés": "今、食べている。",
+      "furigana": "いま、たべている。",
+      "romaji": "Ima, tabete iru.",
+      "español": "Ahora estoy comiendo.",
+      "audio_text": "今、食べている",
+      "situación": {
+        "descripción": "Te llaman a la hora de comer."
+      },
+      "vocabulario": [
+        {
+          "jp": "今",
+          "furigana": "いま",
+          "es": "ahora",
+          "clase": "N"
+        },
+        {
+          "jp": "食べる",
+          "furigana": "たべる",
+          "es": "comer",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-8-002",
+      "bloque": 8,
+      "conjunto": "DS-TEI-01",
+      "clase": "V",
+      "japonés": "雨が降っている。",
+      "furigana": "あめがふっている。",
+      "romaji": "Ame ga futte iru.",
+      "español": "Está lloviendo.",
+      "audio_text": "雨が降っている",
+      "situación": {
+        "descripción": "Miras por la ventana."
+      },
+      "vocabulario": [
+        {
+          "jp": "雨",
+          "furigana": "あめ",
+          "es": "lluvia",
+          "clase": "N"
+        },
+        {
+          "jp": "降る",
+          "furigana": "ふる",
+          "es": "llover, nevar",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-8-003",
+      "bloque": 8,
+      "conjunto": "DS-TEI-01",
+      "clase": "V",
+      "japonés": "窓が開いている。",
+      "furigana": "まどがあいている。",
+      "romaji": "Mado ga aite iru.",
+      "español": "La ventana está abierta.",
+      "audio_text": "窓が開いている",
+      "situación": {
+        "descripción": "Notas una corriente de aire."
+      },
+      "vocabulario": [
+        {
+          "jp": "窓",
+          "furigana": "まど",
+          "es": "ventana",
+          "clase": "N"
+        },
+        {
+          "jp": "開く",
+          "furigana": "あく",
+          "es": "abrirse",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-8-004",
+      "bloque": 8,
+      "conjunto": "DS-TEI-01",
+      "clase": "V",
+      "japonés": "田中さんを知っている。",
+      "furigana": "たなかさんをしっている。",
+      "romaji": "Tanaka-san o shitte iru.",
+      "español": "Conozco a Tanaka.",
+      "audio_text": "田中さんを知っている",
+      "situación": {
+        "descripción": "Te preguntan por un compañero."
+      },
+      "vocabulario": [
+        {
+          "jp": "田中さん",
+          "furigana": "たなかさん",
+          "es": "Tanaka",
+          "clase": "N"
+        },
+        {
+          "jp": "知る",
+          "furigana": "しる",
+          "es": "saber, conocer",
+          "clase": "V"
+        }
+      ]
+    }
+  ],
+  "conjuntos": [
+    {
+      "id": "DS-TEI-01",
+      "título": "ている — Tabete iru",
+      "ids_entradas": [
+        "A1-8-001",
+        "A1-8-002",
+        "A1-8-003",
+        "A1-8-004"
+      ]
+    }
+  ]
+}
