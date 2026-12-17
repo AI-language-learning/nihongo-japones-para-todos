@@ -208,15 +208,15 @@ UNIDADES = [
      "Samui.", "¡Qué frío!", 0, None),
     (4, "Decir que no", "Negar lo que dices: no hace frío, no estoy bien, no voy.",
      "Samukunai.", "No hace frío.", 1, None),
-    (5, "Lo que ya pasó", "Hablar del pasado: hacía frío, estaba bien, fui.",
+    (5, "Lo que ya pasó", "El perfectivo: hacía frío, estaba bien, fui.",
      "Samukatta.", "Hacía frío.", 2, None),
-    (6, "Lo que no pasó", "Negar el pasado: no hacía frío, no fui.",
+    (6, "Lo que no pasó", "El perfectivo negativo: no hacía frío, no fui.",
      "Samukunakatta.", "No hacía frío.", 3, None),
     (7, "Hablar con cortesía", "Hablar con desconocidos, profesores y en el trabajo.",
      "Samui desu.", "Hace frío.", 4, None),
     (8, "Qué, dónde, adónde", "Añadir qué comes, adónde vas, dónde estudias.",
      "Tookyoo ni iku.", "Voy a Tokio.", 5, None),
-    (9, "De qué estás hablando", "Elegir el tema de la frase con wa.",
+    (9, "De qué estás hablando", "Elegir el tópico de la frase con wa.",
      "Sushi wa oishii.", "El sushi, qué rico.", 6, None),
     (10, "Tu voz al final de la frase", "Sonar natural con yo, ne y ka.",
      "Oishii ne.", "Qué rico, ¿verdad?", 7, None),
@@ -458,7 +458,7 @@ def render_prueba(entries):
 
 
 # ─────────────────────────────────────────────
-# COMPLETA LA FRASE (穴埋め): elegir la partícula o la forma que falta
+# COMPLETA LA FRASE (穴埋め): elegir la posposición o la forma que falta
 # ─────────────────────────────────────────────
 HUECO_PART = ("wa", "ga", "o", "ni", "de", "kara", "made")
 HUECO_FORMA = ("da", "desu", "datta", "nai", "nakatta")

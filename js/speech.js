@@ -43,8 +43,8 @@
     // --------------------------------------------
     function speak(text, options = {}) {
         if (!isSupported()) {
-            console.warn('Este navegador no soporta Web Speech API.');
-            alert('Tu navegador no soporta la síntesis de voz. Prueba con Chrome o Edge.');
+            console.warn('Este navegador no admite Web Speech API.');
+            alert('Tu navegador no admite la síntesis de voz. Prueba con Chrome o Edge.');
             return;
         }
 

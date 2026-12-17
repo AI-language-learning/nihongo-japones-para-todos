@@ -188,7 +188,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "日本語が分かる — が, no を. ¿Por qué no 日本語を分かる? Compara con 日本語を勉強する (を). ¿Qué diferencia hay entre 勉強する y 分かる?",
-      "sistematización": "分かる es un verbo de estado, no de acción. El estado 'entender' se predica con が marcando lo que se entiende (el japonés). 勉強する es una acción sobre un objeto → を. La diferencia が/を refleja la diferencia estado/acción.",
+      "sistematización": "分かる es un verbo de estado, no de acción. El estado 'entender' se predica con が marcando lo que se entiende (el japonés). 勉強する es una acción con complemento acusativo → を. La diferencia が/を refleja la diferencia estado/acción.",
       "vocabulario": [
         { "jp": "日本語", "furigana": "にほんご", "es": "japonés (idioma)", "clase": "N", "jlpt": "N5" },
         { "jp": "分かる", "furigana": "わかる", "es": "entender / comprender / ser claro", "clase": "V", "grupo": 1, "jlpt": "N5" }
@@ -234,7 +234,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "水が欲しい — A predicate (欲しい) + が. En español 'quiero agua' usa el verbo 'querer' + CD. En japonés 欲しい es un adjetivo ('deseado') + が nominativo. ¿El clase A puede tomar complemento con が?",
-      "sistematización": "Sí: algunos adjetivos A toman complemento nominativo (が). 欲しい (deseado, que se quiere): el objeto deseado se marca con が. No con を — porque 欲しい es A, no V transitivo.",
+      "sistematización": "Sí: algunos adjetivos A toman complemento nominativo (が). 欲しい (deseado, que se quiere): lo que se desea (agua) se marca con が. No con を — porque 欲しい es A, no V transitivo.",
       "vocabulario": [
         { "jp": "水", "furigana": "みず", "es": "agua", "clase": "N", "jlpt": "N5" },
         { "jp": "欲しい", "furigana": "ほしい", "es": "que se desea / querido", "clase": "A", "jlpt": "N4" }
@@ -282,8 +282,8 @@
       "sistematización": "La clase Na de evaluación y preferencia (好き, 嫌い, 得意, 苦手, 好き...) toma complemento nominativo con が. No hay equivalente estructural español — son predicados sin verbo de 'gustar/odiar'.",
       "vocabulario": [
         { "jp": "辛い", "furigana": "からい", "es": "picante", "clase": "A", "jlpt": "N4" },
-        { "jp": "もの", "furigana": "もの", "es": "cosa / objeto", "clase": "N", "jlpt": "N4" },
-        { "jp": "苦手", "furigana": "にがて", "es": "que se le da mal / difícil para uno", "clase": "Na", "jlpt": "N3" }
+        { "jp": "もの", "furigana": "もの", "es": "cosa", "clase": "N", "jlpt": "N4" },
+        { "jp": "苦手", "furigana": "にがて", "es": "que se te da mal / difícil para ti", "clase": "Na", "jlpt": "N3" }
       ],
       "notas_hispanohablante": "苦手だ no tiene equivalente directo en español. 'Se me da mal' o 'No soy bueno con' son aproximaciones. Junto con 好き/嫌い/得意 forma un sistema de evaluación subjetiva que en japonés usa predicados Na y が.",
       "interferencia_española": true,
@@ -480,14 +480,14 @@
       "japonés": "カフェでコーヒーを飲む。", "furigana": "カフェでコーヒーをのむ。", "romaji": "Kafe de kōhī wo nomu.",
       "español": "Bebo café en una cafetería.",
       "audio_text": "カフェでコーヒーを飲む",
-      "situación": { "descripción": "Tu lugar favorito para trabajar es una cafetería con café.", "tipo": "describir hábito", "entorno": "cafetería" },
+      "situación": { "descripción": "Tu lugar favorito para trabajar es una cafetería.", "tipo": "describir hábito", "entorno": "cafetería" },
       "predicado": { "núcleo": "飲む", "clase": "V", "grupo": 1, "expresiones_funcionales": [], "expresiones_finales": [] },
       "complementos": [
         { "núcleo": "カフェ", "furigana": "カフェ", "posposición": "で", "función": "locativo" },
         { "núcleo": "コーヒー", "furigana": "コーヒー", "posposición": "を", "función": "acusativo" }
       ],
       "tópico": null, "registro": "informal",
-      "descubrimiento": "Dos complementos: で (lugar) + を (objeto). Ambos preceden al predicado. ¿Cuál va antes?",
+      "descubrimiento": "Dos complementos: で (lugar) + を (complemento acusativo). Ambos preceden al predicado. ¿Cuál va antes?",
       "sistematización": "El orden de los complementos en japonés es relativamente libre, pero la tendencia es: [locativo-で/に] + [acusativo-を] + predicado. La posposición marca la función — el orden es secundario.",
       "vocabulario": [
         { "jp": "カフェ", "furigana": "カフェ", "es": "cafetería", "clase": "N", "jlpt": "N4" },
@@ -580,7 +580,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "猫が好きだ (が) vs 猫を飼う (を, entrada siguiente). Los gatos son el mismo referente. ¿Por qué cambia la posposición?",
-      "sistematización": "La posposición depende del predicado, no del nombre. 好きだ (Na, estado de preferencia) → が. 飼う (V, acción transitiva sobre el objeto) → を. El nombre 猫 participa de manera diferente en cada predicado.",
+      "sistematización": "La posposición depende del predicado, no del nombre. 好きだ (Na, estado de preferencia) → が. 飼う (V, acción transitiva con complemento acusativo) → を. El nombre 猫 participa de manera diferente en cada predicado.",
       "vocabulario": [
         { "jp": "猫", "furigana": "ねこ", "es": "gato", "clase": "N", "jlpt": "N5" },
         { "jp": "好き", "furigana": "すき", "es": "que gusta", "clase": "Na", "jlpt": "N5" }
@@ -594,7 +594,7 @@
     {
       "id": "A1-5-024", "bloque": 5, "conjunto": "DS-COMP-06", "clase": "V",
       "japonés": "猫を飼う。", "furigana": "ねこをかう。", "romaji": "Neko wo kau.",
-      "español": "Cuido un gato. / Cría gatos.",
+      "español": "Tengo un gato. / Crío gatos.",
       "audio_text": "猫を飼う",
       "situación": { "descripción": "Alguien te pregunta si tienes mascota en casa.", "tipo": "describir situación de tenencia", "entorno": "casual" },
       "predicado": { "núcleo": "飼う", "clase": "V", "grupo": 1, "expresiones_funcionales": [], "expresiones_finales": [] },
@@ -603,7 +603,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "猫を飼う — mismo referente que 猫が好きだ, pero ahora を. 飼う es una acción activa sobre el gato. 好きだ es un estado de experiencia respecto a los gatos.",
-      "sistematización": "La distinción が/を refleja la naturaleza del predicado: estado/experiencia (が) vs acción transitiva sobre el objeto (を).",
+      "sistematización": "La distinción が/を refleja la naturaleza del predicado: estado/experiencia (が) vs acción transitiva con complemento acusativo (を).",
       "vocabulario": [
         { "jp": "猫", "furigana": "ねこ", "es": "gato", "clase": "N", "jlpt": "N5" },
         { "jp": "飼う", "furigana": "かう", "es": "criar / tener (animal)", "clase": "V", "grupo": 1, "jlpt": "N4" }
@@ -624,7 +624,7 @@
         { "núcleo": "日本語", "furigana": "にほんご", "posposición": "が", "función": "nominativo" }
       ],
       "tópico": null, "registro": "informal",
-      "descubrimiento": "日本語が分かる (が) vs 日本語を勉強する (を, A1-5-005) / 日本語を話す (を). El mismo 日本語, posposición distinta. ¿La razón? El estado de 'entender' no es una acción del hablante sobre el objeto — es un estado que el hablante tiene respecto al objeto.",
+      "descubrimiento": "日本語が分かる (が) vs 日本語を勉強する (を, A1-5-005) / 日本語を話す (を). El mismo 日本語, posposición distinta. ¿La razón? El estado de 'entender' no es una acción del hablante sobre un complemento acusativo — es un estado que el hablante tiene respecto a lo que entiende.",
       "sistematización": "分かる (V de estado) → が. 勉強する / 話す (V de actividad) → を. La posposición codifica la relación predicado-nombre: estado/experiencia → が; acción transitiva → を. La diferencia es semántica: estado vs actividad.",
       "vocabulario": [
         { "jp": "日本語", "furigana": "にほんご", "es": "japonés (idioma)", "clase": "N", "jlpt": "N5" },

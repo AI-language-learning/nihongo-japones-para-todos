@@ -1,4 +1,4 @@
-# GLOSARIO — 用語集と表記の基準（第2版 2026-11-11）
+# GLOSARIO — 用語集と表記の基準（第3版 2026-12-17）
 
 このサイトで使う用語と表記の基準です。新しいページを書くとき、AIに下書きを頼むとき、
 協力者に確認を頼むときは、この表を基準にします。
@@ -15,9 +15,11 @@
 | 来る動詞 / する動詞 | verbo kuru / verbo suru | Vkuru / Vsuru | — |
 | 形容詞 | adjetivo | A | adjetivo -i |
 | 形容名詞 | nombre adjetival | Na | nominal adjetival（旧）, adjetivo -na, adjetivo verbal ／ 2026-12-17 決定：N の用語 nombre と系統を揃える |
+| 名詞 | nombre | N | nominal（旧）, sustantivo ／ 2026-12-17 決定：nombre / nombre adjetival に統一。初出（単元0）で「nombre … «sustantivo»」と併記。根拠：RAE の GTG は nombre の同義語に sustantivo を挙げる。UAM 出版『Categorías léxicas en español y japonés』が nombre adjetival / nombre verbal を使う。他教材（Marugoto, Irodori）は sustantivo / adjetivo-NA。調査メモ：作業記録/2026-12-17_調査結果_nombre-sustantivo.md |
 | 宣言詞「だ」 | declarativo | Da | cópula, verbo ser |
 | 宣言詞丁寧形「です」 | forma cortés del declarativo | Desu | — |
-| 完了詞「た（だ）」 | perfectivo | Ta | pasado, pretérito（対比の説明を除く） |
+| ます | marcador de cortesía | — | honorativo ／ 2026-12-17 決定：ます 自体の名前は marcador de cortesía。学習者向け本文の文体は forma cortés（です・ます）のまま。honorativo は敬語（尊敬・謙譲）を連想させるため使わない |
+| 完了詞「た（だ）」 | perfectivo | Ta | pasado, pretérito ／ 2026-12-17 決定：単元名・リード文・説明で perfectivo に統一。pasado は「スペイン語との対比の説明」と、日常語の「invierno pasado」のような別の意味にだけ使う |
 | 否定形容詞「ない」 | negativo（adjetivo negativo） | — | partícula negativa |
 | 意志詞「う・よう」 | volitivo | — | — |
 | 仮定詞「ば」 | supositivo | — | — |
@@ -25,6 +27,9 @@
 | 補語 | complemento | — | sujeto, objeto directo / indirecto |
 | 主格補語（〜が） | complemento nominativo | — | sujeto |
 | 文末表現 | expresiones finales | — | partícula final |
+| 話題（〜は） | tópico | — | tema, tema establecido ／ 2026-12-17 決定：学習者向け・ガイド・DB のすべてで tópico に限る。tema は慣用句（cambiar de tema）と見出し「Por tema」の別の意味にだけ使う |
+| を の名詞（目的語にあたるもの） | complemento acusativo | — | objeto, objeto directo, complemento directo ／ 2026-12-17 決定：日本語側の を の名詞は complemento acusativo（が の complemento nominativo と対）。「objeto」「objeto directo」は日本語に対しては使わない。スペイン語側の説明（complemento directo / objeto indirecto）と、一般語の「objeto」（もの）は対象外。「何が難しいか」「好きなもの」のように を ではない対象は、acusativo とは呼ばず言い換える（qué es difícil, lo que se desea） |
+| 直訳 | Literalmente: «…» | — | lit. ／ 2026-12-17 決定：訳の後に「Literalmente: «…»」で日本語の語順のまま示す。は は «en cuanto a»、が は訳さず語順で示す。語順の違いで仕組みが見える文だけに付ける。例：Ana wa atama ga ii. → «Ana es inteligente.» Literalmente: «En cuanto a Ana, la cabeza, buena.» |
 | 話題主 | agente del tópico | — | sujeto |
 | 副詞 / 接続詞 | adverbio / conjunción | — | — |
 
@@ -42,17 +47,28 @@
 | 文法ガイド | 「Para profes y curiosos」の入口に移す |
 | デザイン | 案A（白地、柿色と青緑、丸みのある書体）。写真・イラストを入れる |
 
-## 3. 未決の用語
+## 3. 決定の記録（日付つき）
 
-| 項目 | 候補と現状 |
+| 項目 | 内容 |
 |---|---|
-| ます | marcador de cortesía | — | honorativo ／ 2026-12-17 決定：ます 自体の名前は marcador de cortesía。学習者向け本文の文体は forma cortés（です・ます）のまま。honorativo は敬語（尊敬・謙譲）を連想させるため使わない |
-| 名詞 | nombre | N | nominal（旧）, sustantivo ／ 2026-12-17 決定：nombre / nombre adjetival に統一。初出で「nombre (sustantivo)」と併記。根拠：RAE の GTG は nombre の同義語に sustantivo を挙げる。UAM 出版『Categorías léxicas en español y japonés』が nombre adjetival / nombre verbal を使う。他教材（Marugoto, Irodori）は sustantivo / adjetivo-NA。調査メモ：作業記録/2026-12-17_調査結果_nombre-sustantivo.md |
-| は **【決定 2026-11-12】** | 学習者向けは tópico に統一。tema は使わない |
-| が の説明 **【改訂 2026-12-16】** | 学習者向けも文法ガイドと同じく「complemento nominativo（主格補語）」で説明する（COMP-02 で初出時に定義）。2026-11-12 の「información nueva」方式は廃止。は は tópico。ガイドの「foco・同定」の扱いは検討中（直し方の案あり） |
+| は の呼び方 **【決定 2026-11-12、2026-12-17 に範囲を拡大】** | tópico に限る。学習者向け本文、文法ガイド、DB（内部欄を含む）のすべてで統一した |
+| が の説明 **【改訂 2026-12-16】** | 学習者向けも文法ガイドと同じく「complemento nominativo（主格補語）」で説明する（COMP-02 で初出時に定義）。2026-11-12 の「información nueva」方式は廃止。は は tópico。ガイドの「foco・同定」の扱いは 2026-12-17 に決定（下の foco の行） |
 | 既知・未知 | 2026-12-16 決定：は・が の説明に「既知／未知（conocido／desconocido）」「新／旧」の対立は使わない。理由：「何について話すか」は、聞き手が「その何が何を指すか」を分かっていること（話者と聞き手の共通理解）を前提とする。その何が実際どういうものかを知らなくてもよく、「今、何について話しているか」が分かっていれば足りる。既知／未知で語ると学習者に分かりにくくなる |
-| 文体（学習者向け本文） | 2026-12-16 決定：forma básica（基本形・普通形）／ forma cortés（です・ます）。「tono llano」「forma llana」「registro llano」は使わない。ます の呼び方は未決 |
-| 直訳（lit.） | Literalmente: «…» | — | lit.（略号は使わない） ／ 2026-12-17 決定：訳の後に「Literalmente: «…»」で日本語の語順のまま示す。は は «en cuanto a»、が は訳さず語順で示す。語順の違いで仕組みが見える文だけに付ける。例：Ana wa atama ga ii. → «Ana es inteligente.» Literalmente: «En cuanto a Ana, la cabeza, buena.» |
+| 文体（学習者向け本文） | 2026-12-16 決定：forma básica（基本形・普通形）／ forma cortés（です・ます）。「tono llano」「forma llana」「registro llano」は使わない。ます は marcador de cortesía（2026-12-17 決定。第1節） |
+| foco **【決定 2026-12-17】** | 用語として使わない。「respuesta a ¿quién? / ¿qué?」「identificación」「énfasis」で言い換える。が の説明は complemento nominativo で行い、foco はガイドの見出し・表・DB のタグからも外した。画面の focus（CSS・JS）は別の意味で対象外 |
+| pasado / perfectivo **【決定 2026-12-17】** | perfectivo に統一。単元名は「El perfectivo」「El perfectivo negativo」。対比の説明（「No es exactamente el «pasado» del español」）と、別の意味の「pasado」（invierno pasado）は残す |
+| 動詞のグループ名 **【整理 2026-12-17】** | 内部欄の「Grupo 1/2」「G1/G2」も tipo -u / tipo -ru に統一した。学習者向けには、単元0の「他の教材では Grupo 1 / Grupo 2」の1回の注記だけ |
+| 引用符の使い分け **【決定 2026-12-17】** | 文中で日本語の語そのものを指すとき、スペイン語の語と同じ綴りの3つ（yo / o / na）は直線の二重引用符 "yo" / "o" / "na" で書く（例：la posposición "o"、la expresión final "yo"）。スペイン語の語と訳は « » で書く（例：el pronombre «yo»）。例文（koohii o nomu）と太字の例は引用符なし。「no」（N の連体形の の）も紛らわしいので "no" とする。共同研究者に直線引用符の違和感がないか確認する |
+| 取り立て／格 **【決定 2026-12-17】** | は・も = posposición de realce（取り立て助詞、estructura informativa）。が・を・に・で… = posposición de caso。も は は・が・を の位置を置き換え、に・で・から… の後ろには付く。ガイド（wa-ga / mo / index）をこの説明にそろえた |
+| 言い差しの形・連接形・継続形 **【決定 2026-12-17】** | 言い差しの形（V-i/e, A-ku; 旧表記「言い切りの形」は誤り）= forma de enlace。〜連接形（V>, V-a/e, V-e/re…）= forma de conexión con el perfectivo / el negativo / el supositivo。継続形（て・で）= **forma abierta** del perfectivo / del declarativo（旧 forma continuada）。説明は terminologia#forma-abierta。「て は た に対応する文を閉じない形」であって、歴史的由来は主張しない |
+| 完了・確定 **【決定 2026-12-17】** | perfectivo の説明は「完了」を主にし、「確定」を併記する：学習者向け = «completo y fijado: un hecho terminado o un estado dado por cierto»。語は **fijado**（establecido は は・が の禁止語群に近いので避ける）。「確定」は認識的な確実さ（seguro）と取られないよう、例を添える。完了詞の名称は変更しない |
+| 用語チェック **【2026-12-17】** | 全体チェックの報告：作業記録/2026-12-17_用語チェック報告.md。修正は上の決定に沿って実施 |
+
+### 未決の用語
+
+2026-12-17 時点で、未決の用語はありません。検討事項は次の1点です。
+
+- tópico の初出：単元8（DS-COMP）の例文の注に、単元9（DS-TOP-01）の定義より前に tópico が出る箇所がある（aprendiz.json の A1-5-xxx の注）。初出の説明を足すか、順序を見直すか検討する。
 
 ## 4. 説明の方針（確定）
 

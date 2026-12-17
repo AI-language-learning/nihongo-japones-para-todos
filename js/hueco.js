@@ -1,4 +1,4 @@
-// hueco.js — «Completa la frase»: elegir la partícula o la forma que falta.
+// hueco.js — «Completa la frase»: elegir la posposición o la forma que falta.
 // Las opciones nunca incluyen un par que también sería correcto (wa/ga, da/desu).
 (function () {
   var datosEl = document.getElementById('h-datos');

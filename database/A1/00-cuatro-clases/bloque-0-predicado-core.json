@@ -26,7 +26,7 @@
       "título": "Adjetivos (A) como predicado completo",
       "objetivo": "El adjetivo japonés es predicado sin necesitar verbo. Expresa propiedades con conjugación propia.",
       "descubrimiento": "寒い, 暑い, 眠い, 痛い, おいしい. Cada una es una oración completa. En español necesitarías 'está frío', 'tengo sueño', 'duele'... ¿Cuál es la diferencia estructural?",
-      "sistematización": "Los adjetivos en japonés (clase A) funcionan directamente como predicado. No necesitan cópula. Tienen conjugación propia: 高い (afirmativo) → 高くない (negativo) → 高かった (perfectivo). Esta conjugación los distingue radicalmente de los adjetivos en español.",
+      "sistematización": "Los adjetivos en japonés (clase A) funcionan directamente como predicado. No necesitan だ. Tienen conjugación propia: 高い (afirmativo) → 高くない (negativo) → 高かった (perfectivo). Esta conjugación los distingue radicalmente de los adjetivos en español.",
       "nota_hispanohablante": "En español, el adjetivo NUNCA es predicado por sí solo: necesita 'estar/ser/tener/hacer'. En japonés, el adjetivo ES el predicado. 眠い (tengo sueño / me da sueño) no tiene equivalente verbal en español — es simplemente el adjetivo solo.",
       "ids_entradas": ["A1-0-005", "A1-0-006", "A1-0-007", "A1-0-008", "A1-0-009", "A1-0-010"]
     },
@@ -46,7 +46,7 @@
       "título": "Nombres (N) como predicado completo",
       "objetivo": "Un nombre más だ es un predicado completo. No hay 'ser/estar' — だ es simplemente la marca de predicación nominal.",
       "descubrimiento": "雨だ, 学生だ, 休みだ. ¿Es だ el verbo 'ser'? ¿Por qué no? Compara: en español 'Es lluvia' no existe — decimos 'Llueve'. En japonés 雨だ sí existe. ¿Qué dice eso sobre la gramática japonesa?",
-      "sistematización": "だ no es el verbo 'ser'. Es la expresión funcional declarativa para los núcleos Na y N. Marca que el núcleo (nombre o nombre adjetival) está funcionando como predicado. Sin だ, 雨 sería una exclamación o un tema suelto, no un predicado.",
+      "sistematización": "だ no es el verbo 'ser'. Es la expresión funcional declarativa para los núcleos Na y N. Marca que el núcleo (nombre o nombre adjetival) está funcionando como predicado. Sin だ, 雨 sería una exclamación o un tópico suelto, no un predicado.",
       "nota_hispanohablante": "En español el sustantivo como predicado requiere obligatoriamente 'ser': 'Soy estudiante', 'Es lluvia' (*). En japonés 学生だ y 雨だ son estructuras directas: N + declarativo. No hay verbo 'ser' en juego — solo la marca de predicación.",
       "ids_entradas": ["A1-0-016", "A1-0-017", "A1-0-018", "A1-0-019", "A1-0-020"]
     },
@@ -105,7 +105,7 @@
       "registro": "informal",
 
       "descubrimiento": "寒い es una oración completa. En español necesitas 'Hace frío' o 'Qué frío hace'. ¿Por qué en japonés basta con un adjetivo?",
-      "sistematización": "寒い (adjetivo, clase A) es directamente el predicado. No necesita cópula. La clase A tiene forma predicativa propia.",
+      "sistematización": "寒い (adjetivo, clase A) es directamente el predicado. No necesita だ. La clase A tiene forma predicativa propia.",
 
       "vocabulario": [
         { "jp": "寒い", "furigana": "さむい", "es": "frío (sensación)", "clase": "A", "jlpt": "N5" }
@@ -398,7 +398,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "おいしい como reacción espontánea. Una palabra, una emoción, una oración.",
-      "sistematización": "Clase A: un adjetivo solo puede expresar una reacción completa. No hay sujeto, no hay objeto, no hay verbo auxiliar.",
+      "sistematización": "Clase A: un adjetivo solo puede expresar una reacción completa. No hay sujeto, no hay complemento acusativo, no hay expresión funcional.",
 
       "vocabulario": [{ "jp": "おいしい", "furigana": "おいしい", "es": "delicioso / rico", "clase": "A", "jlpt": "N5" }],
 
@@ -433,7 +433,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "楽しい — un adjetivo que describe una experiencia emocional. Predicado completo.",
-      "sistematización": "El japonés expresa estados emocionales con adjetivos directamente: 楽しい, 悲しい, 嬉しい... Sin verbo auxiliar.",
+      "sistematización": "El japonés expresa estados emocionales con adjetivos directamente: 楽しい, 悲しい, 嬉しい... Sin expresión funcional.",
 
       "vocabulario": [{ "jp": "楽しい", "furigana": "たのしい", "es": "divertido / alegre", "clase": "A", "jlpt": "N4" }],
 
@@ -467,8 +467,8 @@
       "predicado": { "núcleo": "難しい", "clase": "A", "expresiones_funcionales": [], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
 
-      "descubrimiento": "難しい — adjetivo, predicado. El problema (el objeto) no se menciona porque ya está claro por la situación.",
-      "sistematización": "Clase A confirmada: adjetivo como predicado completo, sin referencia explícita al objeto.",
+      "descubrimiento": "難しい — adjetivo, predicado. No se dice qué es difícil (por ejemplo, el problema) porque la situación ya lo aclara.",
+      "sistematización": "Clase A confirmada: adjetivo como predicado completo, sin decir explícitamente qué es difícil.",
 
       "vocabulario": [{ "jp": "難しい", "furigana": "むずかしい", "es": "difícil", "clase": "A", "jlpt": "N4" }],
 
@@ -525,7 +525,7 @@
       "japonés": "好きだ。",
       "furigana": "すきだ。",
       "romaji": "Suki da.",
-      "español": "Me gusta. / Lo quiero.",
+      "español": "Me gusta.",
       "audio_text": "好きだ",
 
       "situación": {
@@ -542,7 +542,7 @@
 
       "vocabulario": [{ "jp": "好き", "furigana": "すき", "es": "querido / que gusta / favorito", "clase": "Na", "jlpt": "N5" }],
 
-      "notas_hispanohablante": "好きだ es uno de los casos donde la interferencia española es más fuerte: el estudiante busca un verbo equivalente a 'gustar'. No existe. 好き es un nombre adjetival que predica una propiedad de la relación entre el referente y el objeto.",
+      "notas_hispanohablante": "好きだ es uno de los casos donde la interferencia española es más fuerte: el estudiante busca un verbo equivalente a 'gustar'. No existe. 好き es un nombre adjetival: dice cómo es algo para alguien (agradable, querido), no una acción de «gustar».",
       "interferencia_española": true,
 
       "pares_contraste": ["A1-0-011", "A1-0-013"],
@@ -786,7 +786,7 @@
       "descubrimiento": "嘘 es 'mentira'. 嘘だ es una reacción emocional completa. ¿Qué tan diferente sería en español?",
       "sistematización": "嘘だ es natural en japonés como exclamación reactiva. El nombre + だ puede expresar reacciones emocionales directamente.",
 
-      "vocabulario": [{ "jp": "嘘", "furigana": "うそ", "es": "mentira / broma", "clase": "N", "jlpt": "N4" }],
+      "vocabulario": [{ "jp": "嘘", "furigana": "うそ", "es": "mentira", "clase": "N", "jlpt": "N4" }],
 
       "notas_hispanohablante": "嘘だ como exclamación es equivalente a '¡Mentira!' o '¡No me digas!' en español. Muestra que N + だ no es solo para identificarse — también expresa reacciones.",
       "interferencia_española": false,
@@ -857,7 +857,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "行く, como A, Na, N: predicado autosuficiente. ¿Qué lo hace diferente de los otros tres tipos? ¿Qué tienen en común todos?",
-      "sistematización": "Clase V: el verbo es el cuarto tipo de núcleo predicativo. A diferencia de A, V tiene conjugación de grupos (G1, G2, irregulares). A diferencia de Na y N, V no usa だ.",
+      "sistematización": "Clase V: el verbo es el cuarto tipo de núcleo predicativo. A diferencia de A, V tiene conjugación de grupos (tipo -u, tipo -ru, irregulares). A diferencia de Na y N, V no usa だ.",
 
       "vocabulario": [{ "jp": "行く", "furigana": "いく", "es": "ir", "clase": "V", "grupo": 1, "jlpt": "N5" }],
 
@@ -892,7 +892,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "El verbo V, como A, puede expresar una reacción o situación sin mencionar a nadie explícitamente.",
-      "sistematización": "Clase V confirma el patrón: predicado autosuficiente, sin sujeto gramatical, sin cópula.",
+      "sistematización": "Clase V confirma el patrón: predicado autosuficiente, sin sujeto gramatical, sin だ.",
 
       "vocabulario": [{ "jp": "寝る", "furigana": "ねる", "es": "dormir / acostarse", "clase": "V", "grupo": 2, "jlpt": "N5" }],
 
@@ -927,7 +927,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": null,
-      "sistematización": "V: predicado verbal sin complemento explícito — el objeto (lo que se bebe) es recuperable del contexto.",
+      "sistematización": "V: predicado verbal sin complemento explícito — el complemento acusativo (lo que se bebe) es recuperable del contexto.",
 
       "vocabulario": [{ "jp": "飲む", "furigana": "のむ", "es": "beber / tomar", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null,
@@ -1085,7 +1085,7 @@
       "japonés": "夢だ。",
       "furigana": "ゆめだ。",
       "romaji": "Yume da.",
-      "español": "Es un sueño. / ¡Qué sueño!",
+      "español": "Es un sueño. / ¡Es un sueño hecho realidad!",
       "audio_text": "夢だ",
 
       "situación": {

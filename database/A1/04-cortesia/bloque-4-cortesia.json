@@ -37,9 +37,9 @@
     {
       "id": "DS-CRT-04",
       "título": "Clase V con ます",
-      "objetivo": "V + ます: el masu-stem verbal más ます. El masu-stem varía entre G1 y G2.",
+      "objetivo": "V + ます: el masu-stem verbal más ます. El masu-stem varía entre tipo -u y tipo -ru.",
       "descubrimiento": "食べます, 行きます, 飲みます, 見ます, します. ¿Cuál es el masu-stem de cada uno? ¿Es el mismo que el stem negativo?",
-      "sistematización": "V + ます: masu-stem + ます. Para G2: masu-stem = stem negativo (食べ-). Para G1: masu-stem termina en -i (行き-, 飲み-, 話し-). No es el mismo que el stem negativo (行か-, 飲ま-).",
+      "sistematización": "V + ます: masu-stem + ます. Para tipo -ru: masu-stem = stem negativo (食べ-). Para tipo -u: masu-stem termina en -i (行き-, 飲み-, 話し-). No es el mismo que el stem negativo (行か-, 飲ま-).",
       "ids_entradas": ["A1-4-012", "A1-4-013", "A1-4-014", "A1-4-015", "A1-4-021"]
     },
     {
@@ -244,12 +244,12 @@
       "predicado": { "núcleo": "行く", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ます"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "formal",
       "descubrimiento": "行く → 行きます. El masu-stem de 行く es 行き-. ¿Es el mismo que el stem negativo 行か-?",
-      "sistematización": "G1: el masu-stem (行き-) es diferente del stem negativo (行か-). El masu-stem siempre termina en vocal -i. Stem negativo: vocal → -a.",
+      "sistematización": "tipo -u: el masu-stem (行き-) es diferente del stem negativo (行か-). El masu-stem siempre termina en vocal -i. Stem negativo: vocal → -a.",
       "vocabulario": [{ "jp": "行く", "furigana": "いく", "es": "ir", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-0-021", "A1-4-004"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "grupo1", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "tipo-u", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-4-013", "bloque": 4, "conjunto": "DS-CRT-04", "clase": "V",
@@ -260,12 +260,12 @@
       "predicado": { "núcleo": "飲む", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ます"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "formal",
       "descubrimiento": "飲む: stem neg. 飲ま-, masu-stem 飲み-. Ambos terminan distinto. El masu-stem siempre en -i.",
-      "sistematización": "G1: masu-stem = stem consonántico + i. 飲む → 飲み + ます.",
+      "sistematización": "tipo -u: masu-stem = stem consonántico + i. 飲む → 飲み + ます.",
       "vocabulario": [{ "jp": "飲む", "furigana": "のむ", "es": "beber / tomar", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-4-012"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "grupo1", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "tipo-u", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-4-014", "bloque": 4, "conjunto": "DS-CRT-04", "clase": "V",
@@ -275,13 +275,13 @@
       "situación": { "descripción": "Tu sensei te pregunta si ves las noticias en japonés.", "tipo": "responder sobre hábito — registro formal", "entorno": "clase" },
       "predicado": { "núcleo": "見る", "clase": "V", "grupo": 2, "expresiones_funcionales": ["ます"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "formal",
-      "descubrimiento": "見る (G2): masu-stem 見- y stem negativo 見-. ¡Son idénticos! ¿Por qué en G2 los dos stems coinciden?",
-      "sistematización": "G2: masu-stem = stem negativo = stem general. 見 + ます = 見ます. La regularidad total del G2 se extiende también al registro cortés.",
+      "descubrimiento": "見る (tipo -ru): masu-stem 見- y stem negativo 見-. ¡Son idénticos! ¿Por qué en tipo -ru los dos stems coinciden?",
+      "sistematización": "tipo -ru: masu-stem = stem negativo = stem general. 見 + ます = 見ます. La regularidad total del tipo -ru se extiende también al registro cortés.",
       "vocabulario": [{ "jp": "見る", "furigana": "みる", "es": "ver / mirar", "clase": "V", "grupo": 2, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-4-004", "A1-4-012"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "grupo2", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "ます", "tipo-ru", "DS-CRT-04"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-4-015", "bloque": 4, "conjunto": "DS-CRT-04", "clase": "V",
@@ -377,7 +377,7 @@
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-4-012", "A1-4-019"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "negativo", "ません", "grupo1", "DS-CRT-05"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "cortés", "negativo", "ません", "tipo-u", "DS-CRT-05"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-4-021", "bloque": 4, "conjunto": "DS-CRT-04", "clase": "V",

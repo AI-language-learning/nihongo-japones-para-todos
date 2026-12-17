@@ -5,7 +5,7 @@
 
   "principio_organizador": "Cada clase tiene su patrón de negación propio, pero no son cuatro sistemas arbitrarios — son el resultado lógico de la estructura predicativa de cada clase: A niega su propio stem; Na y N niegan a través de じゃ(ない) porque ambas usan だ; V niega a través de su propio stem negativo.",
 
-  "nota_sobre_ない": "ない no es una partícula negativa inerte como el 'no' español. ない es un adjetivo de la clase A con conjugación propia: ない → なかった (perfectivo), なく (forma de conexión). Esto se confirma en el Bloque 3.",
+  "nota_sobre_ない": "ない no es una palabra negativa inerte como el 'no' español. ない es un adjetivo de la clase A con conjugación propia: ない → なかった (perfectivo), なく (forma de conexión). Esto se confirma en el Bloque 3.",
 
   "conjuntos": [
     {
@@ -42,18 +42,18 @@
     },
     {
       "id": "DS-NEG-05",
-      "título": "La negación verbal (V) — Grupo 2",
-      "objetivo": "Grupo 2: stem + ない. La regularidad total del Grupo 2.",
+      "título": "La negación verbal (V) — tipo -ru",
+      "objetivo": "tipo -ru: stem + ない. La regularidad total del tipo -ru.",
       "descubrimiento": "食べない, 見ない, 寝ない, 起きない. Todos quitan -る y añaden -ない. ¿Cuál es el stem de 起きる?",
-      "sistematización": "Grupo 2 (ichidan): stem = infinitivo sin -る. 食べる→食べ, 見る→見, 寝る→寝, 起きる→起き. Stem + ない.",
+      "sistematización": "tipo -ru (ichidan): stem = infinitivo sin -る. 食べる→食べ, 見る→見, 寝る→寝, 起きる→起き. Stem + ない.",
       "ids_entradas": ["A1-1-017", "A1-1-018", "A1-1-019"]
     },
     {
       "id": "DS-NEG-06",
-      "título": "La negación verbal (V) — Grupo 1 e irregulares",
-      "objetivo": "Grupo 1: la vocal final del stem cambia a -a. Irregulares: しない, こない.",
+      "título": "La negación verbal (V) — tipo -u e irregulares",
+      "objetivo": "tipo -u: la vocal final del stem cambia a -a. Irregulares: しない, こない.",
       "descubrimiento": "行かない (-ku→-ka), 飲まない (-mu→-ma), 読まない (-mu→-ma), 話さない (-su→-sa). ¿El patrón? La vocal cambia a -a. ¿Y する? ¿Y 来る?",
-      "sistematización": "Grupo 1: última mora del stem → mora equivalente en -a. Irregulares: する→しない (stem し-), 来る→来ない(こない) (stem こ-).",
+      "sistematización": "tipo -u: última mora del stem → mora equivalente en -a. Irregulares: する→しない (stem し-), 来る→来ない(こない) (stem こ-).",
       "ids_entradas": ["A1-1-020", "A1-1-021", "A1-1-022", "A1-1-023", "A1-1-024", "A1-1-025", "A1-1-026"]
     }
   ],
@@ -68,7 +68,7 @@
       "predicado": { "núcleo": "寒い", "clase": "A", "expresiones_funcionales": ["くない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "寒い → 寒くない. La -い se convierte en -く y se añade ない. ¿Por qué -く y no simplemente +ない?",
-      "sistematización": "La forma -く es la forma de conexión (連用形) de los adjetivos A. ない, que es también un adjetivo A, se adjunta a esta forma. Esto demuestra que ない ES un adjetivo.",
+      "sistematización": "La forma -く es la forma de enlace (連用形) de los adjetivos A. ない, que es también un adjetivo A, se adjunta a esta forma. Esto demuestra que ない ES un adjetivo.",
       "vocabulario": [{ "jp": "寒い", "furigana": "さむい", "es": "frío", "clase": "A", "jlpt": "N5" }],
       "notas_hispanohablante": "En español la negación 'no' es invariable y no afecta la forma del adjetivo. En japonés, el adjetivo mismo cambia de forma para acoger la negación: -い → -く.",
       "interferencia_española": true,
@@ -119,13 +119,13 @@
       "predicado": { "núcleo": "食べる", "clase": "V", "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "食べる → 食べない. Se quita -る y se añade -ない. Diferente de A (くない) y de Na/N (じゃない). El V tiene su propia manera de negar.",
-      "sistematización": "V Grupo 2: stem (= infinitivo sin -る) + ない. 食べ + ない = 食べない.",
+      "sistematización": "V tipo -ru: stem (= infinitivo sin -る) + ない. 食べ + ない = 食べない.",
       "vocabulario": [{ "jp": "食べる", "furigana": "たべる", "es": "comer", "clase": "V", "grupo": 2, "jlpt": "N5" }],
       "notas_hispanohablante": "Las cuatro negaciones son distintas entre sí, pero cada una es regular dentro de su clase. No son arbitrarias — reflejan la estructura de cada clase.",
       "interferencia_española": false,
       "pares_contraste": ["A1-0-004", "A1-1-001", "A1-1-002", "A1-1-003"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo2", "DS-NEG-01"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-ru", "DS-NEG-01"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-005", "bloque": 1, "conjunto": "DS-NEG-02", "clase": "A",
@@ -151,7 +151,7 @@
       "situación": { "descripción": "Pruebas algo. No te gusta el sabor.", "tipo": "reacción negativa a sabor", "entorno": "comida" },
       "predicado": { "núcleo": "おいしい", "clase": "A", "expresiones_funcionales": ["くない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "おいしくない — reacción directa. Sin sujeto, sin objeto explícito.",
+      "descubrimiento": "おいしくない — reacción directa. Sin sujeto, sin complemento acusativo explícito.",
       "sistematización": "A negativo: mismo patrón. おいしい → おいし + くない.",
       "vocabulario": [{ "jp": "おいしい", "furigana": "おいしい", "es": "delicioso", "clase": "A", "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
@@ -327,13 +327,13 @@
       "situación": { "descripción": "Alguien te pregunta si ves las noticias. No las ves.", "tipo": "negar hábito", "entorno": "casual" },
       "predicado": { "núcleo": "見る", "clase": "V", "grupo": 2, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "見る (G2) → 見ない. Stem 見 + ない.",
-      "sistematización": "Grupo 2: stem (infinitivo sin -る) + ない. 見 + ない = 見ない.",
+      "descubrimiento": "見る (tipo -ru) → 見ない. Stem 見 + ない.",
+      "sistematización": "tipo -ru: stem (infinitivo sin -る) + ない. 見 + ない = 見ない.",
       "vocabulario": [{ "jp": "見る", "furigana": "みる", "es": "ver / mirar", "clase": "V", "grupo": 2, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-004", "A1-1-018", "A1-1-019"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo2", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-ru", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-018", "bloque": 1, "conjunto": "DS-NEG-05", "clase": "V",
@@ -343,12 +343,12 @@
       "situación": { "descripción": "Es tarde. Tu amigo insiste en que te duermas. No tienes sueño.", "tipo": "resistir sugerencia", "entorno": "casa" },
       "predicado": { "núcleo": "寝る", "clase": "V", "grupo": 2, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": null, "sistematización": "寝る (G2) → 寝ない. Stem 寝 + ない.",
+      "descubrimiento": null, "sistematización": "寝る (tipo -ru) → 寝ない. Stem 寝 + ない.",
       "vocabulario": [{ "jp": "寝る", "furigana": "ねる", "es": "dormir / acostarse", "clase": "V", "grupo": 2, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-004", "A1-1-017"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo2", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-ru", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-019", "bloque": 1, "conjunto": "DS-NEG-05", "clase": "V",
@@ -358,13 +358,13 @@
       "situación": { "descripción": "Suena el despertador. Decides quedarte en la cama.", "tipo": "resistir obligación", "entorno": "dormitorio" },
       "predicado": { "núcleo": "起きる", "clase": "V", "grupo": 2, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "起きる (G2) → 起きない. Stem 起き + ない. El Grupo 2 es completamente regular.",
-      "sistematización": "Grupo 2 confirmado: siempre stem + ない. Sin variaciones.",
+      "descubrimiento": "起きる (tipo -ru) → 起きない. Stem 起き + ない. El tipo -ru es completamente regular.",
+      "sistematización": "tipo -ru confirmado: siempre stem + ない. Sin variaciones.",
       "vocabulario": [{ "jp": "起きる", "furigana": "おきる", "es": "levantarse / despertarse", "clase": "V", "grupo": 2, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-017", "A1-1-018"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo2", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-ru", "DS-NEG-05"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-020", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
@@ -374,14 +374,14 @@
       "situación": { "descripción": "El profesor explica una regla gramatical. No la entiendes.", "tipo": "expresar incomprensión", "entorno": "aula" },
       "predicado": { "núcleo": "分かる", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "分かる termina en -る como los verbos Grupo 2. ¿Es G2? No: 分か(ru) → 分か(ra) + ない = 分からない. La vocal -u cambia a -a. Es Grupo 1.",
-      "sistematización": "分かる: G1 con terminación -ru (no confundir con G2). La prueba es la negación: G2 → stem + ない; G1-ru → vocal -u cambia a -a → 分からない.",
+      "descubrimiento": "分かる termina en -る como los verbos tipo -ru. ¿Es tipo -ru? No: 分か(ru) → 分か(ra) + ない = 分からない. La vocal -u cambia a -a. Es tipo -u.",
+      "sistematización": "分かる: tipo -u con terminación -ru (no confundir con tipo -ru). La prueba es la negación: tipo -ru → stem + ない; tipo -u (-ru) → vocal -u cambia a -a → 分からない.",
       "vocabulario": [{ "jp": "分かる", "furigana": "わかる", "es": "entender / comprender", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": "分からない es una de las frases más frecuentes del japonés cotidiano. Vale memorizarla directamente.",
       "interferencia_española": false,
       "pares_contraste": ["A1-0-029", "A1-1-021"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo1", "DS-NEG-06", "G1-ru-trampa"], "creado": "2026-04-23", "versión": 2 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-u", "DS-NEG-06", "tipo-u-trampa"], "creado": "2026-04-23", "versión": 2 }
     },
     {
       "id": "A1-1-021", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
@@ -391,13 +391,13 @@
       "situación": { "descripción": "Te invitan a una fiesta. No tienes ganas de ir.", "tipo": "rechazar invitación", "entorno": "casual" },
       "predicado": { "núcleo": "行く", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "行く (G1) → 行かない (-ku → -ka). La consonante k no cambia; la vocal u → a.",
-      "sistematización": "Grupo 1: el stem consonántico permanece; solo la vocal cambia a -a. 行く: consonante k, vocal u → a → 行か + ない.",
+      "descubrimiento": "行く (tipo -u) → 行かない (-ku → -ka). La consonante k no cambia; la vocal u → a.",
+      "sistematización": "tipo -u: el stem consonántico permanece; solo la vocal cambia a -a. 行く: consonante k, vocal u → a → 行か + ない.",
       "vocabulario": [{ "jp": "行く", "furigana": "いく", "es": "ir", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-0-021", "A1-1-004", "A1-1-022"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo1", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-u", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-022", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
@@ -407,13 +407,13 @@
       "situación": { "descripción": "Te ofrecen alcohol. No bebes.", "tipo": "rechazar ofrecimiento", "entorno": "social" },
       "predicado": { "núcleo": "飲む", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
-      "descubrimiento": "飲む (G1) → 飲まない (-mu → -ma). Misma lógica: vocal u → a.",
-      "sistematización": "Grupo 1: 飲む → 飲ま + ない. La vocal de la última mora (-u) cambia a -a en todos los Grupo 1.",
+      "descubrimiento": "飲む (tipo -u) → 飲まない (-mu → -ma). Misma lógica: vocal u → a.",
+      "sistematización": "tipo -u: 飲む → 飲ま + ない. La vocal de la última mora (-u) cambia a -a en todos los verbos tipo -u.",
       "vocabulario": [{ "jp": "飲む", "furigana": "のむ", "es": "beber / tomar", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-021", "A1-1-023"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo1", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-u", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-023", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
@@ -424,12 +424,12 @@
       "predicado": { "núcleo": "読む", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "読む → 読まない. Mismo patrón -mu→-ma que 飲む. ¿Ves que todos los verbos en -mu siguen el mismo patrón?",
-      "sistematización": "Verbos en -mu (G1): la mora -mu → -ma en todos. 読む, 飲む, 住む, 頼む... todos siguen este patrón.",
+      "sistematización": "Verbos en -mu (tipo -u): la mora -mu → -ma en todos. 読む, 飲む, 住む, 頼む... todos siguen este patrón.",
       "vocabulario": [{ "jp": "読む", "furigana": "よむ", "es": "leer", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-022", "A1-1-024"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo1", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-u", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-024", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
@@ -440,19 +440,19 @@
       "predicado": { "núcleo": "話す", "clase": "V", "grupo": 1, "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "話す → 話さない (-su → -sa). La vocal -u cambia a -a. Compara: -ku→-ka, -mu→-ma, -su→-sa. ¿La regla?",
-      "sistematización": "Regla unificada del G1: la vocal de la última mora cambia a -a. -ku→-ka, -mu→-ma, -su→-sa, -ru→-ra, -tsu→-ta, -u→-wa.",
+      "sistematización": "Regla unificada del tipo -u: la vocal de la última mora cambia a -a. -ku→-ka, -mu→-ma, -su→-sa, -ru→-ra, -tsu→-ta, -u→-wa.",
       "vocabulario": [{ "jp": "話す", "furigana": "はなす", "es": "hablar / contar", "clase": "V", "grupo": 1, "jlpt": "N5" }],
       "notas_hispanohablante": null, "interferencia_española": false,
       "pares_contraste": ["A1-1-021", "A1-1-022", "A1-1-023"],
       "calidad": { "naturalidad": 3, "validado": false },
-      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "grupo1", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
+      "metadatos": { "jlpt": "N5", "tags": ["V", "negativo", "ない", "tipo-u", "DS-NEG-06"], "creado": "2026-04-23", "versión": 1 }
     },
     {
       "id": "A1-1-025", "bloque": 1, "conjunto": "DS-NEG-06", "clase": "V",
       "japonés": "しない。", "furigana": "しない。", "romaji": "Shinai.",
       "español": "No lo hago. / No hago (eso).",
       "audio_text": "しない",
-      "situación": { "descripción": "Alguien te pregunta si haces ejercicio. Nunca haces.", "tipo": "negar hábito", "entorno": "casual" },
+      "situación": { "descripción": "Alguien te pregunta si haces ejercicio. Nunca haces ejercicio.", "tipo": "negar hábito", "entorno": "casual" },
       "predicado": { "núcleo": "する", "clase": "V", "grupo": "irregular", "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "する → しない (¡no *さない!). El stem negativo de する es し-, irregular. ¿Y 来る?",
@@ -469,7 +469,7 @@
       "japonés": "来ない。", "furigana": "こない。", "romaji": "Konai.",
       "español": "No viene. / No va a venir.",
       "audio_text": "来ない",
-      "situación": { "descripción": "Esperabas a un amigo. Pasa el tiempo y no aparece.", "tipo": "constatar ausencia", "entorno": "casual" },
+      "situación": { "descripción": "Esperabas a un amigo. Pasaba el tiempo y no aparecía.", "tipo": "constatar ausencia", "entorno": "casual" },
       "predicado": { "núcleo": "来る", "clase": "V", "grupo": "irregular", "expresiones_funcionales": ["ない"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
       "descubrimiento": "来る → 来ない (こない). El stem negativo es こ-, irregular. Compara: する→しない (stem し-), 来る→来ない (stem こ-). Dos irregulares, dos stems distintos.",
