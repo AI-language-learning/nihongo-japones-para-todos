@@ -1,0 +1,188 @@
+{
+  "bloque": 10,
+  "título": "Yonda hon — la frase delante del nombre",
+  "entradas": [
+    {
+      "id": "A1-10-001",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "読む本",
+      "furigana": "よむほん",
+      "romaji": "Yomu hon",
+      "español": "El libro que voy a leer",
+      "audio_text": "読む本",
+      "situación": {
+        "descripción": "Señalas lo que tienes pendiente."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        },
+        {
+          "jp": "本",
+          "furigana": "ほん",
+          "es": "libro",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-002",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "読んだ本",
+      "furigana": "よんだほん",
+      "romaji": "Yonda hon",
+      "español": "El libro que leí",
+      "audio_text": "読んだ本",
+      "situación": {
+        "descripción": "Hablas de una lectura."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        },
+        {
+          "jp": "本",
+          "furigana": "ほん",
+          "es": "libro",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-003",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "読まなかった本",
+      "furigana": "よまなかったほん",
+      "romaji": "Yomanakatta hon",
+      "español": "El libro que no leí",
+      "audio_text": "読まなかった本",
+      "situación": {
+        "descripción": "Encuentras un libro olvidado."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        },
+        {
+          "jp": "本",
+          "furigana": "ほん",
+          "es": "libro",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-004",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "寝ている人",
+      "furigana": "ねているひと",
+      "romaji": "Nete iru hito",
+      "español": "La persona que está durmiendo",
+      "audio_text": "寝ている人",
+      "situación": {
+        "descripción": "Señalas a alguien en el tren."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "寝る",
+          "furigana": "ねる",
+          "es": "acostarse, dormir",
+          "clase": "V"
+        },
+        {
+          "jp": "人",
+          "furigana": "ひと",
+          "es": "persona",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-005",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "読まなかったよ。",
+      "furigana": "よまなかったよ。",
+      "romaji": "Yomanakatta yo.",
+      "español": "No lo leí, ¿eh?",
+      "audio_text": "読まなかったよ",
+      "situación": {
+        "descripción": "Te preguntan si lo leíste."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-006",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "V",
+      "japonés": "読まなかった本だよ。",
+      "furigana": "よまなかったほんだよ。",
+      "romaji": "Yomanakatta hon da yo.",
+      "español": "Es el libro que no leí, ¿eh?",
+      "audio_text": "読まなかった本だよ",
+      "situación": {
+        "descripción": "Te preguntan qué libro es."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        },
+        {
+          "jp": "本",
+          "furigana": "ほん",
+          "es": "libro",
+          "clase": "N"
+        }
+      ]
+    }
+  ],
+  "conjuntos": [
+    {
+      "id": "DS-MOD-01",
+      "título": "Yonda hon — la frase delante del nombre",
+      "ids_entradas": [
+        "A1-10-001",
+        "A1-10-002",
+        "A1-10-003",
+        "A1-10-004",
+        "A1-10-005",
+        "A1-10-006"
+      ]
+    }
+  ]
+}

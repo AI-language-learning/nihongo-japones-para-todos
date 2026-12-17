@@ -35,6 +35,7 @@ DB_FILES = [
     "database/A1/07-finales/bloque-7-finales.json",
     "database/A1/08-teiru/bloque-8-teiru.json",
     "database/A1/09-te/bloque-9-te.json",
+    "database/A1/10-nombre/bloque-10-nombre.json",
 ]
 
 OUTPUT_DIR = Path("lecciones")
@@ -45,10 +46,10 @@ CLASS_NAMES = {"A": "Adjetivo", "Na": "Nombre adjetival", "N": "Nombre", "V": "V
 # Qué escritura va en grande al abrir la lección: "alfa", "kana" o "kanji".
 # Plan: bloques 4-5 → "kana", 6-7 → "kanji", cuando exista la sección «kana de hoy».
 MODO_POR_BLOQUE = {0: "alfa", 1: "alfa", 2: "alfa", 3: "alfa",
-                   4: "kana", 5: "kana", 6: "kanji", 7: "kanji", 8: "kanji", 9: "kanji"}
+                   4: "kana", 5: "kana", 6: "kanji", 7: "kanji", 8: "kanji", 9: "kanji", 10: "kanji"}
 # Unidades 4-6 (bloques 1-3): alfabeto grande, kana algo mayor. Unidades 9-10 (bloques 6-7): alfabeto oculto hasta pulsar.
 BLOQUES_KANA_MEDIO = {1, 2, 3}
-BLOQUES_ALFA_OCULTO = {6, 7, 8, 9}
+BLOQUES_ALFA_OCULTO = {6, 7, 8, 9, 10}
 
 # Bloques en los que se muestra la pista «Suena como …»
 BLOQUES_CON_PISTA = {0, 1}
@@ -201,7 +202,7 @@ def sin_punto(texto):
 
 
 # ─────────────────────────────────────────────
-# UNIDADES DEL CURSO (12). Los bloques 0–9 de la base de datos son las unidades 3–12.
+# UNIDADES DEL CURSO (13). Los bloques 0–10 de la base de datos son las unidades 3–13.
 # ─────────────────────────────────────────────
 UNIDADES = [
     # (nº, título, qué podrás hacer, ejemplo romaji, ejemplo es, bloque BD o None, enlace fijo)
@@ -229,8 +230,10 @@ UNIDADES = [
      "Tabete iru.", "Estoy comiendo.", 8, None),
     (12, "Unir partes en una oración", "Seguir la frase sin cerrarla, con te.",
      "Tabete, neru.", "Como y me acuesto.", 9, None),
+    (13, "Describir un nombre", "Decir «el libro que leí» poniendo la frase delante.",
+     "Yonda hon.", "El libro que leí.", 10, None),
 ]
-AP_BLOQUES = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)   # bloques cuyas notas ya están reescritas para estudiantes
+AP_BLOQUES = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)   # bloques cuyas notas ya están reescritas para estudiantes
 UNIDAD_DE_BLOQUE = {u[5]: u for u in UNIDADES if u[5] is not None}
 
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -713,7 +716,7 @@ def render_index(all_conjuntos):
 
 
 def render_mapa(todos):
-    """aprender/index.html: el mapa de las 12 unidades."""
+    """aprender/index.html: el mapa de las 13 unidades."""
     por_bloque = {}
     for _, num, conj, entries in todos:
         por_bloque.setdefault(num, []).append(conj)
@@ -761,7 +764,7 @@ def render_mapa(todos):
 <header class="cab">
   <div class="ancho">
     <h1>Mapa del curso</h1>
-    <p class="lead">Doce unidades cortas. Empiezas por los sonidos y terminas hablando con naturalidad. Puedes seguir el orden o saltar a la que necesites.</p>
+    <p class="lead">Trece unidades cortas. Empiezas por los sonidos y terminas hablando con naturalidad. Puedes seguir el orden o saltar a la que necesites.</p>
     <p><a href="../lecciones/leccion-ds-core-01.html" class="boton">▶ Empezar la primera lección</a>
        <a href="../lecciones/index.html" class="enlace2">Ver todas las lecciones</a></p>
   </div>

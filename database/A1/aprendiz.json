@@ -394,5 +394,11 @@
     "lead": "Ya conoces te por tabete iru. Con te también puedes unir dos partes en una sola oración.",
     "descubrimiento": "¿Dónde termina cada frase?\n\nCompara **taberu** con **tabete**. ¿Puedes parar en tabete?",
     "sistematización": "**Te** (o **de**) fija una parte como base de lo que sigue, **sin cerrar la oración**. El final decide el tiempo: tabete, neru (como y me acuesto); tabete, neta (comí y me acosté).\n\nCon acciones, lo primero ocurre y después lo segundo: tabete, neru.\n\nCon cualidades, las dos valen a la vez: yasukute, oishii.\n\nA veces lo primero es la razón de lo segundo: tanoshikute, jikan o wasureta. La relación la da el contexto."
+  },
+  "DS-MOD-01": {
+    "título": "Yonda hon: el libro que leí",
+    "lead": "En japonés, lo que describe al nombre va delante, sin «que».",
+    "descubrimiento": "Compara **yomanakatta yo** con **yomanakatta hon da yo**.\n\n¿Adónde se ha ido yo?",
+    "sistematización": "La expresión funcional (**nai, ta, iru**) se queda con su parte, también delante del nombre: yomanakatta hon, nete iru hito.\n\nLa expresión final (**yo, ne, ka**) va **al final de toda la frase**: yomanakatta hon da yo.\n\nNo se dice «yomanakatta yo hon»: delante del nombre la frase todavía no ha terminado."
   }
 }

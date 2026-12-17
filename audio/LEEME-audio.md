@@ -13,6 +13,7 @@ de almacenamiento (siempre sujeto a los Términos de servicio de AWS).
   - `2-resto.html`: A1-7-016, unidad 2 (E2-001…004), frases sueltas (`audio/extra/`) y los 107 kana (`audio/kana/`).
     Para los kana: **K** = katakana en `pron-kana`, **H** = hiragana tal cual.
 - `3-tei-te.html` (2026-12-17): las 9 frases de ている y て (A1-8-*, A1-9-*). El autor eligió A en las 9 (`seleccion-tei-te.json`).
+- `4-mod.html` (2026-12-17): las 6 frases de la unidad 13 (A1-10-*), elegidas por el autor.
 - Los ZIP generados por las páginas se copiaron a `audio/` con los mismos nombres de archivo.
 
 ## Importante

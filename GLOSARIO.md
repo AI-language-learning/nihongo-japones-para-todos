@@ -126,3 +126,5 @@
 - 生成時に、各例文のローマ字とふりがなが一致するかを自動で照合する。不一致は一覧で表示される。
 - 公開前に `python3 tools/check_links.py .` を実行し、リンク切れ0を確認する。
 - 例文は著者が自然さを確認したら、データベースの `calidad.validado` を `true` にする。
+
+**Romaji de て・で（2026-12-17）**: て se escribe unido al núcleo: tabete iru, futte iru, yonde. で de だ va separado, como だ: shizuka de.
