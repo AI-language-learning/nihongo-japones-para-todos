@@ -38,7 +38,7 @@ DB_FILES = [
 OUTPUT_DIR = Path("lecciones")
 OUTPUT_DIR.mkdir(exist_ok=True)
 
-CLASS_NAMES = {"A": "Adjetivo", "Na": "Nominal adjetival", "N": "Nominal", "V": "Verbo"}
+CLASS_NAMES = {"A": "Adjetivo", "Na": "Nombre adjetival", "N": "Nombre", "V": "Verbo"}
 
 # Qué escritura va en grande al abrir la lección: "alfa", "kana" o "kanji".
 # Plan: bloques 4-5 → "kana", 6-7 → "kanji", cuando exista la sección «kana de hoy».

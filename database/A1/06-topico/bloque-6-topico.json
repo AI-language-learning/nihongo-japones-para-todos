@@ -1,16 +1,16 @@
 {
   "bloque": 6,
   "título": "話題 — El tópico は y su contraste con が",
-  "descripción": "は no es posposición de complemento — es marcador de tópico. El descubrimiento central: は y が son radicalmente distintos. は puede reemplazar a が, を, に y otros complementos cuando el nominal se convierte en tema del discurso.",
+  "descripción": "は no es posposición de complemento — es marcador de tópico. El descubrimiento central: は y が son radicalmente distintos. は puede reemplazar a が, を, に y otros complementos cuando el nombre se convierte en tema del discurso.",
   "principio_organizador": "El tópico (話題) es el elemento sobre el que versa la oración. En japonés cualquier elemento puede convertirse en tópico marcándolo con は. Cuando は sustituye a が o を, el predicado no cambia — solo cambia la estructura informativa. Esta distinción は/が no tiene equivalente directo en español.",
-  "nota_sobre_は_vs_が": "La distinción opera en dos dimensiones: (1) は = tópico (lo conocido/el tema), が = foco (información nueva). (2) は puede indicar contraste implícito. Esta entrada cubre la función tópico básica; el contraste es secundario.",
+  "nota_sobre_は_vs_が": "La distinción opera en dos dimensiones: (1) は = tópico (de qué hablamos), が = complemento nominativo (la palabra a la que apunta el predicado). (2) は puede indicar contraste implícito. Esta entrada cubre la función tópico básica; el contraste es secundario.",
 
-  "nota_sobre_の_nominalizador": "の como nominalizador aparece por primera vez en A1-6-012 (暑いのは嫌いだ). の convierte cualquier predicado en un nominal: 暑いの = 'lo caluroso / el calor', 食べるの = 'el comer'. Esta función es altamente productiva en japonés conversacional. No es una posposición de complemento — es un operador de nominalización que permite que un predicado funcione como nominal en cualquier posición.",
+  "nota_sobre_の_nominalizador": "の como nominalizador aparece por primera vez en A1-6-012 (暑いのは嫌いだ). の convierte cualquier predicado en un nombre: 暑いの = 'lo caluroso / el calor', 食べるの = 'el comer'. Esta función es altamente productiva en japonés conversacional. No es una posposición de complemento — es un operador de nominalización que permite que un predicado funcione como nombre en cualquier posición.",
   "conjuntos": [
     {
       "id": "DS-TOP-01",
       "título": "は como tópico — de qué se habla",
-      "objetivo": "は no indica quién realiza la acción — indica de qué o de quién se habla. Diferencia con が: が introduce información nueva; は retoma información establecida.",
+      "objetivo": "は no indica quién realiza la acción — indica de qué o de quién se habla. Diferencia con が: は dice de qué hablamos; が marca el complemento nominativo, la palabra a la que apunta el predicado.",
       "descubrimiento": "寿司はおいしい / 猫は好きだ / 私は学生だ. En cada caso, el elemento con は es el tema. ¿Cuál sería el equivalente con が? ¿Cambia el significado?",
       "sistematización": "は = marcador de tópico. Función: 'hablando de X...' / 'en cuanto a X...'. No marca función gramatical — esa información queda implícita en la relación con el predicado.",
       "ids_entradas": ["A1-6-001","A1-6-002","A1-6-003","A1-6-004"]
@@ -18,9 +18,9 @@
     {
       "id": "DS-TOP-02",
       "título": "は sustituyendo a が",
-      "objetivo": "Cuando el nominal que llevaría が se convierte en tópico, が desaparece y aparece は.",
+      "objetivo": "Cuando el nombre que llevaría が se convierte en tópico, が desaparece y aparece は.",
       "descubrimiento": "日本語が分かる → 日本語は分かる. 猫が好きだ → 猫は好きだ. ¿Qué cambia en el significado?",
-      "sistematización": "が → は: el nominal pasa de foco (nuevo) a tópico (establecido). Con は aparece contraste implícito: 'esto sí, pero no necesariamente lo demás'.",
+      "sistematización": "が → は: el nombre pasa de complemento nominativo (が) a tópico (は). Con は aparece contraste implícito: 'esto sí, pero no necesariamente lo demás'.",
       "ids_entradas": ["A1-6-005","A1-6-006","A1-6-007"]
     },
     {
@@ -44,7 +44,7 @@
       "título": "私は vs 私が — el contraste paradigmático",
       "objetivo": "El par 私は/私が concentra toda la distinción tópico/foco. También: interrogativos siempre usan が.",
       "descubrimiento": "私は田中です (presentación). 私が田中です (énfasis). 誰が来た → 田中さんが来た. ¿Por qué が en las preguntas de identidad?",
-      "sistematización": "私は: yo soy el tópico (presentación neutra). 私が: yo soy el foco (énfasis exclusivo). Interrogativos de identidad (誰が/何が): siempre が porque la respuesta es siempre información nueva.",
+      "sistematización": "私は: yo soy el tópico (presentación neutra). 私が: yo soy el complemento nominativo (con énfasis exclusivo). Interrogativos de identidad (誰が/何が): siempre が porque la pregunta busca la palabra a la que apunta el predicado.",
       "ids_entradas": ["A1-6-013","A1-6-014","A1-6-015","A1-6-016"]
     }
   ],
@@ -60,7 +60,7 @@
       "tópico": {"núcleo": "寿司","furigana": "すし","función_subyacente": "が","nota": "は establece 寿司 como tema de valoración"},
       "registro": "informal",
       "descubrimiento": "寿司はおいしい — は después de 寿司. ¿Podría decirse 寿司がおいしい? ¿Cuándo usarías uno y cuándo el otro?",
-      "sistematización": "寿司はおいしい: は establece el sushi como tema. 寿司がおいしい: が presenta el sushi como información nueva (responde a '¿qué está rico?'). Con は, el sushi ya es el tema establecido.",
+      "sistematización": "寿司はおいしい: は establece el sushi como tema. 寿司がおいしい: が marca el sushi como complemento nominativo (responde a '¿qué está rico?'). Con は, el sushi es el tema de la frase.",
       "vocabulario": [
         {"jp": "寿司","furigana": "すし","es": "sushi","clase": "N","jlpt": "N4"},
         {"jp": "おいしい","furigana": "おいしい","es": "delicioso","clase": "A","jlpt": "N5"}
@@ -76,18 +76,18 @@
       "japonés": "猫は好きだ。","furigana": "ねこはすきだ。","romaji": "Neko wa suki da.",
       "español": "Los gatos me gustan. / En cuanto a los gatos, me gustan.",
       "audio_text": "猫は好きだ",
-      "situación": {"descripción": "Habláis de animales. Los gatos son el tema del momento.","tipo": "expresar preferencia sobre tema establecido","entorno": "conversación"},
+      "situación": {"descripción": "Habláis de animales. Los gatos son el tema del momento.","tipo": "expresar preferencia sobre el tema de la conversación","entorno": "conversación"},
       "predicado": {"núcleo": "好き","clase": "Na","expresiones_funcionales": ["だ"],"expresiones_finales": []},
       "complementos": [],
       "tópico": {"núcleo": "猫","furigana": "ねこ","función_subyacente": "が","nota": "猫が好きだ → 猫は好きだ. が queda implícito; は marca tópico + contraste implícito posible."},
       "registro": "informal",
       "descubrimiento": "猫は好きだ vs 猫が好きだ. は vs が con el mismo predicado Na. ¿Cuándo usarías cada uno?",
-      "sistematización": "猫が好きだ: respuesta a '¿qué te gusta?' — が introduce el gato como información nueva. 猫は好きだ: 'en cuanto a los gatos, sí me gustan' (implica que no necesariamente otras cosas).",
+      "sistematización": "猫が好きだ: respuesta a '¿qué te gusta?' — が marca el gato como complemento nominativo. 猫は好きだ: 'en cuanto a los gatos, sí me gustan' (implica que no necesariamente otras cosas).",
       "vocabulario": [
         {"jp": "猫","furigana": "ねこ","es": "gato","clase": "N","jlpt": "N5"},
         {"jp": "好き","furigana": "すき","es": "que gusta","clase": "Na","jlpt": "N5"}
       ],
-      "notas_hispanohablante": "猫は好きだ / 猫が好きだ: ambas se traducen como 'me gustan los gatos', pero la estructura informativa es diferente. は = tema establecido; が = información nueva.",
+      "notas_hispanohablante": "猫は好きだ / 猫が好きだ: ambas se traducen como 'me gustan los gatos', pero la estructura informativa es diferente. は = de qué hablamos; が = complemento nominativo.",
       "interferencia_española": true,
       "pares_contraste": ["A1-5-007","A1-6-005"],
       "calidad": {"naturalidad": 3,"validado": false},
@@ -101,10 +101,10 @@
       "situación": {"descripción": "Te presentas. Eres estudiante.","tipo": "presentarse","entorno": "presentación casual"},
       "predicado": {"núcleo": "学生","clase": "N","expresiones_funcionales": ["だ"],"expresiones_finales": []},
       "complementos": [],
-      "tópico": {"núcleo": "私","furigana": "わたし","función_subyacente": "が","nota": "El hablante siempre es el referente más conocido → は natural en presentación"},
+      "tópico": {"núcleo": "私","furigana": "わたし","función_subyacente": "が","nota": "El hablante es siempre alguien presente en la situación → は natural en presentación"},
       "registro": "informal",
       "descubrimiento": "私は学生だ — la oración más clásica. は hace que 私 sea el tópico. ¿Por qué は y no が aquí?",
-      "sistematización": "En una presentación, la identidad del hablante ya es conocida (eres tú quien habla) → は tópico. 私が学生だ enfatizaría 'SOY YO el estudiante' — apropiado solo en énfasis o exclusión.",
+      "sistematización": "En una presentación, ya se entiende de quién se habla (eres tú quien habla) → は tópico. 私が学生だ enfatizaría 'SOY YO el estudiante' — apropiado solo en énfasis o exclusión.",
       "vocabulario": [
         {"jp": "私","furigana": "わたし","es": "yo (formal)","clase": "N","jlpt": "N5"},
         {"jp": "学生","furigana": "がくせい","es": "estudiante","clase": "N","jlpt": "N5"}
@@ -120,13 +120,13 @@
       "japonés": "日本語は難しい。","furigana": "にほんごはむずかしい。","romaji": "Nihongo wa muzukashii.",
       "español": "El japonés es difícil.",
       "audio_text": "日本語は難しい",
-      "situación": {"descripción": "Alguien te pregunta cómo llevas el japonés. Reconoces que es difícil.","tipo": "valorar tópico conocido","entorno": "conversación"},
+      "situación": {"descripción": "Alguien te pregunta cómo llevas el japonés. Reconoces que es difícil.","tipo": "valorar el tema del que se habla","entorno": "conversación"},
       "predicado": {"núcleo": "難しい","clase": "A","expresiones_funcionales": [],"expresiones_finales": []},
       "complementos": [],
       "tópico": {"núcleo": "日本語","furigana": "にほんご","función_subyacente": "が","nota": "El japonés ya es tema de la conversación → は natural"},
       "registro": "informal",
       "descubrimiento": "日本語は難しい — el japonés es el tema de la conversación, por eso は. 日本語が難しい respondería a '¿qué es difícil?'",
-      "sistematización": "は cuando el nominal ya es el tema establecido. が cuando es información nueva, inesperada, o enfatizada.",
+      "sistematización": "は cuando el nombre es el tema de la frase. が cuando es el complemento nominativo, sobre todo si respondes a «¿quién?» o «¿qué?», o si enfatizas.",
       "vocabulario": [
         {"jp": "日本語","furigana": "にほんご","es": "japonés","clase": "N","jlpt": "N5"},
         {"jp": "難しい","furigana": "むずかしい","es": "difícil","clase": "A","jlpt": "N4"}
@@ -147,7 +147,7 @@
       "tópico": {"núcleo": "日本語","furigana": "にほんご","función_subyacente": "が","nota": "日本語が分かる → 日本語は分かる. が implícito; は añade contraste posible."},
       "registro": "informal",
       "descubrimiento": "日本語が分かる → 日本語は分かる. ¿Qué cambia? El matiz: 'el japonés sí lo entiendo' (implica que otros idiomas quizá no).",
-      "sistematización": "が → は: el nominal pasa de foco a tópico. は frecuentemente añade 'esto sí, pero no necesariamente lo demás'.",
+      "sistematización": "が → は: el nombre pasa de foco a tópico. は frecuentemente añade 'esto sí, pero no necesariamente lo demás'.",
       "vocabulario": [
         {"jp": "日本語","furigana": "にほんご","es": "japonés","clase": "N","jlpt": "N5"},
         {"jp": "分かる","furigana": "わかる","es": "entender","clase": "V","grupo": 1,"jlpt": "N5"}
@@ -186,7 +186,7 @@
       "complementos": [],
       "tópico": {"núcleo": "犬","furigana": "いぬ","función_subyacente": "が","nota": "も marca adición sin contraste: 'también'. Diferente de は, que puede implicar contraste."},
       "registro": "informal",
-      "descubrimiento": "犬も好きだ — も, no は ni が. も = 'también'. Compara: 猫が好きだ (foco nuevo) / 猫は好きだ (tópico, posible contraste) / 犬も好きだ (adición sin excluir). Tres marcadores distintos, tres funciones.",
+      "descubrimiento": "犬も好きだ — も, no は ni が. も = 'también'. Compara: 猫が好きだ (complemento nominativo) / 猫は好きだ (tópico, posible contraste) / 犬も好きだ (adición sin excluir). Tres marcadores distintos, tres funciones.",
       "sistematización": "も marca adición: 'también X'. は puede implicar contraste ('X sí, pero...'). も no implica restricción — añade sin excluir. Los dos marcadores de tópico básicos de A1: は (contraste posible) y も (adición sin exclusión).",
       "vocabulario": [
         {"jp": "犬","furigana": "いぬ","es": "perro","clase": "N","jlpt": "N5"},
@@ -294,7 +294,7 @@
         {"jp": "暑いの","furigana": "あついの","es": "lo caluroso / el calor","clase": "N","nota": "暑い(A) + の(nominalizador)","jlpt": "N4"},
         {"jp": "嫌い","furigana": "きらい","es": "detestado / que no gusta","clase": "Na","jlpt": "N5"}
       ],
-      "notas_hispanohablante": "の como nominalizador convierte cualquier predicado en un nominal. Muy productivo en japonés coloquial.",
+      "notas_hispanohablante": "の como nominalizador convierte cualquier predicado en un nombre. Muy productivo en japonés coloquial.",
       "interferencia_española": false,
       "pares_contraste": ["A1-6-011"],
       "calidad": {"naturalidad": 3,"validado": false},
@@ -308,7 +308,7 @@
       "situación": {"descripción": "Te presentas a alguien por primera vez.","tipo": "presentarse — registro formal","entorno": "presentación"},
       "predicado": {"núcleo": "田中","clase": "N","expresiones_funcionales": ["です"],"expresiones_finales": []},
       "complementos": [],
-      "tópico": {"núcleo": "私","furigana": "わたし","función_subyacente": "が","nota": "El hablante siempre es referente conocido → は en presentación neutra"},
+      "tópico": {"núcleo": "私","furigana": "わたし","función_subyacente": "が","nota": "El hablante es siempre alguien presente en la situación → は en presentación neutra"},
       "registro": "formal",
       "descubrimiento": "私は田中です — presentación estándar. ¿Cuándo sería 私が田中です? (ver entrada siguiente)",
       "sistematización": "私は田中です: presentación neutra. 私が田中です: énfasis — 'SOY YO Tanaka' (cuando alguien busca a Tanaka).",
@@ -333,7 +333,7 @@
       "tópico": null,
       "registro": "formal",
       "descubrimiento": "私が田中です — が, no は. Alguien busca a Tanaka entre varias personas. Yo me identifico como el buscado.",
-      "sistematización": "が de foco exclusivo: respuesta a '¿quién es X?' identifica al referente como información nueva y exclusiva. 'Soy YO (y no otro) Tanaka'.",
+      "sistematización": "が de foco exclusivo: respuesta a '¿quién es X?' identifica al referente de forma exclusiva. 'Soy YO (y no otro) Tanaka'.",
       "vocabulario": [{"jp": "私","furigana": "わたし","es": "yo","clase": "N","jlpt": "N5"}],
       "notas_hispanohablante": "Uno de los usos más importantes de が: responder a '¿quién es X?' identificando al referente con énfasis exclusivo.",
       "interferencia_española": true,
@@ -357,7 +357,7 @@
         {"jp": "誰","furigana": "だれ","es": "quién","clase": "N-interr.","jlpt": "N5"},
         {"jp": "来る","furigana": "くる","es": "venir","clase": "V","grupo": "irregular","jlpt": "N5"}
       ],
-      "notas_hispanohablante": "¿Quién? siempre lleva が porque la respuesta es siempre información nueva.",
+      "notas_hispanohablante": "¿Quién? siempre lleva が porque la pregunta busca la palabra a la que apunta el predicado.",
       "interferencia_española": false,
       "pares_contraste": ["A1-6-014","A1-6-016"],
       "calidad": {"naturalidad": 3,"validado": false},
@@ -373,7 +373,7 @@
       "complementos": [{"núcleo": "田中さん","furigana": "たなかさん","posposición": "が","función": "nominativo-foco"}],
       "tópico": null,
       "registro": "informal",
-      "descubrimiento": "田中さんが来た — respuesta a 誰が来た？ が porque 田中さん es información nueva (foco). Pregunta con が → respuesta con が.",
+      "descubrimiento": "田中さんが来た — respuesta a 誰が来た？ が porque 田中さん responde a «¿quién?» (complemento nominativo). Pregunta con が → respuesta con が.",
       "sistematización": "Pregunta con が → respuesta con が: 誰が来た → 田中さんが来た. El tipo de pregunta predice el tipo de respuesta.",
       "vocabulario": [{"jp": "田中さん","furigana": "たなかさん","es": "Tanaka (con honorífico)","clase": "N","jlpt": "—"}],
       "notas_hispanohablante": null,"interferencia_española": false,

@@ -3,7 +3,7 @@
   "título": "述語の核 — Las cuatro clases del núcleo predicativo",
   "descripción": "Bloque fundacional. Las cuatro clases del núcleo predicativo (A, Na, N, V) se presentan en paralelo desde el primer contacto. Ninguna clase es más 'básica' que las demás.",
 
-  "principio_organizador": "En japonés el predicado puede tener cuatro tipos de núcleo: adjetivo (A), nominal adjetival (Na), nominal (N) y verbo (V). En español, los predicados son esencialmente verbales — los adjetivos y los sustantivos necesitan 'ser/estar' para funcionar como predicado. En japonés no: 寒い, 静かだ, 雨だ, 食べる son predicados completos con la misma categoría gramatical. Esta es la primera y más importante diferencia estructural.",
+  "principio_organizador": "En japonés el predicado puede tener cuatro tipos de núcleo: adjetivo (A), nombre adjetival (Na), nombre (N) y verbo (V). En español, los predicados son esencialmente verbales — los adjetivos y los sustantivos necesitan 'ser/estar' para funcionar como predicado. En japonés no: 寒い, 静かだ, 雨だ, 食べる son predicados completos con la misma categoría gramatical. Esta es la primera y más importante diferencia estructural.",
 
   "nota_sobre_だ": "El だ en 静かだ y 雨だ NO es el núcleo predicativo — es la expresión funcional declarativa. El núcleo es 静か (Na) y 雨 (N) respectivamente. だ marca la predicación nominal, no constituye el predicado. En los adjetivos (A) y los verbos (V), el núcleo ya incluye su propia forma predicativa sin necesitar だ.",
 
@@ -16,7 +16,7 @@
       "título": "Las cuatro clases en un mismo contexto",
       "objetivo": "El estudiante descubre de inmediato que el predicado japonés no es necesariamente verbal. Las cuatro clases producen oraciones completas igualmente válidas.",
       "descubrimiento": "Las cuatro oraciones de abajo son oraciones completas. ¿Qué tienen de diferente? ¿Qué tienen de igual? ¿Cuál de las cuatro 'se parece más' al español? ¿Por qué las otras tres sorprenden?",
-      "sistematización": "El predicado japonés tiene cuatro tipos de núcleo: A (adjetivo), Na (nominal adjetival + だ), N (nominal + だ), V (verbo). Todos producen oraciones autosuficientes. En español, solo el verbo es núcleo predicativo 'nativo' — los adjetivos y sustantivos necesitan 'ser/estar'. En japonés no existe esa dependencia.",
+      "sistematización": "El predicado japonés tiene cuatro tipos de núcleo: A (adjetivo), Na (nombre adjetival + だ), N (nombre + だ), V (verbo). Todos producen oraciones autosuficientes. En español, solo el verbo es núcleo predicativo 'nativo' — los adjetivos y sustantivos necesitan 'ser/estar'. En japonés no existe esa dependencia.",
       "nota_hispanohablante": "En español 'Está frío' requiere 'está' (verbo). 'Está tranquilo' requiere 'está'. 'Es lluvia' no existe — se dice 'Llueve' (verbo). En japonés 寒い, 静かだ, 雨だ funcionan sin ningún verbo equivalente a 'ser/estar'. El adjetivo y el sustantivo ya son predicados por sí mismos.",
       "ids_entradas": ["A1-0-001", "A1-0-002", "A1-0-003", "A1-0-004"]
     },
@@ -33,7 +33,7 @@
 
     {
       "id": "DS-CORE-03",
-      "título": "Nominales adjetivales (Na) como predicado completo",
+      "título": "Nombres adjetivales (Na) como predicado completo",
       "objetivo": "El Na más だ forma un predicado completo. だ es expresión funcional declarativa, no el núcleo.",
       "descubrimiento": "静かだ, 元気だ, 好きだ, きれいだ. El だ aparece en todas. ¿Qué es el núcleo — 静か o だ? ¿Cómo lo sabes?",
       "sistematización": "Na es el núcleo; だ es la expresión funcional declarativa. Prueba: el núcleo cambia (静か/元気/好き), だ es constante. Na se conjuga a través de だ: 静かだ → 静かじゃない → 静かだった.",
@@ -43,10 +43,10 @@
 
     {
       "id": "DS-CORE-04",
-      "título": "Nominales (N) como predicado completo",
-      "objetivo": "Un sustantivo más だ es un predicado completo. No hay 'ser/estar' — だ es simplemente la marca de predicación nominal.",
+      "título": "Nombres (N) como predicado completo",
+      "objetivo": "Un nombre más だ es un predicado completo. No hay 'ser/estar' — だ es simplemente la marca de predicación nominal.",
       "descubrimiento": "雨だ, 学生だ, 休みだ. ¿Es だ el verbo 'ser'? ¿Por qué no? Compara: en español 'Es lluvia' no existe — decimos 'Llueve'. En japonés 雨だ sí existe. ¿Qué dice eso sobre la gramática japonesa?",
-      "sistematización": "だ no es el verbo 'ser'. Es la expresión funcional declarativa para los núcleos Na y N. Marca que el núcleo (sustantivo o nominal adjetival) está funcionando como predicado. Sin だ, 雨 sería una exclamación o un tema suelto, no un predicado.",
+      "sistematización": "だ no es el verbo 'ser'. Es la expresión funcional declarativa para los núcleos Na y N. Marca que el núcleo (nombre o nombre adjetival) está funcionando como predicado. Sin だ, 雨 sería una exclamación o un tema suelto, no un predicado.",
       "nota_hispanohablante": "En español el sustantivo como predicado requiere obligatoriamente 'ser': 'Soy estudiante', 'Es lluvia' (*). En japonés 学生だ y 雨だ son estructuras directas: N + declarativo. No hay verbo 'ser' en juego — solo la marca de predicación.",
       "ids_entradas": ["A1-0-016", "A1-0-017", "A1-0-018", "A1-0-019", "A1-0-020"]
     },
@@ -154,7 +154,7 @@
       "registro": "informal",
 
       "descubrimiento": "El núcleo es 静か, no だ. ¿Cómo sabes que 静か es el núcleo? (Pista: ¿qué cambia entre 静かだ, 元気だ, 好きだ?)",
-      "sistematización": "静か es clase Na (nominal adjetival). No tiene forma predicativa propia — necesita だ para predicar. El núcleo es 静か; だ es la expresión funcional declarativa.",
+      "sistematización": "静か es clase Na (nombre adjetival). No tiene forma predicativa propia — necesita だ para predicar. El núcleo es 静か; だ es la expresión funcional declarativa.",
 
       "vocabulario": [
         { "jp": "静か", "furigana": "しずか", "es": "tranquilo / silencioso", "clase": "Na", "jlpt": "N5" }
@@ -202,14 +202,14 @@
       "tópico": null,
       "registro": "informal",
 
-      "descubrimiento": "雨 es 'lluvia' (sustantivo). ¿Cómo es posible que 'lluvia' solo sea una oración completa? En español necesitarías 'Llueve' (verbo).",
-      "sistematización": "雨 (sustantivo, clase N) más だ forma un predicado completo. Traducciones posibles: 'llueve', 'está lloviendo', 'es lluvia'. El español fuerza un verbo; el japonés predica directamente con el sustantivo.",
+      "descubrimiento": "雨 es 'lluvia' (nombre). ¿Cómo es posible que 'lluvia' solo sea una oración completa? En español necesitarías 'Llueve' (verbo).",
+      "sistematización": "雨 (nombre, clase N) más だ forma un predicado completo. Traducciones posibles: 'llueve', 'está lloviendo', 'es lluvia'. El español fuerza un verbo; el japonés predica directamente con el nombre.",
 
       "vocabulario": [
         { "jp": "雨", "furigana": "あめ", "es": "lluvia", "clase": "N", "jlpt": "N5" }
       ],
 
-      "notas_hispanohablante": "En español 'lluvia' no puede ser predicado solo — se necesita el verbo 'llover'. En japonés 雨だ es una oración completa y perfectamente natural. El sustantivo predica directamente, con だ como marca de predicación.",
+      "notas_hispanohablante": "En español 'lluvia' no puede ser predicado solo — se necesita el verbo 'llover'. En japonés 雨だ es una oración completa y perfectamente natural. El nombre predica directamente, con だ como marca de predicación.",
       "interferencia_española": true,
 
       "pares_contraste": ["A1-0-001", "A1-0-002", "A1-0-004", "A1-0-016"],
@@ -537,12 +537,12 @@
       "predicado": { "núcleo": "好き", "clase": "Na", "expresiones_funcionales": ["だ"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
 
-      "descubrimiento": "En español 'Me gusta' requiere el verbo 'gustar'. En japonés 好きだ es un nominal adjetival — no hay verbo de 'gustar'. ¿Cómo traduce el japonés este concepto?",
+      "descubrimiento": "En español 'Me gusta' requiere el verbo 'gustar'. En japonés 好きだ es un nombre adjetival — no hay verbo de 'gustar'. ¿Cómo traduce el japonés este concepto?",
       "sistematización": "好き (Na) significa literalmente 'querido / apreciado'. 好きだ predica esa propiedad. La estructura es radicalmente distinta del español 'gustar'.",
 
       "vocabulario": [{ "jp": "好き", "furigana": "すき", "es": "querido / que gusta / favorito", "clase": "Na", "jlpt": "N5" }],
 
-      "notas_hispanohablante": "好きだ es uno de los casos donde la interferencia española es más fuerte: el estudiante busca un verbo equivalente a 'gustar'. No existe. 好き es un nominal adjetival que predica una propiedad de la relación entre el referente y el objeto.",
+      "notas_hispanohablante": "好きだ es uno de los casos donde la interferencia española es más fuerte: el estudiante busca un verbo equivalente a 'gustar'. No existe. 好き es un nombre adjetival que predica una propiedad de la relación entre el referente y el objeto.",
       "interferencia_española": true,
 
       "pares_contraste": ["A1-0-011", "A1-0-013"],
@@ -678,8 +678,8 @@
       "predicado": { "núcleo": "本物", "clase": "N", "expresiones_funcionales": ["だ"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
 
-      "descubrimiento": "本物 es 'la cosa real/original'. Es un sustantivo. Con だ forma predicado. ¿En qué se diferencia de Na + だ?",
-      "sistematización": "N + だ: el sustantivo funciona como núcleo predicativo. Formalmente igual que Na + だ. La diferencia es léxica: Na no puede modificar directamente un nombre sin な; N sí puede directamente.",
+      "descubrimiento": "本物 es 'la cosa real/original'. Es un nombre. Con だ forma predicado. ¿En qué se diferencia de Na + だ?",
+      "sistematización": "N + だ: el nombre funciona como núcleo predicativo. Formalmente igual que Na + だ. La diferencia es léxica: Na no puede modificar directamente un nombre sin な; N sí puede directamente.",
 
       "vocabulario": [{ "jp": "本物", "furigana": "ほんもの", "es": "original / auténtico / lo real", "clase": "N", "jlpt": "N3" }],
 
@@ -713,7 +713,7 @@
       "predicado": { "núcleo": "学生", "clase": "N", "expresiones_funcionales": ["だ"], "expresiones_finales": [] },
       "complementos": [], "tópico": null, "registro": "informal",
 
-      "descubrimiento": "学生だ — el sustantivo 'estudiante' más だ. Traducciones posibles: 'Soy estudiante', 'Es estudiante', 'Eres estudiante'. ¿Cómo decide el contexto cuál es?",
+      "descubrimiento": "学生だ — el nombre 'estudiante' más だ. Traducciones posibles: 'Soy estudiante', 'Es estudiante', 'Eres estudiante'. ¿Cómo decide el contexto cuál es?",
       "sistematización": "学生だ no especifica persona. La situación (presentación propia → 'soy'; hablar de otro → 'es') establece el referente. だ no es el verbo 'ser'.",
 
       "vocabulario": [{ "jp": "学生", "furigana": "がくせい", "es": "estudiante", "clase": "N", "jlpt": "N5" }],
@@ -749,7 +749,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "休み es 'descanso / día libre'. Con だ predica directamente. En español necesitarías 'Tengo el día libre' (verbo 'tener').",
-      "sistematización": "N + だ confirma el patrón. Sustantivo como núcleo predicativo.",
+      "sistematización": "N + だ confirma el patrón. Nombre como núcleo predicativo.",
 
       "vocabulario": [{ "jp": "休み", "furigana": "やすみ", "es": "descanso / día libre / vacaciones", "clase": "N", "jlpt": "N5" }],
 
@@ -784,7 +784,7 @@
       "complementos": [], "tópico": null, "registro": "informal",
 
       "descubrimiento": "嘘 es 'mentira'. 嘘だ es una reacción emocional completa. ¿Qué tan diferente sería en español?",
-      "sistematización": "嘘だ es natural en japonés como exclamación reactiva. El sustantivo + だ puede expresar reacciones emocionales directamente.",
+      "sistematización": "嘘だ es natural en japonés como exclamación reactiva. El nombre + だ puede expresar reacciones emocionales directamente.",
 
       "vocabulario": [{ "jp": "嘘", "furigana": "うそ", "es": "mentira / broma", "clase": "N", "jlpt": "N4" }],
 

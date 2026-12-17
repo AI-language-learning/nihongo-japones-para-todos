@@ -14,7 +14,7 @@
 | 動詞 | verbo | V | — |
 | 来る動詞 / する動詞 | verbo kuru / verbo suru | Vkuru / Vsuru | — |
 | 形容詞 | adjetivo | A | adjetivo -i |
-| 形容名詞 | nominal adjetival | Na | adjetivo -na, adjetivo verbal |
+| 形容名詞 | nombre adjetival | Na | nominal adjetival（旧）, adjetivo -na, adjetivo verbal ／ 2026-12-17 決定：N の用語 nombre と系統を揃える |
 | 宣言詞「だ」 | declarativo | Da | cópula, verbo ser |
 | 宣言詞丁寧形「です」 | forma cortés del declarativo | Desu | — |
 | 完了詞「た（だ）」 | perfectivo | Ta | pasado, pretérito（対比の説明を除く） |
@@ -46,13 +46,13 @@
 
 | 項目 | 候補と現状 |
 |---|---|
-| ます **【未決】** | 用語表は honorativo。基礎文書と文法リファレンスは marcador de cortesía |
-| 名詞 **【未決】** | 用語表は nominal（N）。文法リファレンスに nombre、レッスンとデータベースに sustantivo |
+| ます | marcador de cortesía | — | honorativo ／ 2026-12-17 決定：ます 自体の名前は marcador de cortesía。学習者向け本文の文体は forma cortés（です・ます）のまま。honorativo は敬語（尊敬・謙譲）を連想させるため使わない |
+| 名詞 | nombre | N | nominal（旧）, sustantivo ／ 2026-12-17 決定：nombre / nombre adjetival に統一。初出で「nombre (sustantivo)」と併記。根拠：RAE の GTG は nombre の同義語に sustantivo を挙げる。UAM 出版『Categorías léxicas en español y japonés』が nombre adjetival / nombre verbal を使う。他教材（Marugoto, Irodori）は sustantivo / adjetivo-NA。調査メモ：作業記録/2026-12-17_調査結果_nombre-sustantivo.md |
 | は **【決定 2026-11-12】** | 学習者向けは tópico に統一。tema は使わない |
 | が の説明 **【改訂 2026-12-16】** | 学習者向けも文法ガイドと同じく「complemento nominativo（主格補語）」で説明する（COMP-02 で初出時に定義）。2026-11-12 の「información nueva」方式は廃止。は は tópico。ガイドの「foco・同定」の扱いは検討中（直し方の案あり） |
 | 既知・未知 | 2026-12-16 決定：は・が の説明に「既知／未知（conocido／desconocido）」「新／旧」の対立は使わない。理由：「何について話すか」は、聞き手が「その何が何を指すか」を分かっていること（話者と聞き手の共通理解）を前提とする。その何が実際どういうものかを知らなくてもよく、「今、何について話しているか」が分かっていれば足りる。既知／未知で語ると学習者に分かりにくくなる |
 | 文体（学習者向け本文） | 2026-12-16 決定：forma básica（基本形・普通形）／ forma cortés（です・ます）。「tono llano」「forma llana」「registro llano」は使わない。ます の呼び方は未決 |
-| 直訳（lit.）**【未決】** | 修正メモの方針は日本語の語順のまま示す形：«En cuanto a ella, la cabeza, buena» |
+| 直訳（lit.） | Literalmente: «…» | — | lit.（略号は使わない） ／ 2026-12-17 決定：訳の後に「Literalmente: «…»」で日本語の語順のまま示す。は は «en cuanto a»、が は訳さず語順で示す。語順の違いで仕組みが見える文だけに付ける。例：Ana wa atama ga ii. → «Ana es inteligente.» Literalmente: «En cuanto a Ana, la cabeza, buena.» |
 
 ## 4. 説明の方針（確定）
 

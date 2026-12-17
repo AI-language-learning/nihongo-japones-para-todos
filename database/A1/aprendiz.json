@@ -4,7 +4,7 @@
     "título": "Una sola palabra ya puede ser una frase completa",
     "lead": "En japonés puedes decir mucho con muy poco. Escucha estas cuatro frases y repítelas en voz alta.",
     "descubrimiento": "¿Te has fijado? Ninguna frase dice «yo», «esto» ni «hace». La situación ya lo dice.\n\nLas cuatro son frases completas, pero cada una está hecha de una forma distinta. ¿Cuál se parece más al español? ¿Cuál te sorprende más?",
-    "sistematización": "Cada frase tiene un **núcleo**: la palabra que lleva el mensaje. Hay cuatro clases de núcleo, y las usaremos todo el curso:\n\n**A** (adjetivo): samui. **Na** (palabra descriptiva que se cierra con da): shizuka da. **N** (nombre con da): ame da. **V** (verbo): taberu.\n\nLas cuatro funcionan solas. No necesitan «ser», «estar», etc.",
+    "sistematización": "Cada frase tiene un **núcleo**: la palabra que lleva el mensaje. Hay cuatro clases de núcleo, y las usaremos todo el curso:\n\n**A** (adjetivo): samui. **Na** (palabra descriptiva que se cierra con da): shizuka da. **N** (nombre con da): ame da. **V** (verbo): taberu.\n\nLlamamos **nombre** a lo que en español también se dice «sustantivo»: ame (lluvia), gakusei (estudiante).\n\nLas cuatro funcionan solas. No necesitan «ser», «estar», etc.",
     "nota": "En español casi siempre hace falta un verbo: «hace frío», «está tranquilo», «llueve». En japonés, un adjetivo o un nombre ya bastan para hacer una frase."
   },
   "DS-CORE-02": {
@@ -17,8 +17,8 @@
   "DS-CORE-03": {
     "título": "Shizuka da: palabra descriptiva + da",
     "lead": "Algunas palabras necesitan un pequeño compañero para cerrar la frase: da.",
-    "descubrimiento": "Escucha: shizuka da, genki da, suki da, kirei da. Todas llevan da al final.\n\nLo que cambia es la primera palabra (shizuka, genki, suki, kirei). Da siempre es igual. ¿Cuál es el núcleo de la frase?",
-    "sistematización": "El núcleo es la primera palabra: shizuka, genki, suki. Son de clase **Na**.\n\nLas palabras que describen son de dos clases: A (samui) y Na (shizuka). Se llaman Na porque, delante de un nombre, llevan na: shizuka **na** hi.\n\n**Da** es un pequeño cierre que convierte la palabra en frase. No cambia nunca de significado: sirve para declarar.\n\nLas palabras Na no terminan en -i, y por eso necesitan da.",
+    "descubrimiento": "Escucha: shizuka da, genki da, suki da, kirei da. Todas llevan da al final.\n\nLo que cambia es la primera palabra (shizuka, genki, suki, kirei). Da siempre es igual. ¿Cuál lleva el mensaje: la primera palabra o da?",
+    "sistematización": "El núcleo es la palabra que lleva el mensaje: shizuka, genki, suki. Da solo cierra la frase. Son de clase **Na**.\n\nSu término completo es **nombre adjetival**: un nombre que dice cómo es algo.\n\nShizuka significa «tranquilo», pero se usa como ame («lluvia»): necesita da para cerrar la frase.\n\nLas palabras que dicen cómo es algo son de dos clases: A (samui) y Na (shizuka). Se llaman Na porque, delante de un nombre, llevan na: shizuka **na** hi.\n\n**Da** es un pequeño cierre que convierte la palabra en frase. No cambia nunca de significado: sirve para declarar.\n\nLas palabras Na no terminan en -i, y por eso necesitan da.",
     "nota": "Da se parece a «es» o «está», pero no es un verbo: no cambia según la persona. Quien habla o de quién se habla lo dice la situación."
   },
   "DS-CORE-04": {

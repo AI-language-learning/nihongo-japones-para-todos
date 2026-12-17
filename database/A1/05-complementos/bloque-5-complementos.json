@@ -1,9 +1,9 @@
 {
   "bloque": 5,
   "título": "補語と後置詞 — Los complementos posposicionales",
-  "descripción": "Introducción de los complementos marcados por posposición. Principio organizador: las posposiciones vienen DESPUÉS del nominal (al contrario de las preposiciones españolas). Los complementos más importantes de A1: を (acusativo), が (nominativo), に (locativo/directivo/temporal/dativo), で (locativo de actividad/instrumental), から (ablativo), まで (terminativo).",
+  "descripción": "Introducción de los complementos marcados por posposición. Principio organizador: las posposiciones vienen DESPUÉS del nombre (al contrario de las preposiciones españolas). Los complementos más importantes de A1: を (acusativo), が (nominativo), に (locativo/directivo/temporal/dativo), で (locativo de actividad/instrumental), から (ablativo), まで (terminativo).",
 
-  "principio_organizador": "En español las preposiciones preceden al nominal: 'bebo café', 'voy a Tokio'. En japonés las posposiciones siguen al nominal: コーヒーを飲む, 東京に行く. Esta inversión es un cambio estructural profundo para el hispanohablante. Además, el complemento nominativo (が) marca en japonés lo que en español podría ser sujeto, objeto indirecto o complemento de verbo pseudo-impersonal ('me gusta', 'se me entiende').",
+  "principio_organizador": "En español las preposiciones preceden al nombre: 'bebo café', 'voy a Tokio'. En japonés las posposiciones siguen al nombre: コーヒーを飲む, 東京に行く. Esta inversión es un cambio estructural profundo para el hispanohablante. Además, el complemento nominativo (が) marca en japonés lo que en español podría ser sujeto, objeto indirecto o complemento de verbo pseudo-impersonal ('me gusta', 'se me entiende').",
 
   "nota_sobre_が_y_好き": "猫が好きだ no tiene equivalente estructural español. 好き (Na) predica una propiedad de relación. El referente (yo/tú/él) no se codifica; が marca el estímulo (los gatos). Traducción: 'Me gustan los gatos' — pero esa traducción oculta que en japonés no hay verbo 'gustar' ni pronombre indirecto.",
 
@@ -16,8 +16,8 @@
       "id": "DS-COMP-01",
       "título": "を — el complemento acusativo con verbos transitivos",
       "objetivo": "を marca el complemento acusativo de los verbos transitivos (V). Es el caso más transparente para hispanohablantes — corresponde en general al complemento directo.",
-      "descubrimiento": "コーヒーを飲む, ご飯を食べる, 本を読む, 音楽を聞く. La posposición を siempre va DESPUÉS del nominal. ¿Qué tienen en común todos los predicados de este conjunto?",
-      "sistematización": "を marca el complemento acusativo. En estos ejemplos: verbo transitivo + complemento acusativo. El nominal viene antes del predicado; を va adherido al nominal. Orden: [complemento acusativo + を] + [predicado].",
+      "descubrimiento": "コーヒーを飲む, ご飯を食べる, 本を読む, 音楽を聞く. La posposición を siempre va DESPUÉS del nombre. ¿Qué tienen en común todos los predicados de este conjunto?",
+      "sistematización": "を marca el complemento acusativo. En estos ejemplos: verbo transitivo + complemento acusativo. El nombre viene antes del predicado; を va adherido al nombre. Orden: [complemento acusativo + を] + [predicado].",
       "ids_entradas": ["A1-5-001", "A1-5-002", "A1-5-003", "A1-5-004", "A1-5-005"]
     },
     {
@@ -55,10 +55,10 @@
     },
     {
       "id": "DS-COMP-06",
-      "título": "が vs を — el mismo nominal, función distinta según el predicado",
-      "objetivo": "El descubrimiento clave: la posposición que acompaña a un nominal depende del predicado, no del nominal. El mismo referente puede ser が o を según la relación que establece el predicado.",
-      "descubrimiento": "猫が好きだ / 猫を飼う. 日本語が分かる / 日本語を話す. El mismo nominal (猫, 日本語) aparece con が y con を. ¿Qué determina cuál se usa?",
-      "sistematización": "が vs を no es una propiedad del nominal sino del predicado. 好きだ (Na) y 分かる (V-estado) seleccionan が para su complemento. 飼う (V-transitivo) y 話す (V-transitivo) seleccionan を. La distinción refleja la naturaleza semántica del predicado.",
+      "título": "が vs を — el mismo nombre, función distinta según el predicado",
+      "objetivo": "El descubrimiento clave: la posposición que acompaña a un nombre depende del predicado, no del nombre. El mismo referente puede ser が o を según la relación que establece el predicado.",
+      "descubrimiento": "猫が好きだ / 猫を飼う. 日本語が分かる / 日本語を話す. El mismo nombre (猫, 日本語) aparece con が y con を. ¿Qué determina cuál se usa?",
+      "sistematización": "が vs を no es una propiedad del nombre sino del predicado. 好きだ (Na) y 分かる (V-estado) seleccionan が para su complemento. 飼う (V-transitivo) y 話す (V-transitivo) seleccionan を. La distinción refleja la naturaleza semántica del predicado.",
       "ids_entradas": ["A1-5-023", "A1-5-024", "A1-5-025", "A1-5-026"]
     }
   ],
@@ -76,12 +76,12 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "コーヒーを飲む: la posposición を viene DESPUÉS de コーヒー. En español 'bebo café': la preposición viene ANTES ('de', 'a', etc.) o no existe. ¿Qué diferencia estructural implica esto?",
-      "sistematización": "Orden: [nominal + posposición] + predicado. コーヒー (nominal) + を (posposición acusativa) + 飲む (predicado). La posposición está adherida al nominal, no separada de él.",
+      "sistematización": "Orden: [nombre + posposición] + predicado. コーヒー (nombre) + を (posposición acusativa) + 飲む (predicado). La posposición está adherida al nombre, no separada de él.",
       "vocabulario": [
         { "jp": "コーヒー", "furigana": "コーヒー", "es": "café (bebida)", "clase": "N", "jlpt": "N5" },
         { "jp": "飲む", "furigana": "のむ", "es": "beber / tomar", "clase": "V", "grupo": 1, "jlpt": "N5" }
       ],
-      "notas_hispanohablante": "En español las preposiciones van antes del nominal: 'una taza DE café'. En japonés las posposiciones van después: コーヒーを (café + を). Esta inversión es sistemática — siempre: nominal + posposición.",
+      "notas_hispanohablante": "En español las preposiciones van antes del nombre: 'una taza DE café'. En japonés las posposiciones van después: コーヒーを (café + を). Esta inversión es sistemática — siempre: nombre + posposición.",
       "interferencia_española": true,
       "pares_contraste": ["A1-5-002", "A1-5-006"],
       "calidad": { "naturalidad": 3, "validado": false },
@@ -99,7 +99,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "ご飯を食べる. を después de ご飯, antes del predicado. El complemento acusativo siempre precede al predicado.",
-      "sistematización": "Patrón acusativo confirmado: [nominal + を] precede al predicado.",
+      "sistematización": "Patrón acusativo confirmado: [nombre + を] precede al predicado.",
       "vocabulario": [
         { "jp": "ご飯", "furigana": "ごはん", "es": "arroz cocido / comida", "clase": "N", "jlpt": "N5" },
         { "jp": "食べる", "furigana": "たべる", "es": "comer", "clase": "V", "grupo": 2, "jlpt": "N5" }
@@ -170,7 +170,7 @@
         { "jp": "日本語", "furigana": "にほんご", "es": "japonés (idioma)", "clase": "N", "jlpt": "N5" },
         { "jp": "勉強する", "furigana": "べんきょうする", "es": "estudiar", "clase": "V", "grupo": "irregular", "nota": "N+する compuesto", "jlpt": "N5" }
       ],
-      "notas_hispanohablante": "日本語を勉強する muestra el patrón N + する muy productivo. En español hay verbos simples ('estudiar', 'cocinar'); en japonés muchos son nominales más する.",
+      "notas_hispanohablante": "日本語を勉強する muestra el patrón N + する muy productivo. En español hay verbos simples ('estudiar', 'cocinar'); en japonés muchos son nombres más する.",
       "interferencia_española": false,
       "pares_contraste": ["A1-5-003", "A1-5-023"],
       "calidad": { "naturalidad": 3, "validado": false },
@@ -377,7 +377,7 @@
         { "jp": "友達", "furigana": "ともだち", "es": "amigo", "clase": "N", "jlpt": "N5" },
         { "jp": "話す", "furigana": "はなす", "es": "hablar / contar", "clase": "V", "grupo": 1, "jlpt": "N5" }
       ],
-      "notas_hispanohablante": "En español el objeto indirecto usa 'a' más el pronombre clítico (le). En japonés: nominal + に. Sin pronombre clítico.",
+      "notas_hispanohablante": "En español el objeto indirecto usa 'a' más el pronombre clítico (le). En japonés: nombre + に. Sin pronombre clítico.",
       "interferencia_española": true,
       "pares_contraste": ["A1-5-011", "A1-5-015"],
       "calidad": { "naturalidad": 3, "validado": false },
@@ -580,7 +580,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "猫が好きだ (が) vs 猫を飼う (を, entrada siguiente). Los gatos son el mismo referente. ¿Por qué cambia la posposición?",
-      "sistematización": "La posposición depende del predicado, no del nominal. 好きだ (Na, estado de preferencia) → が. 飼う (V, acción transitiva sobre el objeto) → を. El nominal 猫 participa de manera diferente en cada predicado.",
+      "sistematización": "La posposición depende del predicado, no del nombre. 好きだ (Na, estado de preferencia) → が. 飼う (V, acción transitiva sobre el objeto) → を. El nombre 猫 participa de manera diferente en cada predicado.",
       "vocabulario": [
         { "jp": "猫", "furigana": "ねこ", "es": "gato", "clase": "N", "jlpt": "N5" },
         { "jp": "好き", "furigana": "すき", "es": "que gusta", "clase": "Na", "jlpt": "N5" }
@@ -625,7 +625,7 @@
       ],
       "tópico": null, "registro": "informal",
       "descubrimiento": "日本語が分かる (が) vs 日本語を勉強する (を, A1-5-005) / 日本語を話す (を). El mismo 日本語, posposición distinta. ¿La razón? El estado de 'entender' no es una acción del hablante sobre el objeto — es un estado que el hablante tiene respecto al objeto.",
-      "sistematización": "分かる (V de estado) → が. 勉強する / 話す (V de actividad) → を. La posposición codifica la relación predicado-nominal: estado/experiencia → が; acción transitiva → を. La diferencia es semántica: estado vs actividad.",
+      "sistematización": "分かる (V de estado) → が. 勉強する / 話す (V de actividad) → を. La posposición codifica la relación predicado-nombre: estado/experiencia → が; acción transitiva → を. La diferencia es semántica: estado vs actividad.",
       "vocabulario": [
         { "jp": "日本語", "furigana": "にほんご", "es": "japonés (idioma)", "clase": "N", "jlpt": "N5" },
         { "jp": "分かる", "furigana": "わかる", "es": "entender / comprender", "clase": "V", "grupo": 1, "jlpt": "N5" }
