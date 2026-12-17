@@ -19,7 +19,7 @@
   var PAR_V = { ta: ['da'], da: ['ta'] };
   function par(it) { return (it.g === 'sv' && PAR_V[it.ok]) || PAR[it.ok] || []; }
   function rot(it, o) { return (it.g === 'sa' || it.g === 'sv') ? '-' + o : o; }
-  var orden, i, aciertos, respondida, audio = null;
+  var total, orden, i, aciertos, respondida, audio = null;
 
   function barajar(a) {
     a = a.slice();
@@ -45,7 +45,8 @@
   function pregunta() {
     var it = orden[i];
     respondida = false;
-    cuenta.textContent = 'Frase ' + (i + 1) + ' de ' + orden.length;
+    cuenta.textContent = i < total ? 'Frase ' + (i + 1) + ' de ' + total
+      : '¡Otra vez! Quedan ' + (orden.length - i);
     es.textContent = it.e;
     fr.innerHTML = it.p + '<span class="p-hueco">＿＿</span>' + it.q;
     res.innerHTML = ''; sig.hidden = true;
@@ -63,7 +64,8 @@
     if (respondida) return;
     respondida = true;
     var it = orden[i];
-    if (ok) aciertos++;
+    if (ok && i < total) aciertos++;   // solo cuenta el primer intento
+    if (!ok) orden.push(it);          // vuelve al final hasta acertarla
     Array.prototype.forEach.call(ops.children, function (x) {
       x.disabled = true;
       if (x.textContent === rot(it, it.ok)) x.classList.add('ok');
@@ -72,12 +74,14 @@
     fr.innerHTML = it.r;
     res.innerHTML = '<p class="p-v ' + (ok ? 'ok' : 'mal') + '">' + (ok ? '¡Eso es!' : 'Falta «' + rot(it, it.ok) + '».') +
       '</p><p class="p-fr"><span lang="ja">' + it.k + '</span> — ' + it.e + '</p>';
+    if (!ok) res.insertAdjacentHTML('afterbegin',
+      '<div class="p-otravez"><img src="../img/onigiri-otra.svg" width="110" height="94" alt=""><p>¡Otra vez!</p></div>');
     sonar(it);
     sig.textContent = (i + 1 < orden.length) ? 'Siguiente →' : 'Ver resultado';
     sig.hidden = false; sig.focus();
   }
   function empezar() {
-    orden = barajar(items); i = 0; aciertos = 0;
+    orden = barajar(items); total = orden.length; i = 0; aciertos = 0;
     ini.hidden = true; fin.hidden = true; caja.hidden = false;
     pregunta();
   }
@@ -85,8 +89,8 @@
     i++;
     if (i < orden.length) { pregunta(); return; }
     caja.hidden = true; fin.hidden = false;
-    nota.textContent = 'Has acertado ' + aciertos + ' de ' + orden.length + '. ' +
-      (aciertos === orden.length ? '¡Perfecto!' : 'Vuelve a mirar las frases de arriba y prueba otra vez.');
+    nota.textContent = 'A la primera has acertado ' + aciertos + ' de ' + total + '. ' +
+      (aciertos === total ? '¡Perfecto!' : 'Vuelve a mirar las frases de arriba y prueba otra vez.');
   });
   ini.addEventListener('click', empezar);
   otra.addEventListener('click', empezar);
