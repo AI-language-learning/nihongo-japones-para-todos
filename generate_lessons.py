@@ -87,15 +87,18 @@ def suena_como(texto):
     """Pronunciación figurada con ortografía española, solo como pista."""
     out = []
     for w in re.split(r"(\W+)", texto):
-        cap = w[:1].isupper()
         x = w.lower()
-        x = x.replace("j", "dy")
-        x = re.sub(r"(?<![sc])h", "j", x)
-        x = re.sub(r"g(?=[ei])", "gu", x)
-        x = x.replace("z", "dz")
-        x = re.sub(r"ny(?=[auo])", "ñ", x)
         x = re.sub(r"(des|mas)u$", r"\1", x)
-        out.append(x.capitalize() if cap else x)
+        x = re.sub(r"ny(?=[auo])", "ñ", x)
+        x = x.replace("y", "i")                    # yo → io
+        x = x.replace("j", "y")                    # ja → ya
+        x = re.sub(r"(?<![sc])h", "j", x)          # ha → ja
+        x = x.replace("w", "u")                    # wa → ua
+        x = re.sub(r"g(?=[ei])", "gu", x)          # ge → gue
+        x = re.sub(r"k(?=[ei])", "qu", x)          # ki → qui
+        x = x.replace("k", "c")                    # ka → ca
+        x = x.replace("z", "ds")
+        out.append(x)
     return "".join(out).rstrip(".。")
 
 
