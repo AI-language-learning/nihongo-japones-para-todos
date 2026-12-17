@@ -985,6 +985,20 @@ def comprobar_notacion(all_conjuntos):
     return dudas
 
 
+# ─────────────────────────────────────────────
+# MASCOTA: onigiri en la cabecera y al final de cada lección
+# ─────────────────────────────────────────────
+def con_onigiri(html, cara="", final=False):
+    """Añade la mascota. cara: "", "-feliz" o "-duda" (archivos de img/)."""
+    cab = '<header class="cab">\n  <div class="ancho">\n'
+    html = html.replace(cab, cab + f'    <img class="mascota" src="../img/onigiri{cara}.svg" width="96" height="100" alt="">\n', 1)
+    if final:
+        fin = ('<div class="animo">\n    <img src="../img/onigiri-feliz.svg" width="110" height="115" alt="">\n'
+               '    <p class="globo">¡Muy bien! ¿Seguimos?</p>\n  </div>\n\n  ')
+        html = html.replace('<nav class="pasos"', fin + '<nav class="pasos"', 1)
+    return html
+
+
 def generar_esqueleto():
     """Unidad 2 (database/esqueleto/unidad-2.json): una lección propia, fuera de la base A1."""
     p = Path("database/esqueleto/unidad-2.json")
@@ -997,7 +1011,7 @@ def generar_esqueleto():
         entries = [entradas[i] for i in c["ids_entradas"]]
         html = render_page(conj, entries, db["título"], -1, "../como-se-lee.html",
                            "leccion-ds-core-01.html")
-        (OUTPUT_DIR / f"leccion-{conjunto_to_slug(c['id'])}.html").write_text(html, encoding="utf-8")
+        (OUTPUT_DIR / f"leccion-{conjunto_to_slug(c['id'])}.html").write_text(con_onigiri(html, final=True), encoding="utf-8")
         print(f"  ✓  leccion-{conjunto_to_slug(c['id'])}.html  (unidad 2)")
 
 
@@ -1012,17 +1026,17 @@ def main():
         prev_url = f"leccion-{conjunto_to_slug(todos[i-1][2]['id'])}.html" if i > 0 else "leccion-ds-esq-01.html"
         next_url = f"leccion-{conjunto_to_slug(todos[i+1][2]['id'])}.html" if i < n - 1 else None
         html = render_page(conj, entries, titulo, num, prev_url, next_url)
-        (OUTPUT_DIR / filename).write_text(html, encoding="utf-8")
+        (OUTPUT_DIR / filename).write_text(con_onigiri(html, final=True), encoding="utf-8")
         print(f"  ✓  {filename}  ({len(entries)} ejemplos)")
 
     generar_esqueleto()
-    (OUTPUT_DIR / "index.html").write_text(render_index(todos), encoding="utf-8")
+    (OUTPUT_DIR / "index.html").write_text(con_onigiri(render_index(todos)), encoding="utf-8")
     print("  ✓  index.html  (índice de lecciones)")
     Path("aprender").mkdir(exist_ok=True)
-    Path("aprender/index.html").write_text(render_mapa(todos), encoding="utf-8")
+    Path("aprender/index.html").write_text(con_onigiri(render_mapa(todos)), encoding="utf-8")
     print("  ✓  aprender/index.html  (mapa del curso)")
     Path("herramientas").mkdir(exist_ok=True)
-    Path("herramientas/kana.html").write_text(render_kana_pagina(), encoding="utf-8")
+    Path("herramientas/kana.html").write_text(con_onigiri(render_kana_pagina(), "-duda"), encoding="utf-8")
     print("  ✓  herramientas/kana.html  (tabla de kana)")
     print(f"\n✅ {n} lecciones generadas en '{OUTPUT_DIR}/'")
 
