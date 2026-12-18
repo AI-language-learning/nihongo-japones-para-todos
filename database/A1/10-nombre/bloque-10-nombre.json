@@ -1,22 +1,104 @@
 {
   "bloque": 10,
-  "título": "Yonda hon — la frase delante del nombre",
+  "título": "Sakki okutta mēru — la frase delante del nombre",
   "entradas": [
     {
-      "id": "A1-10-001",
+      "id": "A1-10-011",
       "bloque": 10,
       "conjunto": "DS-MOD-01",
-      "clase": "V",
-      "japonés": "読む本",
-      "furigana": "よむほん",
-      "romaji": "Yomu hon",
-      "español": "El libro que voy a leer",
-      "audio_text": "読む本",
+      "clase": "N",
+      "japonés": "昨日話したこと",
+      "furigana": "きのうはなしたこと",
+      "romaji": "Kinō hanashita koto",
+      "español": "Lo que hablamos ayer",
+      "audio_text": "昨日話したこと",
       "situación": {
-        "descripción": "Señalas lo que tienes pendiente."
+        "descripción": "Recuerdas una conversación."
       },
       "sin_hueco": true,
       "vocabulario": [
+        {
+          "jp": "昨日",
+          "furigana": "きのう",
+          "es": "ayer",
+          "clase": "N"
+        },
+        {
+          "jp": "話す",
+          "furigana": "はなす",
+          "es": "hablar",
+          "clase": "V"
+        },
+        {
+          "jp": "こと",
+          "furigana": "こと",
+          "es": "asunto, cosa",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-012",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "N",
+      "japonés": "さっき送ったメール",
+      "furigana": "さっきおくったメール",
+      "romaji": "Sakki okutta mēru",
+      "español": "El correo que envié hace un rato",
+      "audio_text": "さっき送ったメール",
+      "situación": {
+        "descripción": "Le dices a alguien qué correo mirar."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "さっき",
+          "furigana": "さっき",
+          "es": "hace un rato",
+          "clase": "N"
+        },
+        {
+          "jp": "送る",
+          "furigana": "おくる",
+          "es": "enviar",
+          "clase": "V"
+        },
+        {
+          "jp": "メール",
+          "furigana": "メール",
+          "es": "correo",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-013",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "N",
+      "japonés": "学生の頃読んだ本",
+      "furigana": "がくせいのころよんだほん",
+      "romaji": "Gakusei no koro yonda hon",
+      "español": "El libro que leí de estudiante",
+      "audio_text": "学生の頃読んだ本",
+      "situación": {
+        "descripción": "Recuerdas tus años de estudiante."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "学生",
+          "furigana": "がくせい",
+          "es": "estudiante",
+          "clase": "N"
+        },
+        {
+          "jp": "頃",
+          "furigana": "ころ",
+          "es": "época",
+          "clase": "N"
+        },
         {
           "jp": "読む",
           "furigana": "よむ",
@@ -32,20 +114,26 @@
       ]
     },
     {
-      "id": "A1-10-002",
+      "id": "A1-10-014",
       "bloque": 10,
       "conjunto": "DS-MOD-01",
-      "clase": "V",
-      "japonés": "読んだ本",
-      "furigana": "よんだほん",
-      "romaji": "Yonda hon",
-      "español": "El libro que leí",
-      "audio_text": "読んだ本",
+      "clase": "N",
+      "japonés": "今読んでいる本",
+      "furigana": "いまよんでいるほん",
+      "romaji": "Ima yonde iru hon",
+      "español": "El libro que estoy leyendo ahora",
+      "audio_text": "今読んでいる本",
       "situación": {
-        "descripción": "Hablas de una lectura."
+        "descripción": "Te preguntan qué lees."
       },
       "sin_hueco": true,
       "vocabulario": [
+        {
+          "jp": "今",
+          "furigana": "いま",
+          "es": "ahora",
+          "clase": "N"
+        },
         {
           "jp": "読む",
           "furigana": "よむ",
@@ -61,54 +149,147 @@
       ]
     },
     {
-      "id": "A1-10-003",
+      "id": "A1-10-015",
       "bloque": 10,
       "conjunto": "DS-MOD-01",
       "clase": "V",
-      "japonés": "読まなかった本",
-      "furigana": "よまなかったほん",
-      "romaji": "Yomanakatta hon",
-      "español": "El libro que no leí",
-      "audio_text": "読まなかった本",
+      "japonés": "さっき送ったよ。",
+      "furigana": "さっきおくったよ。",
+      "romaji": "Sakki okutta yo.",
+      "español": "Lo envié hace un rato.",
+      "audio_text": "さっき送ったよ",
       "situación": {
-        "descripción": "Encuentras un libro olvidado."
+        "descripción": "Te preguntan si ya lo enviaste."
       },
       "sin_hueco": true,
       "vocabulario": [
         {
-          "jp": "読む",
-          "furigana": "よむ",
-          "es": "leer",
+          "jp": "さっき",
+          "furigana": "さっき",
+          "es": "hace un rato",
+          "clase": "N"
+        },
+        {
+          "jp": "送る",
+          "furigana": "おくる",
+          "es": "enviar",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-016",
+      "bloque": 10,
+      "conjunto": "DS-MOD-01",
+      "clase": "N",
+      "japonés": "さっき送ったメールだよ。",
+      "furigana": "さっきおくったメールだよ。",
+      "romaji": "Sakki okutta mēru da yo.",
+      "español": "Es el correo que envié hace un rato.",
+      "audio_text": "さっき送ったメールだよ",
+      "situación": {
+        "descripción": "Te preguntan cuál es."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "さっき",
+          "furigana": "さっき",
+          "es": "hace un rato",
+          "clase": "N"
+        },
+        {
+          "jp": "送る",
+          "furigana": "おくる",
+          "es": "enviar",
           "clase": "V"
         },
         {
-          "jp": "本",
-          "furigana": "ほん",
-          "es": "libro",
+          "jp": "メール",
+          "furigana": "メール",
+          "es": "correo",
           "clase": "N"
         }
       ]
     },
     {
-      "id": "A1-10-004",
+      "id": "A1-10-022",
       "bloque": 10,
-      "conjunto": "DS-MOD-01",
-      "clase": "V",
-      "japonés": "寝ている人",
-      "furigana": "ねているひと",
-      "romaji": "Nete iru hito",
-      "español": "La persona que está durmiendo",
-      "audio_text": "寝ている人",
+      "conjunto": "DS-MOD-02",
+      "clase": "Na",
+      "japonés": "きれいな花",
+      "furigana": "きれいなはな",
+      "romaji": "Kirei na hana",
+      "español": "Una flor bonita",
+      "audio_text": "きれいな花",
       "situación": {
-        "descripción": "Señalas a alguien en el tren."
+        "descripción": "Ves un jardín."
       },
       "sin_hueco": true,
       "vocabulario": [
         {
-          "jp": "寝る",
-          "furigana": "ねる",
-          "es": "acostarse, dormir",
-          "clase": "V"
+          "jp": "きれい",
+          "furigana": "きれい",
+          "es": "bonito",
+          "clase": "Na"
+        },
+        {
+          "jp": "花",
+          "furigana": "はな",
+          "es": "flor",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-024",
+      "bloque": 10,
+      "conjunto": "DS-MOD-02",
+      "clase": "N",
+      "japonés": "雨の日",
+      "furigana": "あめのひ",
+      "romaji": "Ame no hi",
+      "español": "Un día de lluvia",
+      "audio_text": "雨の日",
+      "situación": {
+        "descripción": "Miras por la ventana."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "雨",
+          "furigana": "あめ",
+          "es": "lluvia",
+          "clase": "N"
+        },
+        {
+          "jp": "日",
+          "furigana": "ひ",
+          "es": "día",
+          "clase": "N"
+        }
+      ]
+    },
+    {
+      "id": "A1-10-025",
+      "bloque": 10,
+      "conjunto": "DS-MOD-02",
+      "clase": "Na",
+      "japonés": "大切な人",
+      "furigana": "たいせつなひと",
+      "romaji": "Taisetsu na hito",
+      "español": "Una persona importante (querida)",
+      "audio_text": "大切な人",
+      "situación": {
+        "descripción": "Hablas de alguien que quieres."
+      },
+      "sin_hueco": true,
+      "vocabulario": [
+        {
+          "jp": "大切",
+          "furigana": "たいせつ",
+          "es": "importante, querido",
+          "clase": "Na"
         },
         {
           "jp": "人",
@@ -119,53 +300,30 @@
       ]
     },
     {
-      "id": "A1-10-005",
+      "id": "A1-10-026",
       "bloque": 10,
-      "conjunto": "DS-MOD-01",
-      "clase": "V",
-      "japonés": "読まなかったよ。",
-      "furigana": "よまなかったよ。",
-      "romaji": "Yomanakatta yo.",
-      "español": "No lo leí, ¿eh?",
-      "audio_text": "読まなかったよ",
+      "conjunto": "DS-MOD-02",
+      "clase": "Na",
+      "japonés": "重要な問題",
+      "furigana": "じゅうようなもんだい",
+      "romaji": "Jūyō na mondai",
+      "español": "Un problema importante",
+      "audio_text": "重要な問題",
       "situación": {
-        "descripción": "Te preguntan si lo leíste."
+        "descripción": "Hablas en el trabajo."
       },
       "sin_hueco": true,
       "vocabulario": [
         {
-          "jp": "読む",
-          "furigana": "よむ",
-          "es": "leer",
-          "clase": "V"
-        }
-      ]
-    },
-    {
-      "id": "A1-10-006",
-      "bloque": 10,
-      "conjunto": "DS-MOD-01",
-      "clase": "V",
-      "japonés": "読まなかった本だよ。",
-      "furigana": "よまなかったほんだよ。",
-      "romaji": "Yomanakatta hon da yo.",
-      "español": "Es el libro que no leí, ¿eh?",
-      "audio_text": "読まなかった本だよ",
-      "situación": {
-        "descripción": "Te preguntan qué libro es."
-      },
-      "sin_hueco": true,
-      "vocabulario": [
-        {
-          "jp": "読む",
-          "furigana": "よむ",
-          "es": "leer",
-          "clase": "V"
+          "jp": "重要",
+          "furigana": "じゅうよう",
+          "es": "importante",
+          "clase": "Na"
         },
         {
-          "jp": "本",
-          "furigana": "ほん",
-          "es": "libro",
+          "jp": "問題",
+          "furigana": "もんだい",
+          "es": "problema",
           "clase": "N"
         }
       ]
@@ -174,14 +332,24 @@
   "conjuntos": [
     {
       "id": "DS-MOD-01",
-      "título": "Yonda hon — la frase delante del nombre",
+      "título": "Sakki okutta mēru — la frase delante del nombre",
       "ids_entradas": [
-        "A1-10-001",
-        "A1-10-002",
-        "A1-10-003",
-        "A1-10-004",
-        "A1-10-005",
-        "A1-10-006"
+        "A1-10-011",
+        "A1-10-012",
+        "A1-10-013",
+        "A1-10-014",
+        "A1-10-015",
+        "A1-10-016"
+      ]
+    },
+    {
+      "id": "DS-MOD-02",
+      "título": "Taisetsu na hito — delante del nombre",
+      "ids_entradas": [
+        "A1-10-025",
+        "A1-10-026",
+        "A1-10-022",
+        "A1-10-024"
       ]
     }
   ]

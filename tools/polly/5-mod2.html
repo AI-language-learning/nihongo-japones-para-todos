@@ -1,0 +1,63 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Polly 第13単元の音声（改訂）</title>
+<style>
+body{font-family:-apple-system,"Hiragino Sans",sans-serif;margin:16px;max-width:1000px;color:#222}
+h1{font-size:20px} fieldset{border:1px solid #ccc;border-radius:8px;margin-bottom:10px;padding:8px 12px}
+label{display:inline-block;margin:3px 10px 3px 0} input,select{padding:4px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-bottom:16px} th,td{border:1px solid #ddd;padding:4px 6px;text-align:center}
+td.t{text-align:left} .mark{font-size:20px} small{color:#666}
+button{cursor:pointer;padding:3px 8px;border-radius:6px;border:1px solid #888;background:#fff} button.ok{background:#e8f6f1}
+tr.ng{background:#fde8e8} tr.rev{background:#f3faf3} .warn{color:#b00;font-size:13px}
+.bar{position:sticky;top:0;background:#fff;padding:6px 0;border-bottom:1px solid #ddd;z-index:2}
+</style></head><body>
+<h1>Polly(Kazuha):第13単元の10文</h1>
+<p><small>キーはメモリにだけ置かれ、保存されません。選び結果はこのブラウザに自動保存されます。</small></p>
+<fieldset><legend>AWS</legend>
+<label>Access key ID <input id="ak" type="password" size="22" autocomplete="off"></label>
+<label>Secret access key <input id="sk" type="password" size="34" autocomplete="off"></label>
+<label>Region <select id="rg"><option>ap-northeast-1</option><option>us-east-1</option><option>us-west-2</option></select></label>
+<label>声 <select id="vz"><option>Kazuha</option><option>Tomoko</option><option>Takumi</option></select></label></fieldset>
+<div class="bar"><button id="pre">先にまとめて作る</button>
+<label><input type="checkbox" id="onlyPend"> 未確認だけ</label>
+<button id="dl">選び結果を保存(JSON)</button> <button id="zip">選んだ音声をZIP</button>
+<span id="cnt"></span> <span id="msg" class="warn"></span></div>
+<p><b>A</b>=アクセント指定 / <b>B</b>=自動。合うほうを選び、どちらも合わなければ×。</p>
+<div id="out"></div>
+<script src="https://sdk.amazonaws.com/js/aws-sdk-2.1692.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const ITEMS=[{"g": "文", "id": "A1-10-011", "label": "昨日話したこと", "note": "キノ＼オ ハナシタ コト", "path": "A1/A1-10-011.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"キノ'オ\">キノオ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ハナシタ\">ハナシタ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"コト\">コト<\/phoneme>。<\/speak>", "B": "<speak>昨日話したこと。<\/speak>"}}, {"g": "文", "id": "A1-10-012", "label": "さっき送ったメール", "note": "サッキ オクッタ メ＼ール", "path": "A1/A1-10-012.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"サッキ\">サッキ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"オクッタ\">オクッタ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"メ'ール\">メール<\/phoneme>。<\/speak>", "B": "<speak>さっき送ったメール。<\/speak>"}}, {"g": "文", "id": "A1-10-013", "label": "学生の頃読んだ本", "note": "ガクセイノ コロ ヨ＼ンダ ホ＼ン", "path": "A1/A1-10-013.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ガクセイノ\">ガクセイノ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"コロ\">コロ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ヨ'ンダ\">ヨンダ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ホ'ン\">ホン<\/phoneme>。<\/speak>", "B": "<speak>学生の頃読んだ本。<\/speak>"}}, {"g": "文", "id": "A1-10-014", "label": "今読んでいる本", "note": "イマ ヨ＼ンデイル ホ＼ン", "path": "A1/A1-10-014.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"イマ\">イマ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ヨ'ンデイル\">ヨンデイル<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ホ'ン\">ホン<\/phoneme>。<\/speak>", "B": "<speak>今読んでいる本。<\/speak>"}}, {"g": "文", "id": "A1-10-015", "label": "さっき送ったよ。", "note": "サッキ オクッタヨ", "path": "A1/A1-10-015.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"サッキ\">サッキ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"オクッタヨ\">オクッタヨ<\/phoneme>。<\/speak>", "B": "<speak>さっき送ったよ。<\/speak>"}}, {"g": "文", "id": "A1-10-016", "label": "さっき送ったメールだよ。", "note": "サッキ オクッタ メ＼ールダヨ", "path": "A1/A1-10-016.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"サッキ\">サッキ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"オクッタ\">オクッタ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"メ'ールダヨ\">メールダヨ<\/phoneme>。<\/speak>", "B": "<speak>さっき送ったメールだよ。<\/speak>"}}, {"g": "文", "id": "A1-10-022", "label": "きれいな花", "note": "キ＼レイナ ハナ", "path": "A1/A1-10-022.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"キ'レイナ\">キレイナ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ハナ\">ハナ<\/phoneme>。<\/speak>", "B": "<speak>きれいな花。<\/speak>"}}, {"g": "文", "id": "A1-10-024", "label": "雨の日", "note": "ア＼メノ ヒ", "path": "A1/A1-10-024.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ア'メノ\">アメノ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ヒ\">ヒ<\/phoneme>。<\/speak>", "B": "<speak>雨の日。<\/speak>"}}, {"g": "文", "id": "A1-10-025", "label": "大切な人", "note": "タイセ＼ツナ ヒト", "path": "A1/A1-10-025.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"タイセ'ツナ\">タイセツナ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ヒト\">ヒト<\/phoneme>。<\/speak>", "B": "<speak>大切な人。<\/speak>"}}, {"g": "文", "id": "A1-10-026", "label": "重要な問題", "note": "ジュウヨ＼ウナ モンダイ", "path": "A1/A1-10-026.mp3", "v": {"A": "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ジュウヨ'ウナ\">ジュウヨウナ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"モンダイ\">モンダイ<\/phoneme>。<\/speak>", "B": "<speak>重要な問題。<\/speak>"}}]; const $=id=>document.getElementById(id);
+let sel={};try{sel=JSON.parse(localStorage.getItem("polly_sel_mod3")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("polly_sel_mod3",JSON.stringify(sel))}catch(e){}};
+const cache={};
+const keyOf=i=>i.g+"|"+i.id;
+const groups=[...new Set(ITEMS.map(i=>i.g))];
+groups.forEach(g=>{const h=document.createElement("h2");h.textContent=g;h.style.fontSize="16px";$("out").appendChild(h);
+ const t=document.createElement("table");t.innerHTML="<thead><tr><th>項目</th><th>メモ</th><th colspan=2>聞く</th><th colspan=3>選ぶ</th></tr></thead><tbody></tbody>";$("out").appendChild(t);
+ ITEMS.filter(i=>i.g===g).forEach(it=>{const tr=document.createElement("tr");tr.id="r_"+keyOf(it);
+  const vs=Object.keys(it.v);
+  tr.innerHTML='<td class="t"><span class="mark">'+it.label+'</span></td><td><small>'+it.note+'</small></td>';
+  vs.forEach(v=>{const td=document.createElement("td");const b=document.createElement("button");b.textContent="▶ "+v;b.dataset.k=keyOf(it)+"@"+v;b.onclick=()=>play(it,v,b);td.appendChild(b);tr.appendChild(td);});
+  vs.concat(["N"]).forEach(v=>{const td=document.createElement("td");const l=document.createElement("label");const i=document.createElement("input");i.type="radio";i.name="s"+keyOf(it);i.value=v;i.checked=sel[keyOf(it)]===v;
+   i.onchange=()=>{sel[keyOf(it)]=v;save();paint(it);count();};l.appendChild(i);l.appendChild(document.createTextNode(v==="N"?"×":v));td.appendChild(l);tr.appendChild(td);});
+  t.querySelector("tbody").appendChild(tr);});});
+function paint(it){const s=sel[keyOf(it)];$("r_"+keyOf(it)).className=s==="N"?"ng":(s?"rev":"");}
+function count(){const n=ITEMS.filter(i=>sel[keyOf(i)]).length;$("cnt").textContent=" 確認 "+n+"/"+ITEMS.length;
+ ITEMS.forEach(i=>{$("r_"+keyOf(i)).style.display=($("onlyPend").checked&&sel[keyOf(i)])?"none":"";});}
+$("onlyPend").onchange=count;ITEMS.forEach(paint);count();
+function client(){if(!$("ak").value)throw new Error("Access key ID を入れてください");
+ return new AWS.Polly({region:$("rg").value,credentials:new AWS.Credentials($("ak").value.trim(),$("sk").value.trim())});}
+async function make(it,v){const k=$("vz").value+"|"+keyOf(it)+"@"+v;if(cache[k])return cache[k];
+ const r=await client().synthesizeSpeech({Engine:"neural",LanguageCode:"ja-JP",OutputFormat:"mp3",VoiceId:$("vz").value,TextType:"ssml",Text:it.v[v],SampleRate:"24000"}).promise();
+ return cache[k]=r.AudioStream;}
+async function play(it,v,b){$("msg").textContent="";try{const a=await make(it,v);b.classList.add("ok");new Audio(URL.createObjectURL(new Blob([a],{type:"audio/mpeg"}))).play();}catch(e){$("msg").textContent="エラー: "+(e.message||e);}}
+$("pre").onclick=async()=>{$("msg").textContent="";let n=0,tot=ITEMS.reduce((a,i)=>a+Object.keys(i.v).length,0);
+ for(const it of ITEMS)for(const v of Object.keys(it.v)){try{await make(it,v);const b=document.querySelector('button[data-k="'+keyOf(it)+"@"+v+'"]');b.classList.add("ok");}catch(e){$("msg").textContent="エラー: "+(e.message||e);return;}
+  $("msg").style.color="#555";$("msg").textContent="作成中 "+(++n)+" / "+tot;}$("msg").textContent="できました。";};
+function dlBlob(b,n){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=n;document.body.appendChild(a);a.click();a.remove();}
+$("dl").onclick=()=>dlBlob(new Blob([JSON.stringify({voz:$("vz").value,sel},null,1)],{type:"application/json"}),"polly-seleccion-mod3.json");
+$("zip").onclick=async()=>{$("msg").textContent="";const z=new JSZip();let n=0,sk=0;
+ for(const it of ITEMS){const s=sel[keyOf(it)];if(!s||s==="N"){sk++;continue;}
+  try{z.file(it.path,await make(it,s));n++;$("msg").style.color="#555";$("msg").textContent="ZIP用に作成中 "+n;}catch(e){$("msg").textContent="エラー: "+(e.message||e);return;}}
+ dlBlob(await z.generateAsync({type:"blob"}),"polly-mod3-"+$("vz").value+".zip");$("msg").textContent="ZIPを保存しました("+n+"件。未選択・×は"+sk+"件)。";};
+</script></body></html>
