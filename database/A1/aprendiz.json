@@ -178,7 +178,7 @@
     "título": "Samukatta, shizuka datta, tabeta: lo que ya pasó",
     "lead": "Para hablar de lo que ya pasó, cada clase cambia un poco. Escucha las cuatro formas.",
     "descubrimiento": "Fíjate en cómo acaba cada frase: samukatta, shizuka datta, gakusei datta, tabeta.\n\n¿Cuántas formas distintas hay? ¿Cuáles se parecen?",
-    "sistematización": "**A** cambia -i por **-katta**: samui → samukatta.\n\n**Na** y **N** cambian da por **datta**: shizuka da → shizuka datta.\n\n**V** cambia el final por **-ta** (o **-da**), según el verbo.\n\nA esta forma la llamamos **perfectivo**: algo que ya está **completo y fijado**. Es un hecho terminado o un estado dado por cierto. No es exactamente el «pasado» del español, pero casi siempre coinciden.",
+    "sistematización": "**A** cambia -i por **-katta**: samui → samukatta.\n\n**Na** y **N** cambian da por **datta**: shizuka da → shizuka datta.\n\n**V** cambia el final por **-ta** (o **-da**), según el verbo.\n\nA esta forma la llamamos **perfectivo**: **fija** la situación, la da por establecida. Puede ser un hecho (tabeta) o un estado (samukatta, gakusei datta). No es exactamente el «pasado» del español: samukatta puede ser «hacía frío», «hizo frío» o «ha hecho frío».",
     "nota": "En español eliges entre «hacía», «hizo», «ha hecho»… En japonés basta una forma. Samukatta puede ser «hacía frío», «hizo frío» o «ha hecho frío»; la situación te lo dice."
   },
   "DS-PERF-02": {
@@ -387,13 +387,13 @@
     "título": "Tabete iru: entrar y quedarse",
     "lead": "Te + iru: entras en una situación y te quedas en ella.",
     "descubrimiento": "Todas acaban en **iru**.\n\n¿En cuáles sigue la acción? ¿En cuáles queda solo el resultado?",
-    "sistematización": "Con **te** has entrado en la situación; con **iru** sigues dentro de ella.\n\n**Te** cambia como **ta**: tabeta → tabete, oita → oite, yonda → yonde.\n\n**Tabete iru**: comer dura, así que sigues comiendo.\n\n**Aite iru**: abrirse ocurre de golpe, así que lo que dura es el resultado: está abierto.\n\nAl cambiar el final, cambias lo que dices: tabete ita (estaba comiendo), tabete inai (no estoy comiendo / todavía no he comido).\n\n**Ojo** con shiru: para decir que no, se usa **shiranai** (no sé, no lo conozco); «shitte inai» normalmente no se dice. Tanaka-san o shitte iru? Uun, shiranai."
+    "sistematización": "Con **te** has entrado en la situación; con **iru** sigues dentro de ella.\n\nEl **núcleo** es el verbo (tabe-). **Te** lo deja abierto, y **iru** es una expresión funcional que se añade al núcleo, igual que **nai** o **ta**: tabe + te + iru.\n\n**Te** cambia como **ta**: tabeta → tabete, oita → oite, yonda → yonde.\n\n**Tabete iru**: comer dura, así que sigues comiendo.\n\n**Aite iru**: abrirse ocurre de golpe, así que lo que dura es el resultado: está abierto.\n\nAl cambiar el final, cambias lo que dices: tabete ita (estaba comiendo), tabete inai (no estoy comiendo / todavía no he comido).\n\n**Ojo** con **shiru**: significa «llegar a saber» (enterarse, conocer por primera vez), no «saber».\n\nPor eso, para decir que sabes o conoces algo, se usa **shitte iru**: Tanaka-san o **shitte iru**. (Con **iru** sigues dentro de la situación de haber llegado a saber.)\n\nPara decir que no, se usa **shiranai**: «todavía no he llegado a saber» = no sé. Normalmente no se dice «shitte inai».\n\nTanaka-san o shitte iru? Uun, **shiranai**."
   },
   "DS-TE-01": {
-    "título": "Tabete, neru: la frase todavía no termina",
+    "título": "Aruite kaeru: la frase todavía no termina",
     "lead": "Ya conoces te por tabete iru. Con te también puedes unir dos partes en una sola oración.",
-    "descubrimiento": "¿Dónde termina cada frase?\n\nCompara **taberu** con **tabete**. ¿Puedes parar en tabete?",
-    "sistematización": "**Te** (o **de**) fija una parte como base de lo que sigue, **sin cerrar la oración**. El final decide el tiempo: tabete, neru (como y me acuesto); tabete, neta (comí y me acosté).\n\nCon acciones, lo primero ocurre y después lo segundo: tabete, neru.\n\nCon cualidades, las dos valen a la vez: yasukute, oishii.\n\nA veces lo primero es la razón de lo segundo: tanoshikute, jikan o wasureta. La relación la da el contexto."
+    "descubrimiento": "¿Dónde termina cada frase?\n\nCompara **aruku** con **aruite**. ¿Puedes parar en aruite?",
+    "sistematización": "**Te** (o **de**) fija una parte como base de lo que sigue, **sin cerrar la oración**. El final decide el tiempo: aruite kaeru (vuelvo andando); aruite kaetta (volví andando).\n\nCon acciones, lo primero ocurre y después viene lo segundo, o lo primero es el modo: okite, kao o arau; aruite kaeru; kaite oboeru.\n\nCon cualidades, las dos valen a la vez: yasukute, oishii; daisuki de taisetsu na hito.\n\nA veces lo primero es la razón o el medio de lo segundo: tanoshikute, jikan o wasureta; shippai shite, wakaru. La relación la da el contexto."
   },
   "DS-MOD-01": {
     "título": "Sakki okutta meeru: el correo que envié",
@@ -402,9 +402,9 @@
     "sistematización": "La expresión funcional (**nai, ta, iru**) se queda con su parte, también delante del nombre: sakki okutta meeru, ima yonde iru hon.\n\nLa expresión final (**yo, ne, ka**) va **al final de toda la frase**: sakki okutta meeru da yo.\n\nNo se dice «sakki okutta yo meeru»: delante del nombre la frase todavía no ha terminado.\n\n**Gakusei no koro** son dos nombres unidos con **no**: «la época de estudiante»."
   },
   "DS-MOD-02": {
-    "título": "Taisetsu na hito: una persona importante",
+    "título": "Kirai na tabemono: una comida que no me gusta",
     "lead": "Delante de un nombre, da cambia a na.",
-    "descubrimiento": "Compara **taisetsu da** con **taisetsu na hito**.\n\n¿Qué le pasa a da delante del nombre?",
-    "sistematización": "Con cualidades como taisetsu, juuyoo o kirei, **da → na** delante del nombre: taisetsu na hito, juuyoo na mondai, kirei na hana.\n\nLos adjetivos en -i y los verbos no cambian: samui, hanashita.\n\n**Ame no hi** (雨の日) es otra cosa: son dos nombres unidos con **no**. No es una forma de da."
+    "descubrimiento": "Compara **kirai da** con **kirai na tabemono**.\n\n¿Qué le pasa a da delante del nombre?",
+    "sistematización": "Con cualidades como kirai, juuyoo o kirei, **da → na** delante del nombre: kirai na tabemono, juuyoo na mondai, kirei na hana.\n\nLos adjetivos en -i y los verbos no cambian: samui, hanashita.\n\n**Ame no hi** (雨の日) es otra cosa: son dos nombres unidos con **no**. No es una forma de da."
   }
 }

@@ -271,30 +271,30 @@
       ]
     },
     {
-      "id": "A1-10-025",
+      "id": "A1-10-027",
       "bloque": 10,
       "conjunto": "DS-MOD-02",
       "clase": "Na",
-      "japonés": "大切な人",
-      "furigana": "たいせつなひと",
-      "romaji": "Taisetsu na hito",
-      "español": "Una persona importante (querida)",
-      "audio_text": "大切な人",
+      "japonés": "嫌いな食べ物",
+      "furigana": "きらいなたべもの",
+      "romaji": "Kirai na tabemono",
+      "español": "Una comida que no me gusta",
+      "audio_text": "嫌いな食べ物",
       "situación": {
-        "descripción": "Hablas de alguien que quieres."
+        "descripción": "Hablas de lo que no te gusta comer."
       },
       "sin_hueco": true,
       "vocabulario": [
         {
-          "jp": "大切",
-          "furigana": "たいせつ",
-          "es": "importante, querido",
+          "jp": "嫌い",
+          "furigana": "きらい",
+          "es": "no gustar, detestar",
           "clase": "Na"
         },
         {
-          "jp": "人",
-          "furigana": "ひと",
-          "es": "persona",
+          "jp": "食べ物",
+          "furigana": "たべもの",
+          "es": "comida",
           "clase": "N"
         }
       ]
@@ -346,7 +346,7 @@
       "id": "DS-MOD-02",
       "título": "Taisetsu na hito — delante del nombre",
       "ids_entradas": [
-        "A1-10-025",
+        "A1-10-027",
         "A1-10-026",
         "A1-10-022",
         "A1-10-024"

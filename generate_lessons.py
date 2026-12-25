@@ -209,7 +209,7 @@ UNIDADES = [
     (1, "Los sonidos", "Leer el alfabeto japonés tal como lo escribimos aquí.",
      "Hai.", "Sí.", None, "../como-se-lee.html"),
     (2, "El esqueleto de la frase", "Ver cómo se arma una frase japonesa, de dentro hacia fuera.",
-     "Watashi wa ringo o taberu.", "Yo voy a comer una manzana.", None, "../lecciones/leccion-ds-esq-01.html"),
+     "Ringo o taberu.", "Voy a comer una manzana.", None, "../lecciones/leccion-ds-esq-01.html"),
     (3, "El núcleo de la frase", "Decir frases completas con una sola palabra.",
      "Samui.", "¡Qué frío!", 0, None),
     (4, "Decir que no", "Negar lo que dices: no hace frío, no estoy bien, no voy.",
@@ -229,9 +229,9 @@ UNIDADES = [
     (11, "Entrar y quedarse", "Decir qué estás haciendo y cómo ha quedado algo.",
      "Tabete iru.", "Estoy comiendo.", 8, None),
     (12, "Unir partes en una oración", "Seguir la frase sin cerrarla, con te.",
-     "Tabete, neru.", "Como y me acuesto.", 9, None),
+     "Aruite kaeru.", "Vuelvo andando.", 9, None),
     (13, "Describir un nombre", "Decir «el libro que leí» poniendo la frase delante.",
-     "Yonda hon.", "El libro que leí.", 10, None),
+     "Sakki okutta meeru.", "El correo que envié hace un rato.", 10, None),
 ]
 AP_BLOQUES = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)   # bloques cuyas notas ya están reescritas para estudiantes
 UNIDAD_DE_BLOQUE = {u[5]: u for u in UNIDADES if u[5] is not None}

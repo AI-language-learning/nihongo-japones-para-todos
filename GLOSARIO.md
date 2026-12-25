@@ -62,6 +62,7 @@
 | 取り立て／格 **【決定 2026-12-17】** | は・も = posposición de realce（取り立て助詞、estructura informativa）。が・を・に・で… = posposición de caso。も は は・が・を の位置を置き換え、に・で・から… の後ろには付く。ガイド（wa-ga / mo / index）をこの説明にそろえた |
 | 言い差しの形・連接形・継続形 **【決定 2026-12-17】** | 言い差しの形（V-i/e, A-ku; 旧表記「言い切りの形」は誤り）= forma de enlace。〜連接形（V>, V-a/e, V-e/re…）= forma de conexión con el perfectivo / el negativo / el supositivo。継続形（て・で）= **forma abierta** del perfectivo / del declarativo（旧 forma continuada）。説明は terminologia#forma-abierta。「て は た に対応する文を閉じない形」であって、歴史的由来は主張しない |
 | 完了・確定 **【決定 2026-12-17】** | perfectivo の説明は「完了」を主にし、「確定」を併記する：学習者向け = «completo y fijado: un hecho terminado o un estado dado por cierto»。語は **fijado**（establecido は は・が の禁止語群に近いので避ける）。「確定」は認識的な確実さ（seguro）と取られないよう、例を添える。完了詞の名称は変更しない |
+| 完了・確定 **【改め 2026-12-22】** | perfectivo の説明は「確定」を中心にする：学習者向け = «fija la situación, la da por establecida» （hecho / estado / descubrimiento）。「完了（completo）」は主にしない。「まとまり（como un todo）」の語は使わない（Comrie・RAE の perfectivo の定義で、た だけの性質ではない）。perfectivo という名前は残し、サイトでの意味は用語ページに注記。だ・た は独自の扱い（基盤の明示的な例外、用語ページ #excepciones-base）。Da は N・Na に付くのが基本、なら・だろう・です は A・V にも付く拡張の用法がある。たり は Ta の形（Ta-ri）。学生の頃 の「の」は postposición "no" |
 | 用語チェック **【2026-12-17】** | 全体チェックの報告：作業記録/2026-12-17_用語チェック報告.md。修正は上の決定に沿って実施 |
 
 ### 未決の用語

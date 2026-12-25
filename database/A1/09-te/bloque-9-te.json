@@ -1,35 +1,7 @@
 {
   "bloque": 9,
-  "título": "て — Tabete, neru",
+  "título": "て — Aruite kaeru",
   "entradas": [
-    {
-      "id": "A1-9-001",
-      "bloque": 9,
-      "conjunto": "DS-TE-01",
-      "clase": "V",
-      "japonés": "食べて、寝る。",
-      "furigana": "たべて、ねる。",
-      "romaji": "Tabete, neru.",
-      "español": "Como y me acuesto.",
-      "audio_text": "食べて、寝る",
-      "situación": {
-        "descripción": "Cuentas tu noche."
-      },
-      "vocabulario": [
-        {
-          "jp": "食べる",
-          "furigana": "たべる",
-          "es": "comer",
-          "clase": "V"
-        },
-        {
-          "jp": "寝る",
-          "furigana": "ねる",
-          "es": "acostarse, dormir",
-          "clase": "V"
-        }
-      ]
-    },
     {
       "id": "A1-9-002",
       "bloque": 9,
@@ -93,35 +65,6 @@
       ]
     },
     {
-      "id": "A1-9-004",
-      "bloque": 9,
-      "conjunto": "DS-TE-01",
-      "clase": "Na",
-      "japonés": "静かで、きれいだ。",
-      "furigana": "しずかで、きれいだ。",
-      "romaji": "Shizuka de, kirei da.",
-      "español": "Es tranquilo y bonito.",
-      "audio_text": "静かで、きれいだ",
-      "situación": {
-        "descripción": "Describes un barrio."
-      },
-      "vocabulario": [
-        {
-          "jp": "静か",
-          "furigana": "しずか",
-          "es": "tranquilo",
-          "clase": "Na"
-        },
-        {
-          "jp": "きれい",
-          "furigana": "きれい",
-          "es": "bonito",
-          "clase": "Na"
-        }
-      ],
-      "sin_hueco": true
-    },
-    {
       "id": "A1-9-005",
       "bloque": 9,
       "conjunto": "DS-TE-01",
@@ -154,17 +97,178 @@
           "clase": "V"
         }
       ]
+    },
+    {
+      "id": "A1-9-011",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "歩いて、帰る。",
+      "furigana": "あるいて、かえる。",
+      "romaji": "Aruite, kaeru.",
+      "español": "Vuelvo andando.",
+      "audio_text": "歩いて、帰る",
+      "situación": {
+        "descripción": "Te preguntan cómo vuelves a casa."
+      },
+      "vocabulario": [
+        {
+          "jp": "歩く",
+          "furigana": "あるく",
+          "es": "andar",
+          "clase": "V"
+        },
+        {
+          "jp": "帰る",
+          "furigana": "かえる",
+          "es": "volver",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-012",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "書いて、覚える。",
+      "furigana": "かいて、おぼえる。",
+      "romaji": "Kaite, oboeru.",
+      "español": "Lo aprendo escribiéndolo.",
+      "audio_text": "書いて、覚える",
+      "situación": {
+        "descripción": "Cuentas cómo estudias."
+      },
+      "vocabulario": [
+        {
+          "jp": "書く",
+          "furigana": "かく",
+          "es": "escribir",
+          "clase": "V"
+        },
+        {
+          "jp": "覚える",
+          "furigana": "おぼえる",
+          "es": "aprender, memorizar",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-013",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "失敗して、分かる。",
+      "furigana": "しっぱいして、わかる。",
+      "romaji": "Shippai shite, wakaru.",
+      "español": "Se aprende fallando.",
+      "audio_text": "失敗して、分かる",
+      "situación": {
+        "descripción": "Comentas cómo se aprende."
+      },
+      "vocabulario": [
+        {
+          "jp": "失敗する",
+          "furigana": "しっぱいする",
+          "es": "fallar, equivocarse",
+          "clase": "V"
+        },
+        {
+          "jp": "分かる",
+          "furigana": "わかる",
+          "es": "entender",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-014",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "V",
+      "japonés": "文章を読んで、質問に答える。",
+      "furigana": "ぶんしょうをよんで、しつもんにこたえる。",
+      "romaji": "Bunshō o yonde, shitsumon ni kotaeru.",
+      "español": "Leo el texto y respondo a las preguntas.",
+      "audio_text": "文章を読んで、質問に答える",
+      "situación": {
+        "descripción": "Haces un ejercicio de comprensión."
+      },
+      "vocabulario": [
+        {
+          "jp": "文章",
+          "furigana": "ぶんしょう",
+          "es": "texto",
+          "clase": "N"
+        },
+        {
+          "jp": "読む",
+          "furigana": "よむ",
+          "es": "leer",
+          "clase": "V"
+        },
+        {
+          "jp": "質問",
+          "furigana": "しつもん",
+          "es": "pregunta",
+          "clase": "N"
+        },
+        {
+          "jp": "答える",
+          "furigana": "こたえる",
+          "es": "responder",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-015",
+      "bloque": 9,
+      "conjunto": "DS-TE-01",
+      "clase": "Na",
+      "japonés": "大好きで大切な人",
+      "furigana": "だいすきでたいせつなひと",
+      "romaji": "Daisuki de taisetsu na hito",
+      "español": "Una persona a quien quiero mucho y que es importante para mí",
+      "audio_text": "大好きで大切な人",
+      "situación": {
+        "descripción": "Hablas de alguien querido."
+      },
+      "vocabulario": [
+        {
+          "jp": "大好き",
+          "furigana": "だいすき",
+          "es": "querer mucho",
+          "clase": "Na"
+        },
+        {
+          "jp": "大切",
+          "furigana": "たいせつ",
+          "es": "importante, querido",
+          "clase": "Na"
+        },
+        {
+          "jp": "人",
+          "furigana": "ひと",
+          "es": "persona",
+          "clase": "N"
+        }
+      ]
     }
   ],
   "conjuntos": [
     {
       "id": "DS-TE-01",
-      "título": "て — Tabete, neru",
+      "título": "Aruite kaeru — la frase todavía no termina",
       "ids_entradas": [
-        "A1-9-001",
+        "A1-9-011",
+        "A1-9-012",
+        "A1-9-013",
         "A1-9-002",
+        "A1-9-014",
         "A1-9-003",
-        "A1-9-004",
+        "A1-9-015",
         "A1-9-005"
       ]
     }
