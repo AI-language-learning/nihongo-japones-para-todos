@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>元気 の音声の作り直し</title>
+<style>
+body{font-family:-apple-system,"Hiragino Sans",sans-serif;margin:16px auto;max-width:640px;padding:0 12px;color:#222;line-height:1.7}
+h1{font-size:20px} section{border:1px solid #ccc;border-radius:10px;padding:10px 14px;margin:14px 0}
+h2{font-size:22px;margin:0} small{color:#666} label{display:block}
+.row{display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1px solid #eee}
+.row label{flex:1} input{padding:5px} input[type=password]{width:100%;box-sizing:border-box}
+button{cursor:pointer;padding:5px 14px;border-radius:6px;border:1px solid #888;background:#fff} button.ok{background:#e8f6f1}
+#msg{color:#b00}
+</style></head><body>
+<h1>「元気」の音声の作り直し（Polly Kazuha）</h1>
+<p>目標はどれも <b>げ＼んき</b>。▶で聞き比べて、合うものを選んでください。合うものがなければ「どれも違う」を選びます。最後に下の「ZIPを保存」を押します。</p>
+<label>Access key ID <input id="ak" type="password" autocomplete="off"></label>
+<label>Secret access key <input id="sk" type="password" autocomplete="off"></label>
+<label>Region <select id="rg"><option>ap-northeast-1</option><option>us-east-1</option><option>us-west-2</option></select></label>
+<p><small>キーはこのページのメモリにだけ置かれ、保存されません。</small></p>
+<div id="out"></div>
+<p><button id="zip">ZIPを保存</button></p><p id="msg" role="status"></p>
+<script src="https://sdk.amazonaws.com/js/aws-sdk-2.1692.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const ITEMS=[{"label": "元気だよ", "where": "トップページの例", "path": "extra/d304974809.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気だよ。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきだよ。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキダヨ\">ゲンキダヨ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ダヨ\">だよ<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきだよ\">げんきだよ<\/phoneme>。<\/speak>"]]}, {"label": "元気", "where": "como se lee", "path": "extra/ba1a3a1305.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんき。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">ゲンキ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んき\">げんき<\/phoneme>。<\/speak>"]]}, {"label": "元気だ", "where": "課の音声", "path": "A1/A1-0-011.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気だ。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきだ。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキダ\">ゲンキダ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ダ\">だ<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきだ\">げんきだ<\/phoneme>。<\/speak>"]]}, {"label": "元気じゃない", "where": "課の音声", "path": "A1/A1-1-010.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気じゃない。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきじゃない。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキジャナイ\">ゲンキジャナイ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ジャナイ\">じゃない<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきじゃない\">げんきじゃない<\/phoneme>。<\/speak>"]]}, {"label": "元気だった", "where": "課の音声", "path": "A1/A1-2-010.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気だった。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきだった。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキダッタ\">ゲンキダッタ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ダッタ\">だった<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきだった\">げんきだった<\/phoneme>。<\/speak>"]]}, {"label": "元気じゃなかった", "where": "課の音声", "path": "A1/A1-3-008.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気じゃなかった。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきじゃなかった。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキジャナカッタ\">ゲンキジャナカッタ<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ジャナカッタ\">じゃなかった<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきじゃなかった\">げんきじゃなかった<\/phoneme>。<\/speak>"]]}, {"label": "元気です", "where": "課の音声", "path": "A1/A1-4-009.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気です。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきです。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキデス\">ゲンキデス<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"デス\">です<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきです\">げんきです<\/phoneme>。<\/speak>"]]}, {"label": "元気じゃないです", "where": "課の音声", "path": "A1/A1-4-017.mp3", "v": [["1", "漢字かな交じり・指定なし", "<speak>元気じゃないです。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>げんきじゃないです。<\/speak>"], ["3", "指定あり＋文末の「。」", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキジャナイデス\">ゲンキジャナイデス<\/phoneme>。<\/speak>"], ["4", "「元気」と後ろを分けて指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ゲ'ンキ\">元気<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ジャナイデス\">じゃないです<\/phoneme>。<\/speak>"], ["5", "指定あり・ひらがな表記", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"げ'んきじゃないです\">げんきじゃないです<\/phoneme>。<\/speak>"]]}];
+const BASE="https://ai-language-learning.github.io/nihongo-japones-para-todos/audio/";
+const $=id=>document.getElementById(id),cache={},sel={};
+const say=t=>$("msg").textContent=t;
+function make(ssml){if(!$("ak").value||!$("sk").value)return Promise.reject(new Error("先にAWSのキーを入れてください"));
+ if(!cache[ssml])cache[ssml]=new AWS.Polly({region:$("rg").value,credentials:new AWS.Credentials($("ak").value.trim(),$("sk").value.trim())})
+  .synthesizeSpeech({Engine:"neural",LanguageCode:"ja-JP",OutputFormat:"mp3",VoiceId:"Kazuha",TextType:"ssml",Text:ssml,SampleRate:"24000"}).promise()
+  .then(r=>r.AudioStream).catch(e=>{delete cache[ssml];throw e});
+ return cache[ssml];}
+ITEMS.forEach((it,n)=>{const s=document.createElement("section");s.innerHTML='<h2 lang="ja">'+it.label+'</h2><small>'+it.where+'</small>';
+ const row=(text,val,play)=>{const d=document.createElement("div");d.className="row";const l=document.createElement("label");const r=document.createElement("input");r.type="radio";r.name="s"+n;r.onchange=()=>sel[n]=val;l.append(r," "+text);d.append(l);
+  if(play){const b=document.createElement("button");b.textContent="▶";b.setAttribute("aria-label",text+"を聞く");b.onclick=async()=>{say("");try{await play();b.classList.add("ok")}catch(e){say("エラー: "+(e.message||e))}};d.append(b);}s.append(d);};
+ row("今のまま",null,()=>new Audio(BASE+it.path).play());
+ it.v.forEach(v=>row(v[0]+"．"+v[1],v[2],async()=>{const a=await make(v[2]);await new Audio(URL.createObjectURL(new Blob([a],{type:"audio/mpeg"}))).play()}));
+ row("どれも違う","NG");$("out").append(s);});
+$("zip").onclick=async()=>{say("");try{const z=new JSZip(),log=[];let n=0;
+ for(const [i,it] of ITEMS.entries()){const s=sel[i];const v=it.v.find(v=>v[2]===s);log.push(it.label+"\t"+(v?v[0]:s==="NG"?"どれも違う":s===null?"今のまま":"未選択"));
+  if(v){z.file(it.path,await make(s));n++;}}
+ z.file("seleccion-genki.txt",log.join("\n"));
+ const a=document.createElement("a");a.href=URL.createObjectURL(await z.generateAsync({type:"blob"}));a.download="polly-genki.zip";document.body.append(a);a.click();a.remove();
+ say("ZIPを保存しました（作り直した音声 "+n+" 件）");}catch(e){say("エラー: "+(e.message||e))}};
+</script></body></html>
