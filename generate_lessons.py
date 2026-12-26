@@ -228,7 +228,7 @@ UNIDADES = [
      "Oishii ne.", "Qué rico, ¿verdad?", 7, None),
     (11, "Entrar y quedarse", "Decir qué estás haciendo y cómo ha quedado algo.",
      "Tabete iru.", "Estoy comiendo.", 8, None),
-    (12, "Unir partes en una oración", "Seguir la frase sin cerrarla, con te.",
+    (12, "Unir partes y más sobre iru", "Seguir la frase con te, decir si algo ya llegó o todavía viene, y hablar de lo que no pasó.",
      "Aruite kaeru.", "Vuelvo andando.", 9, None),
     (13, "Describir un nombre", "Decir «el libro que leí» poniendo la frase delante.",
      "Sakki okutta meeru.", "El correo que envié hace un rato.", 10, None),

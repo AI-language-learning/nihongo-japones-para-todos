@@ -255,6 +255,336 @@
           "clase": "N"
         }
       ]
+    },
+    {
+      "id": "A1-9-016",
+      "bloque": 9,
+      "conjunto": "DS-TE-02",
+      "clase": "V",
+      "japonés": "台風が来ている。",
+      "furigana": "たいふうがきている。",
+      "romaji": "Taifū ga kite iru.",
+      "español": "Se acerca un tifón.",
+      "audio_text": "台風が来ている",
+      "situación": {
+        "descripción": "Lo dice el parte del tiempo: el tifón todavía está lejos."
+      },
+      "vocabulario": [
+        {
+          "jp": "台風",
+          "furigana": "たいふう",
+          "es": "tifón",
+          "clase": "N"
+        },
+        {
+          "jp": "来る",
+          "furigana": "くる",
+          "es": "venir",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-017",
+      "bloque": 9,
+      "conjunto": "DS-TE-02",
+      "clase": "V",
+      "japonés": "あ、バス来てる！走って！",
+      "furigana": "あ、バスきてる！はしって！",
+      "romaji": "A, basu kiteru! Hashitte!",
+      "español": "¡Mira, viene el autobús! ¡Corre!",
+      "audio_text": "あ、バス来てる、走って",
+      "situación": {
+        "descripción": "Ves el autobús a lo lejos."
+      },
+      "vocabulario": [
+        {
+          "jp": "バス",
+          "furigana": "バス",
+          "es": "autobús",
+          "clase": "N"
+        },
+        {
+          "jp": "来る",
+          "furigana": "くる",
+          "es": "venir",
+          "clase": "V"
+        },
+        {
+          "jp": "走る",
+          "furigana": "はしる",
+          "es": "correr",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-018",
+      "bloque": 9,
+      "conjunto": "DS-TE-02",
+      "clase": "V",
+      "japonés": "友達が来ている。",
+      "furigana": "ともだちがきている。",
+      "romaji": "Tomodachi ga kite iru.",
+      "español": "Ha venido un amigo: está aquí.",
+      "audio_text": "友達が来ている",
+      "situación": {
+        "descripción": "Hay un amigo en tu casa."
+      },
+      "vocabulario": [
+        {
+          "jp": "友達",
+          "furigana": "ともだち",
+          "es": "amigo",
+          "clase": "N"
+        },
+        {
+          "jp": "来る",
+          "furigana": "くる",
+          "es": "venir",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-019",
+      "bloque": 9,
+      "conjunto": "DS-TE-02",
+      "clase": "V",
+      "japonés": "お母さん、今こっちに来てるって。",
+      "furigana": "おかあさん、いまこっちにきてるって。",
+      "romaji": "Okāsan, ima kotchi ni kiteru tte.",
+      "español": "Dicen que mamá viene para acá (o que ya está aquí).",
+      "audio_text": "お母さん、今こっちに来てるって",
+      "situación": {
+        "descripción": "Te pasan un recado por teléfono."
+      },
+      "vocabulario": [
+        {
+          "jp": "お母さん",
+          "furigana": "おかあさん",
+          "es": "mamá",
+          "clase": "N"
+        },
+        {
+          "jp": "今",
+          "furigana": "いま",
+          "es": "ahora",
+          "clase": "N"
+        },
+        {
+          "jp": "こっち",
+          "furigana": "こっち",
+          "es": "aquí",
+          "clase": "N"
+        },
+        {
+          "jp": "来る",
+          "furigana": "くる",
+          "es": "venir",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-020",
+      "bloque": 9,
+      "conjunto": "DS-TE-03",
+      "clase": "V",
+      "japonés": "あのときお金があったら、あのカメラを買っていた。",
+      "furigana": "あのときおかねがあったら、あのカメラをかっていた。",
+      "romaji": "Ano toki okane ga attara, ano kamera o katte ita.",
+      "español": "Si hubiera tenido dinero entonces, habría comprado esa cámara.",
+      "audio_text": "あのときお金があったら、あのカメラを買っていた",
+      "situación": {
+        "descripción": "Hablas de una cámara que no compraste."
+      },
+      "vocabulario": [
+        {
+          "jp": "お金",
+          "furigana": "おかね",
+          "es": "dinero",
+          "clase": "N"
+        },
+        {
+          "jp": "ある",
+          "furigana": "ある",
+          "es": "haber, tener",
+          "clase": "V"
+        },
+        {
+          "jp": "カメラ",
+          "furigana": "カメラ",
+          "es": "cámara",
+          "clase": "N"
+        },
+        {
+          "jp": "買う",
+          "furigana": "かう",
+          "es": "comprar",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-021",
+      "bloque": 9,
+      "conjunto": "DS-TE-03",
+      "clase": "V",
+      "japonés": "一歩間違えば、死んでいた。",
+      "furigana": "いっぽまちがえば、しんでいた。",
+      "romaji": "Ippo machigaeba, shinde ita.",
+      "español": "Un paso en falso y habría muerto.",
+      "audio_text": "一歩間違えば、死んでいた",
+      "situación": {
+        "descripción": "Cuentas un susto: por poco no lo cuentas."
+      },
+      "vocabulario": [
+        {
+          "jp": "一歩",
+          "furigana": "いっぽ",
+          "es": "un paso",
+          "clase": "N"
+        },
+        {
+          "jp": "間違える",
+          "furigana": "まちがえる",
+          "es": "equivocarse",
+          "clase": "V"
+        },
+        {
+          "jp": "死ぬ",
+          "furigana": "しぬ",
+          "es": "morir",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-022",
+      "bloque": 9,
+      "conjunto": "DS-TE-03",
+      "clase": "V",
+      "japonés": "あと五分早く出ていたら、電車に間に合ったのに。",
+      "furigana": "あとごふんはやくでていたら、でんしゃにまにあったのに。",
+      "romaji": "Ato gofun hayaku dete itara, densha ni maniatta noni.",
+      "español": "Si hubiera salido cinco minutos antes, habría llegado al tren.",
+      "audio_text": "あと五分早く出ていたら、電車に間に合ったのに",
+      "situación": {
+        "descripción": "Perdiste el tren y lo lamentas."
+      },
+      "vocabulario": [
+        {
+          "jp": "五分",
+          "furigana": "ごふん",
+          "es": "cinco minutos",
+          "clase": "N"
+        },
+        {
+          "jp": "早い",
+          "furigana": "はやい",
+          "es": "temprano",
+          "clase": "A"
+        },
+        {
+          "jp": "出る",
+          "furigana": "でる",
+          "es": "salir",
+          "clase": "V"
+        },
+        {
+          "jp": "電車",
+          "furigana": "でんしゃ",
+          "es": "tren",
+          "clase": "N"
+        },
+        {
+          "jp": "間に合う",
+          "furigana": "まにあう",
+          "es": "llegar a tiempo",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-023",
+      "bloque": 9,
+      "conjunto": "DS-TE-03",
+      "clase": "V",
+      "japonés": "あと五分早く出ていたら、電車に間に合っただろう。",
+      "furigana": "あとごふんはやくでていたら、でんしゃにまにあっただろう。",
+      "romaji": "Ato gofun hayaku dete itara, densha ni maniatta darō.",
+      "español": "Si hubiera salido cinco minutos antes, supongo que habría llegado al tren.",
+      "audio_text": "あと五分早く出ていたら、電車に間に合っただろう",
+      "situación": {
+        "descripción": "Supones lo que habría pasado."
+      },
+      "vocabulario": [
+        {
+          "jp": "五分",
+          "furigana": "ごふん",
+          "es": "cinco minutos",
+          "clase": "N"
+        },
+        {
+          "jp": "早い",
+          "furigana": "はやい",
+          "es": "temprano",
+          "clase": "A"
+        },
+        {
+          "jp": "出る",
+          "furigana": "でる",
+          "es": "salir",
+          "clase": "V"
+        },
+        {
+          "jp": "電車",
+          "furigana": "でんしゃ",
+          "es": "tren",
+          "clase": "N"
+        },
+        {
+          "jp": "間に合う",
+          "furigana": "まにあう",
+          "es": "llegar a tiempo",
+          "clase": "V"
+        }
+      ]
+    },
+    {
+      "id": "A1-9-024",
+      "bloque": 9,
+      "conjunto": "DS-TE-03",
+      "clase": "V",
+      "japonés": "薬を飲んでいたら、治っていたかもしれない。",
+      "furigana": "くすりをのんでいたら、なおっていたかもしれない。",
+      "romaji": "Kusuri o nonde itara, naotte ita kamoshirenai.",
+      "español": "Si hubiera tomado la medicina, quizás me habría curado.",
+      "audio_text": "薬を飲んでいたら、治っていたかもしれない",
+      "situación": {
+        "descripción": "Piensas en lo que no hiciste."
+      },
+      "vocabulario": [
+        {
+          "jp": "薬",
+          "furigana": "くすり",
+          "es": "medicina",
+          "clase": "N"
+        },
+        {
+          "jp": "飲む",
+          "furigana": "のむ",
+          "es": "tomar, beber",
+          "clase": "V"
+        },
+        {
+          "jp": "治る",
+          "furigana": "なおる",
+          "es": "curarse",
+          "clase": "V"
+        }
+      ]
     }
   ],
   "conjuntos": [
@@ -270,6 +600,27 @@
         "A1-9-003",
         "A1-9-015",
         "A1-9-005"
+      ]
+    },
+    {
+      "id": "DS-TE-02",
+      "título": "Kite iru — ¿ya llegó o todavía viene?",
+      "ids_entradas": [
+        "A1-9-016",
+        "A1-9-017",
+        "A1-9-018",
+        "A1-9-019"
+      ]
+    },
+    {
+      "id": "DS-TE-03",
+      "título": "Katte ita — lo que no pasó",
+      "ids_entradas": [
+        "A1-9-020",
+        "A1-9-021",
+        "A1-9-022",
+        "A1-9-023",
+        "A1-9-024"
       ]
     }
   ]

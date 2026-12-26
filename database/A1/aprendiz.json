@@ -406,5 +406,17 @@
     "lead": "Delante de un nombre, da cambia a na.",
     "descubrimiento": "Compara **kirai da** con **kirai na tabemono**.\n\n¿Qué le pasa a da delante del nombre?",
     "sistematización": "Con cualidades como kirai, juuyoo o kirei, **da → na** delante del nombre: kirai na tabemono, juuyoo na mondai, kirei na hana.\n\nLos adjetivos en -i y los verbos no cambian: samui, hanashita.\n\n**Ame no hi** (雨の日) es otra cosa: son dos nombres unidos con **no**. No es una forma de da."
+  },
+  "DS-TE-02": {
+    "título": "Kite iru: ¿ya llegó o todavía viene?",
+    "lead": "Ya sabes que iru te deja dentro de algo que ya empezó o ya cambió. Con kuru, la frase decide cuál de las dos cosas es.",
+    "descubrimiento": "Compara **Taifuu ga kite iru** y **Tomodachi ga kite iru**. ¿Cuál de los dos ya está aquí?",
+    "sistematización": "Con **iru** te quedas en lo que ya empezó o ya cambió. Con **kuru**, la frase decide cuál de las dos cosas es.\n\nSi algo viene hacia ti y todavía no ha llegado, **kite iru** dice que va en camino: **taifuu ga kite iru** (el tifón se acerca). Lo mismo con **basu kiteru** cuando ves el autobús a lo lejos.\n\nSi ya ha llegado, dice que está aquí: **tomodachi ga kite iru** (un amigo ha venido y está aquí).\n\nA veces las dos lecturas valen, y el contexto decide: **okaasan, ima kotchi ni kiteru tte**."
+  },
+  "DS-TE-03": {
+    "título": "Katte ita: lo que no pasó",
+    "lead": "Con te ita puedes decir lo que habría pasado si las cosas hubieran sido distintas.",
+    "descubrimiento": "¿Compró la cámara? **Ano toki okane ga attara, ano kamera o katte ita.** ¿Qué dice la parte con **attara**?",
+    "sistematización": "Para decir lo que habría pasado si las cosas hubieran sido distintas, se usa **te ita**: **kau → katte ita** («habría comprado»), **shinu → shinde ita** («habría muerto»).\n\nLa parte con **ttara** o **ba** marca que no pasó: **ano toki okane ga attara** («si hubiera tenido dinero»).\n\nAl final se puede añadir **noni** (pesar: «y no pasó»), **daroo** o **kamoshirenai** (suposición). Con ellos también se oye solo **ta**: **maniatta noni**.\n\nSin ninguna condición, **katte ita** también puede significar «ya lo había comprado»."
   }
 }
