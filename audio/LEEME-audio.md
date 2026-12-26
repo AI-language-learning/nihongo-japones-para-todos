@@ -15,6 +15,7 @@ de almacenamiento (siempre sujeto a los Términos de servicio de AWS).
 - `3-tei-te.html` (2026-12-17): las 9 frases de ている y て (A1-8-*, A1-9-*). El autor eligió A en las 9 (`seleccion-tei-te.json`).
 - `5-mod2.html` (2026-12-18): las 10 frases de la unidad 13 (A1-10-011…016, 022, 024…026). Sustituye a `4-mod.html` (2026-12-17), cuyos audios A1-10-001…006 ya no se usan.
 - `8-genki.html` (2026-12-26): frases con 元気. El autor regeneró dos (元気だよ y 元気じゃない) con la opción 4 (元気 y el resto en etiquetas `phoneme` separadas) y dejó las otras seis como estaban.
+- `9-como-se-lee.html` (2026-12-26): 16 palabras y frases de `como-se-lee.html` (`audio/extra/`). El autor eligió la opción 1 (solo texto) en las 16.
 - Los ZIP generados por las páginas se copiaron a `audio/` con los mismos nombres de archivo.
 
 ## Importante

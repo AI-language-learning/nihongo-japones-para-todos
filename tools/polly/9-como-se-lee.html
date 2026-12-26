@@ -1,0 +1,42 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cómo se lee の音声</title>
+<style>
+body{font-family:-apple-system,"Hiragino Sans",sans-serif;margin:16px auto;max-width:640px;padding:0 12px;color:#222;line-height:1.7}
+h1{font-size:20px} section{border:1px solid #ccc;border-radius:10px;padding:10px 14px;margin:14px 0}
+h2{font-size:22px;margin:0} small{color:#666} label{display:block}
+.row{display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1px solid #eee}
+.row label{flex:1} input{padding:5px} input[type=password]{width:100%;box-sizing:border-box}
+button{cursor:pointer;padding:5px 14px;border-radius:6px;border:1px solid #888;background:#fff} button.ok{background:#e8f6f1}
+#msg{color:#b00}
+</style></head><body>
+<h1>「Cómo se lee」の音声（Polly Kazuha）</h1>
+<p>▶で聞き比べて、目標のアクセントに合うものを選んでください。合うものがなければ「どれも違う」を選びます。<b>前半の6件</b>は音声がまだないもの、後半の10件は例の単語にも音声を付ける場合のものです（目標のアクセントは Claude の案です）。最後に「ZIPを保存」を押します。</p>
+<label>Access key ID <input id="ak" type="password" autocomplete="off"></label>
+<label>Secret access key <input id="sk" type="password" autocomplete="off"></label>
+<label>Region <select id="rg"><option>ap-northeast-1</option><option>us-east-1</option><option>us-west-2</option></select></label>
+<p><small>キーはこのページのメモリにだけ置かれ、保存されません。</small></p>
+<div id="out"></div>
+<p><button id="zip">ZIPを保存</button></p><p id="msg" role="status"></p>
+<script src="https://sdk.amazonaws.com/js/aws-sdk-2.1692.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const ITEMS=[{"label": "東京へ行く。", "where": "Tookyoo e iku.　目標：トーキョーエ￣ イク￣", "path": "extra/bd85add955.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>東京へ行く。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>とうきょうへいく。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"トオキョオエ\">トオキョオエ<\/phoneme><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"イク\">イク<\/phoneme>。<\/speak>"]]}, {"label": "禁煙", "where": "kin'en　目標：キンエン￣", "path": "extra/375c1e1161.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>禁煙。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>きんえん。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"キンエン\">キンエン<\/phoneme>。<\/speak>"]]}, {"label": "記念", "where": "kinen　目標：キネン￣", "path": "extra/5d76c5e03a.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>記念。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>きねん。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"キネン\">キネン<\/phoneme>。<\/speak>"]]}, {"label": "本屋", "where": "hon'ya　目標：ホ＼ンヤ", "path": "extra/6e4b9d9602.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>本屋。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>ほんや。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ホ'ンヤ\">ホンヤ<\/phoneme>。<\/speak>"]]}, {"label": "こっち", "where": "kotchi　目標：コッチ￣（単独では尾高と同じ聞こえ）", "path": "extra/da3d11ea55.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>こっち。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>こっち。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"コッチ\">コッチ<\/phoneme>。<\/speak>"]]}, {"label": "抹茶", "where": "matcha　目標：マッチャ￣", "path": "extra/29d421ddc5.mp3", "req": 1, "v": [["1", "漢字かな交じり・指定なし", "<speak>抹茶。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>まっちゃ。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"マッチャ\">マッチャ<\/phoneme>。<\/speak>"]]}, {"label": "客", "where": "kyaku　目標：キャク￣", "path": "extra/1d9eee0cf2.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>客。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>きゃく。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"キャク\">キャク<\/phoneme>。<\/speak>"]]}, {"label": "趣味", "where": "shumi　目標：シュ＼ミ", "path": "extra/5d8a4385cc.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>趣味。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>しゅみ。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"シュ'ミ\">シュミ<\/phoneme>。<\/speak>"]]}, {"label": "ちょっと", "where": "chotto　目標：チョ＼ット", "path": "extra/f7b0201b3f.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>ちょっと。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>ちょっと。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"チョ'ット\">チョット<\/phoneme>。<\/speak>"]]}, {"label": "船", "where": "fune　目標：フ＼ネ", "path": "extra/2eaf345823.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>船。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>ふね。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"フ'ネ\">フネ<\/phoneme>。<\/speak>"]]}, {"label": "ラーメン", "where": "raamen　目標：ラ＼ーメン", "path": "extra/9dadb366ab.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>ラーメン。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>らーめん。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ラ'アメン\">ラアメン<\/phoneme>。<\/speak>"]]}, {"label": "山", "where": "yama　目標：ヤマ＼", "path": "extra/0e248e5603.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>山。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>やま。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ヤマ'\">ヤマ<\/phoneme>。<\/speak>"]]}, {"label": "寿司", "where": "sushi　目標：スシ＼", "path": "extra/134f0f0ba8.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>寿司。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>すし。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"スシ'\">スシ<\/phoneme>。<\/speak>"]]}, {"label": "津波", "where": "tsunami　目標：ツナミ￣", "path": "extra/8b979256c0.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>津波。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>つなみ。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ツナミ\">ツナミ<\/phoneme>。<\/speak>"]]}, {"label": "小さい", "where": "chiisai　目標：チイサ＼イ", "path": "extra/c62dc9de78.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>小さい。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>ちいさい。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"チイサ'イ\">チイサイ<\/phoneme>。<\/speak>"]]}, {"label": "分かる", "where": "wakaru　目標：ワカ＼ル", "path": "extra/08cea58f80.mp3", "req": 0, "v": [["1", "漢字かな交じり・指定なし", "<speak>分かる。<\/speak>"], ["2", "ひらがな・指定なし", "<speak>わかる。<\/speak>"], ["3", "アクセント指定", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ワカ'ル\">ワカル<\/phoneme>。<\/speak>"]]}];
+const $=id=>document.getElementById(id),cache={},sel={};
+const say=t=>$("msg").textContent=t;
+function make(ssml){if(!$("ak").value||!$("sk").value)return Promise.reject(new Error("先にAWSのキーを入れてください"));
+ if(!cache[ssml])cache[ssml]=new AWS.Polly({region:$("rg").value,credentials:new AWS.Credentials($("ak").value.trim(),$("sk").value.trim())})
+  .synthesizeSpeech({Engine:"neural",LanguageCode:"ja-JP",OutputFormat:"mp3",VoiceId:"Kazuha",TextType:"ssml",Text:ssml,SampleRate:"24000"}).promise()
+  .then(r=>r.AudioStream).catch(e=>{delete cache[ssml];throw e});
+ return cache[ssml];}
+ITEMS.forEach((it,n)=>{if(n===0||ITEMS[n-1].req!==it.req){const h=document.createElement("h3");h.textContent=it.req?"音声がまだないもの（6件）":"例の単語（10件）";$("out").append(h);}const s=document.createElement("section");s.innerHTML='<h2 lang="ja">'+it.label+'</h2><small>'+it.where+'</small>';
+ const row=(text,val,play)=>{const d=document.createElement("div");d.className="row";const l=document.createElement("label");const r=document.createElement("input");r.type="radio";r.name="s"+n;r.onchange=()=>sel[n]=val;l.append(r," "+text);d.append(l);
+  if(play){const b=document.createElement("button");b.textContent="▶";b.setAttribute("aria-label",text+"を聞く");b.onclick=async()=>{say("");try{await play();b.classList.add("ok")}catch(e){say("エラー: "+(e.message||e))}};d.append(b);}s.append(d);};
+ it.v.forEach(v=>row(v[0]+"．"+v[1],v[2],async()=>{const a=await make(v[2]);await new Audio(URL.createObjectURL(new Blob([a],{type:"audio/mpeg"}))).play()}));
+ row("どれも違う","NG");$("out").append(s);});
+$("zip").onclick=async()=>{say("");try{const z=new JSZip(),log=[];let n=0;
+ for(const [i,it] of ITEMS.entries()){const s=sel[i];const v=it.v.find(v=>v[2]===s);log.push(it.label+"\t"+it.path+"\t"+(v?v[0]:s==="NG"?"どれも違う":"未選択"));
+  if(v){z.file(it.path,await make(s));n++;}}
+ z.file("seleccion-como-se-lee.txt",log.join("\n"));
+ const a=document.createElement("a");a.href=URL.createObjectURL(await z.generateAsync({type:"blob"}));a.download="polly-como-se-lee.zip";document.body.append(a);a.click();a.remove();
+ say("ZIPを保存しました（作り直した音声 "+n+" 件）");}catch(e){say("エラー: "+(e.message||e))}};
+</script></body></html>
