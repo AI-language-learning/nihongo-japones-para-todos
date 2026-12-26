@@ -103,11 +103,11 @@
       "bloque": 9,
       "conjunto": "DS-TE-01",
       "clase": "V",
-      "japonés": "歩いて、帰る。",
-      "furigana": "あるいて、かえる。",
-      "romaji": "Aruite, kaeru.",
+      "japonés": "歩いて帰る。",
+      "furigana": "あるいてかえる。",
+      "romaji": "Aruite kaeru.",
       "español": "Vuelvo andando.",
-      "audio_text": "歩いて、帰る",
+      "audio_text": "歩いて帰る",
       "situación": {
         "descripción": "Te preguntan cómo vuelves a casa."
       },
@@ -131,11 +131,11 @@
       "bloque": 9,
       "conjunto": "DS-TE-01",
       "clase": "V",
-      "japonés": "書いて、覚える。",
-      "furigana": "かいて、おぼえる。",
-      "romaji": "Kaite, oboeru.",
+      "japonés": "書いて覚える。",
+      "furigana": "かいておぼえる。",
+      "romaji": "Kaite oboeru.",
       "español": "Lo aprendo escribiéndolo.",
-      "audio_text": "書いて、覚える",
+      "audio_text": "書いて覚える",
       "situación": {
         "descripción": "Cuentas cómo estudias."
       },
