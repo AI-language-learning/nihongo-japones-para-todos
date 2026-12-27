@@ -20,7 +20,7 @@
 .pp {
   display: inline-block;
   font-family: 'Noto Serif JP', serif;
-  font-size: 0.92em;
+  font-size: max(0.92em,14px);
   font-weight: 700;
   padding: 0.05em 0.35em;
   border-radius: 4px;
@@ -195,7 +195,7 @@
   .data-table { font-size: 0.84rem; }
 }
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/guia.css">
 </head>
 <body>
@@ -207,7 +207,7 @@
     <span class="separator">›</span>
     <a href="index.html">Para profes y curiosos</a>
     <span class="separator">›</span>
-    <span class="current">は・が — Posposiciones malinterpretadas como «marcadores de sujeto»</span>
+    <span class="current"><span lang="ja">は・が</span> — Posposiciones malinterpretadas como «marcadores de sujeto»</span>
   </div>
 </nav>
 
@@ -229,8 +229,8 @@
 <header class="hero" id="hero">
   <div class="hero-badge">Guía gramatical 2 — Continuación de «¿Sujeto?»</div>
   <h1>
-    <span class="pp pp-wa">は</span> · <span class="pp pp-ga">が</span> — Posposiciones malinterpretadas como «marcadores de sujeto»
-    <span class="jp">主語マーカーと誤解されがちな二つの後置詞</span>
+    <span class="pp pp-wa" lang="ja">は</span> · <span class="pp pp-ga" lang="ja">が</span> — Posposiciones malinterpretadas como «marcadores de sujeto»
+    <span class="jp" lang="ja">主語マーカーと誤解されがちな二つの後置詞</span>
   </h1>
   <p class="hero-sub">
     Esta guía da por establecido que el japonés no tiene sujeto sintáctico.<br>
@@ -250,7 +250,7 @@
     <div class="note-block reveal">
       <div class="note-title">📌 Prerrequisito — Guía 1: ¿Sujeto?</div>
       <p>Esta página continúa directamente desde <a href="sujeto-japones-guia.html" style="color:var(--teal-dark);font-weight:600">Guía 1: ¿Sujeto? — El predicado como centro</a>. Si aún no la has leído, te recomendamos hacerlo primero: allí se explica por qué el predicado japonés es autosuficiente, qué significa que el enunciado «se diseñe desde la situación», y la diferencia fundamental entre la elisión del español y la no-verbalización del japonés.</p>
-      <p style="margin-bottom:0">Partiendo de esa base, analizaremos qué función cumplen realmente las posposiciones <span class="pp pp-wa">は</span> y <span class="pp pp-ga">が</span>, y su equivalencia, o no, con el sujeto del español.</p>
+      <p style="margin-bottom:0">Partiendo de esa base, analizaremos qué función cumplen realmente las posposiciones <span class="pp pp-wa" lang="ja">は</span> y <span class="pp pp-ga" lang="ja">が</span>, y su equivalencia, o no, con el sujeto del español.</p>
     </div>
   </div>
 </section>
@@ -268,100 +268,100 @@
 
     <div class="reveal">
       <div class="case-card" style="border-left-color: var(--teal);">
-        <div class="case-label" style="color:var(--teal);">は — el origen: «tomar X y distinguirlo del resto»</div>
-        <p>El núcleo semántico de <span class="pp pp-wa">は</span> es <strong>取り立て</strong> (<em>toridateru</em>): seleccionar un elemento del conjunto de alternativas posibles y ponerlo en primer plano. Cuando alguien dice <span style="font-family:'Noto Sans JP';font-weight:500">「私は…」</span>, no solo anuncia que va a hablar de sí mismo — también implica que no va a hablar de los demás. De ese punto de partida derivan todas sus funciones:</p>
+        <div class="case-label" style="color:var(--teal);"><span lang="ja">は</span> — el origen: «tomar X y distinguirlo del resto»</div>
+        <p>El núcleo semántico de <span class="pp pp-wa" lang="ja">は</span> es <strong lang="ja">取り立て</strong> (<em>toridateru</em>): seleccionar un elemento del conjunto de alternativas posibles y ponerlo en primer plano. Cuando alguien dice <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">「私は…」</span>, no solo anuncia que va a hablar de sí mismo — también implica que no va a hablar de los demás. De ese punto de partida derivan todas sus funciones:</p>
         <ul style="list-style:none; padding:0; margin:0.5rem 0 0; display:flex; flex-direction:column; gap:0.45rem;">
           <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Tópico</strong>: «de entre los posibles tópicos, hablo de X»</span></li>
           <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Contraste</strong>: «X sí (pero Y no)» — la separación del resto se hace explícita</span></li>
-          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Combinación con negación</strong>: 〜はしない implica «eso no, pero algo sí»</span></li>
-          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Reserva / matiz</strong>: <span style="font-family:'Noto Sans JP';font-weight:500">まあ、行きはします</span> — «ir, iré, pero…» (concesión con restricción implícita)</span></li>
+          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Combinación con negación</strong>: <span lang="ja">〜はしない</span> implica «eso no, pero algo sí»</span></li>
+          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--teal);">→</span> <span><strong>Reserva / matiz</strong>: <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">まあ、行きはします</span> — «ir, iré, pero…» (concesión con restricción implícita)</span></li>
         </ul>
       </div>
     </div>
 
     <div class="reveal">
       <div class="case-card" style="border-left-color: var(--success);">
-        <div class="case-label" style="color:var(--success);">が — el origen: señalar el referente del predicado</div>
-        <p>La función central de <span class="pp pp-ga">が</span> es marcar el <strong>complemento nominativo</strong>: la palabra a la que apunta directamente el predicado. Si el predicado es <span style="font-family:'Noto Sans JP';font-weight:500">降る</span> (<em>«caer»</em>), が señala qué cae (<span style="font-family:'Noto Sans JP';font-weight:500">雨が</span> «lluvia», <span style="font-family:'Noto Sans JP';font-weight:500">雪が</span> «nieve»). No marca quién hace la acción ni un «sujeto» gramatical: marca aquello de lo que habla el predicado. De ahí derivan:</p>
-        <p style="margin:0.6rem 0 0;font-size:13.5px;color:var(--warm-gray);padding:0.6rem 0.9rem;border-left:3px solid var(--teal-light)">En español <em>llover</em> y <em>nevar</em>, y en inglés <em>to rain</em> y <em>to snow</em>, son verbos que llevan incorporado qué es lo que cae: no hace falta nombrarlo. El japonés opera de otra manera: el verbo <span style="font-family:'Noto Sans JP';font-weight:500">降る</span> solo expresa que algo desciende desde arriba, y el complemento nominativo especifica de qué se trata. Esta arquitectura tiene una ventaja clara: el mismo verbo sirve para la lluvia, la nieve, el granizo (<span style="font-family:'Noto Sans JP';font-weight:500">霰が降る</span>), el aguanieve (<span style="font-family:'Noto Sans JP';font-weight:500">みぞれが降る</span>), la llovizna (<span style="font-family:'Noto Sans JP';font-weight:500">小雨が降る</span>) — y para cualquier otra cosa que pueda caer del cielo.</p>
+        <div class="case-label" style="color:var(--success);"><span lang="ja">が</span> — el origen: señalar el referente del predicado</div>
+        <p>La función central de <span class="pp pp-ga" lang="ja">が</span> es marcar el <strong>complemento nominativo</strong>: la palabra a la que apunta directamente el predicado. Si el predicado es <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">降る</span> (<em>«caer»</em>), <span lang="ja">が</span> señala qué cae (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">雨が</span> «lluvia», <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">雪が</span> «nieve»). No marca quién hace la acción ni un «sujeto» gramatical: marca aquello de lo que habla el predicado. De ahí derivan:</p>
+        <p style="margin:0.6rem 0 0;font-size:14px;color:var(--warm-gray);padding:0.6rem 0.9rem;border-left:3px solid var(--teal-light)">En español <em>llover</em> y <em>nevar</em>, y en inglés <em>to rain</em> y <em>to snow</em>, son verbos que llevan incorporado qué es lo que cae: no hace falta nombrarlo. El japonés opera de otra manera: el verbo <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">降る</span> solo expresa que algo desciende desde arriba, y el complemento nominativo especifica de qué se trata. Esta arquitectura tiene una ventaja clara: el mismo verbo sirve para la lluvia, la nieve, el granizo (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">霰が降る</span>), el aguanieve (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">みぞれが降る</span>), la llovizna (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">小雨が降る</span>) — y para cualquier otra cosa que pueda caer del cielo.</p>
         <ul style="list-style:none; padding:0; margin:0.5rem 0 0; display:flex; flex-direction:column; gap:0.45rem;">
           <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--success);">→</span> <span><strong>Identificación</strong>: «es X (y no otro) quien …» «es X (y no otro) el que…» </span></li>
-          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--success);">→</span> <span><strong>Cláusulas subordinadas integradas</strong>: が es el marcador que aparece en esa posición</span></li>
+          <li style="display:flex; gap:0.6rem;"><span style="flex-shrink:0; font-weight:700; color:var(--success);">→</span> <span><strong>Cláusulas subordinadas integradas</strong>: <span lang="ja">が</span> es el marcador que aparece en esa posición</span></li>
         </ul>
       </div>
     </div>
 
     <div class="reveal">
       <div class="explain">
-        <div class="explain-title">が marca el complemento nominativo: no cualquier nombre vale</div>
-        <p>Cada predicado admite ciertas cosas como complemento con <span class="pp pp-ga">が</span>. 降る va con algo que puede caer; 食べられない, con algo que se puede comer; 来る, con algo que puede venir por sí mismo. Si la palabra no es de ese tipo, la frase con <span class="pp pp-ga">が</span> no es gramatical, sea afirmativa o negativa.</p>
-        <p><span class="pp pp-wa">は</span> no tiene esta limitación, porque no dice nada sobre lo que hace el predicado: solo pone una palabra como punto de partida. Por eso 今日は行かない es gramatical: <span class="pp pp-wa">は</span> no exige que «hoy» pueda ir a ningún sitio; solo lo pone como punto de partida de la frase.</p>
+        <div class="explain-title"><span lang="ja">が</span> marca el complemento nominativo: no cualquier nombre vale</div>
+        <p>Cada predicado admite ciertas cosas como complemento con <span class="pp pp-ga" lang="ja">が</span>. <span lang="ja">降る</span> va con algo que puede caer; <span lang="ja">食べられない</span>, con algo que se puede comer; <span lang="ja">来る</span>, con algo que puede venir por sí mismo. Si la palabra no es de ese tipo, la frase con <span class="pp pp-ga" lang="ja">が</span> no es gramatical, sea afirmativa o negativa.</p>
+        <p><span class="pp pp-wa" lang="ja">は</span> no tiene esta limitación, porque no dice nada sobre lo que hace el predicado: solo pone una palabra como punto de partida. Por eso <span lang="ja">今日は行かない</span> es gramatical: <span class="pp pp-wa" lang="ja">は</span> no exige que «hoy» pueda ir a ningún sitio; solo lo pone como punto de partida de la frase.</p>
         <!-- Grupo 1: が y は ambos funcionan -->
-        <p style="margin:1rem 0 0.3rem;font-weight:600;color:var(--teal-dark);font-size:13.5px">が y は funcionan los dos</p>
+        <p style="margin:1rem 0 0.3rem;font-weight:600;color:var(--teal-dark);font-size:14px"><span lang="ja">が</span> y <span lang="ja">は</span> funcionan los dos</p>
         <div style="overflow-x:auto">
-          <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+          <table style="width:100%;border-collapse:collapse;font-size:14px">
             <thead>
               <tr style="border-bottom:2px solid var(--teal-light)">
                 <th style="text-align:center;padding:5px 8px;width:28px"></th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con が</th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con <span lang="ja">が</span></th>
                 <th style="text-align:center;padding:5px 8px;width:28px"></th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con は</th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Por qué が funciona aquí</th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con <span lang="ja">は</span></th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Por qué <span lang="ja">が</span> funciona aquí</th>
               </tr>
             </thead>
             <tbody>
               <tr style="border-bottom:1px solid var(--teal-light);background:#f8fdfc">
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">肉が食べられない。</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">肉が食べられない。</td>
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">肉は食べられない。</td>
-                <td style="padding:7px 10px;color:var(--warm-gray);font-size:13px">食べられない predica sobre lo que se ingiere — y 肉 es precisamente eso, algo que se ingiere.</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">肉は食べられない。</td>
+                <td style="padding:7px 10px;color:var(--warm-gray);font-size:14px"><span lang="ja">食べられない</span> predica sobre lo que se ingiere — y <span lang="ja">肉</span> es precisamente eso, algo que se ingiere.</td>
               </tr>
               <tr style="border-bottom:1px solid var(--teal-light)">
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">お金がない。</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">お金がない。</td>
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">お金はない。</td>
-                <td style="padding:7px 10px;color:var(--warm-gray);font-size:13px">ない predica sobre lo que existe o no existe — y お金 es algo que puede existir o no.</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">お金はない。</td>
+                <td style="padding:7px 10px;color:var(--warm-gray);font-size:14px"><span lang="ja">ない</span> predica sobre lo que existe o no existe — y <span lang="ja">お金</span> es algo que puede existir o no.</td>
               </tr>
               <tr style="border-bottom:1px solid var(--teal-light);background:#f8fdfc">
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">彼女が来た。</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">彼女が来た。</td>
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">彼女は来た。</td>
-                <td style="padding:7px 10px;color:var(--warm-gray);font-size:13px">来る predica sobre algo capaz de desplazarse voluntariamente — y 彼女 es una persona capaz de hacerlo.</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">彼女は来た。</td>
+                <td style="padding:7px 10px;color:var(--warm-gray);font-size:14px"><span lang="ja">来る</span> predica sobre algo capaz de desplazarse voluntariamente — y <span lang="ja">彼女</span> es una persona capaz de hacerlo.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <!-- Grupo 2: は funciona, が no -->
-        <p style="margin:1.2rem 0 0.3rem;font-weight:600;color:var(--teal-dark);font-size:13.5px">は funciona, が no</p>
+        <p style="margin:1.2rem 0 0.3rem;font-weight:600;color:var(--teal-dark);font-size:14px"><span lang="ja">は</span> funciona, <span lang="ja">が</span> no</p>
         <div style="overflow-x:auto">
-          <table style="width:100%;border-collapse:collapse;font-size:13.5px">
+          <table style="width:100%;border-collapse:collapse;font-size:14px">
             <thead>
               <tr style="border-bottom:2px solid var(--teal-light)">
                 <th style="text-align:center;padding:5px 8px;width:28px"></th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con が</th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con <span lang="ja">が</span></th>
                 <th style="text-align:center;padding:5px 8px;width:28px"></th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con は</th>
-                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Por qué が no funciona aquí</th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Con <span lang="ja">は</span></th>
+                <th style="text-align:left;padding:5px 10px;font-weight:600;color:var(--teal-dark)">Por qué <span lang="ja">が</span> no funciona aquí</th>
               </tr>
             </thead>
             <tbody>
               <tr style="border-bottom:1px solid var(--teal-light);background:#fff8f8">
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#b5332a"><path d="M15 3H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2zm4 0v12h4V3h-4z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500;color:var(--danger)">今日が行く。</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500;color:var(--danger)" lang="ja">今日が行く。</td>
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">今日は行く。</td>
-                <td style="padding:7px 10px;color:var(--warm-gray);font-size:13px">行く predica sobre algo capaz de desplazarse — pero 今日 es una expresión de tiempo, no una entidad que pueda ir a ningún sitio.</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">今日は行く。</td>
+                <td style="padding:7px 10px;color:var(--warm-gray);font-size:14px"><span lang="ja">行く</span> predica sobre algo capaz de desplazarse — pero <span lang="ja">今日</span> es una expresión de tiempo, no una entidad que pueda ir a ningún sitio.</td>
               </tr>
               <tr style="background:#fff8f8">
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#b5332a"><path d="M15 3H6c-.83 0-1.54.5-1.84 1.22l-3.02 7.05c-.09.23-.14.47-.14.73v2c0 1.1.9 2 2 2h6.31l-.95 4.57-.03.32c0 .41.17.79.44 1.06L10.83 23l6.59-6.59c.36-.36.58-.86.58-1.41V5c0-1.1-.9-2-2-2zm4 0v12h4V3h-4z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500;color:var(--danger)">ここが歩く。</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500;color:var(--danger)" lang="ja">ここが歩く。</td>
                 <td style="text-align:center;padding:7px 8px;vertical-align:middle"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#16614f"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg></td>
-                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500">ここは歩く。</td>
-                <td style="padding:7px 10px;color:var(--warm-gray);font-size:13px">歩く predica sobre algo capaz de caminar — pero ここ es un lugar, no una entidad que pueda caminar.</td>
+                <td style="padding:7px 10px;font-family:'Noto Sans JP',sans-serif;font-weight:500" lang="ja">ここは歩く。</td>
+                <td style="padding:7px 10px;color:var(--warm-gray);font-size:14px"><span lang="ja">歩く</span> predica sobre algo capaz de caminar — pero <span lang="ja">ここ</span> es un lugar, no una entidad que pueda caminar.</td>
               </tr>
             </tbody>
           </table>
@@ -380,53 +380,53 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">01</div>
-      <div class="sec-badge"><span class="pp pp-wa">は</span></div>
-      <h2 class="sec-title">は — marcador de tópico</h2>
-      <p class="sec-lead">は establece el tópico del que se va a hablar (del que se va a enunciar algo).</p>
+      <div class="sec-badge"><span class="pp pp-wa" lang="ja">は</span></div>
+      <h2 class="sec-title"><span lang="ja">は</span> — marcador de tópico</h2>
+      <p class="sec-lead"><span lang="ja">は</span> establece el tópico del que se va a hablar (del que se va a enunciar algo).</p>
     </div>
 
     <div class="reveal">
-      <p>La función principal de <span class="pp pp-wa">は</span> es marcar el <strong>tópico</strong> (<span style="font-family:'Noto Sans JP'">話題</span>): aquello de lo que se va a hablar. El tópico no tiene un papel fijo en la frase. En español podría ser el sujeto, pero también el objeto, un lugar, un momento u otra cosa. Lo que importa es que el hablante lo pone como punto de partida: lo que sigue se dice sobre eso. Para que funcione, el oyente tiene que entender de qué se habla.</p>
+      <p>La función principal de <span class="pp pp-wa" lang="ja">は</span> es marcar el <strong>tópico</strong> (<span style="font-family:'Noto Sans JP'" lang="ja">話題</span>): aquello de lo que se va a hablar. El tópico no tiene un papel fijo en la frase. En español podría ser el sujeto, pero también el objeto, un lugar, un momento u otra cosa. Lo que importa es que el hablante lo pone como punto de partida: lo que sigue se dice sobre eso. Para que funcione, el oyente tiene que entender de qué se habla.</p>
     </div>
 
     <!-- は con equivalentes de distinto tipo gramatical español -->
     <div class="case-card reveal">
-      <div class="case-label">は en posición de distinto tipo de complemento español</div>
-      <h4>は no es un marcador de sujeto — se adjunta a cualquier elemento</h4>
+      <div class="case-label"><span lang="ja">は</span> en posición de distinto tipo de complemento español</div>
+      <h4><span lang="ja">は</span> no es un marcador de sujeto — se adjunta a cualquier elemento</h4>
 
       <div class="table-wrap">
         <table class="data-table">
           <thead>
             <tr>
               <th>Ejemplo</th>
-              <th>Elemento con は</th>
+              <th>Elemento con <span lang="ja">は</span></th>
               <th>Función en español equivalente</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td class="jp-c">私<span class="pp pp-wa">は</span>東京に住んでいます。</td>
-              <td>私 (yo)</td>
+              <td class="jp-c"><span lang="ja">私</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">東京に住んでいます。</span></td>
+              <td><span lang="ja">私</span> (yo)</td>
               <td>Sujeto</td>
             </tr>
             <tr>
-              <td class="jp-c">刺身<span class="pp pp-wa">は</span>食べますか。</td>
-              <td>刺身 (pescado crudo)</td>
+              <td class="jp-c"><span lang="ja">刺身</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">食べますか。</span></td>
+              <td><span lang="ja">刺身</span> (pescado crudo)</td>
               <td>Complemento directo</td>
             </tr>
             <tr>
-              <td class="jp-c">東京に<span class="pp pp-wa">は</span>行ったことがない。</td>
-              <td>東京 (Tokio)</td>
+              <td class="jp-c"><span lang="ja">東京に</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">行ったことがない。</span></td>
+              <td><span lang="ja">東京</span> (Tokio)</td>
               <td>Complemento de dirección</td>
             </tr>
             <tr>
-              <td class="jp-c">今日<span class="pp pp-wa">は</span>寒い。</td>
-              <td>今日 (hoy)</td>
+              <td class="jp-c"><span lang="ja">今日</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">寒い。</span></td>
+              <td><span lang="ja">今日</span> (hoy)</td>
               <td>Complemento temporal</td>
             </tr>
             <tr>
-              <td class="jp-c">ここで<span class="pp pp-wa">は</span>静かにしてください。</td>
-              <td>ここ (aquí)</td>
+              <td class="jp-c"><span lang="ja">ここで</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">静かにしてください。</span></td>
+              <td><span lang="ja">ここ</span> (aquí)</td>
               <td>Complemento de lugar</td>
             </tr>
           </tbody>
@@ -434,17 +434,17 @@
       </div>
 
       <div class="explain">
-        <div class="explain-title">💡 La prueba de que は no marca sujeto</div>
-        <p style="margin-bottom:0">En <span style="font-family:'Noto Sans JP';font-weight:500">魚は食べない</span>, si は marcara sujeto gramatical, «pescado» sería el sujeto de «no comer» — lo que no tiene sentido. は simplemente convierte «el pescado» en el tópico: <em>«En cuanto al pescado, no lo como.»</em> El verdadero argumento de lo que se dice (quién no come) está disponible en la situación y no se verbaliza.</p>
+        <div class="explain-title">💡 La prueba de que <span lang="ja">は</span> no marca sujeto</div>
+        <p style="margin-bottom:0">En <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">魚は食べない</span>, si <span lang="ja">は</span> marcara sujeto gramatical, «pescado» sería el sujeto de «no comer» — lo que no tiene sentido. <span lang="ja">は</span> simplemente convierte «el pescado» en el tópico: <em>«En cuanto al pescado, no lo como.»</em> El verdadero argumento de lo que se dice (quién no come) está disponible en la situación y no se verbaliza.</p>
       </div>
     </div>
 
     <!-- は tópico y lo que dice sobre él -->
     <div class="case-card reveal">
-      <div class="case-label">Cuándo aparece は — condiciones de uso</div>
-      <h4>El tópico con は: de qué estamos hablando</h4>
-      <p>は marca el tópico: aquello de lo que vamos a hablar. Para usar は, el hablante y el oyente tienen que entender a qué se refiere esa palabra en este momento. No hace falta que sepan nada más sobre ella; basta con saber de qué se está hablando ahora.</p>
-      <p>Ejemplo: <span style="font-family:'Noto Sans JP';font-weight:500">田中さんは今日休みです</span> (<em>«Tanaka hoy no viene»</em>). Quizá el oyente no conoce a Tanaka. Pero al oír <span style="font-family:'Noto Sans JP';font-weight:500">田中さん</span> sabe de quién se habla, y eso es suficiente para usar は.</p>
+      <div class="case-label">Cuándo aparece <span lang="ja">は</span> — condiciones de uso</div>
+      <h4>El tópico con <span lang="ja">は</span>: de qué estamos hablando</h4>
+      <p><span lang="ja">は</span> marca el tópico: aquello de lo que vamos a hablar. Para usar <span lang="ja">は</span>, el hablante y el oyente tienen que entender a qué se refiere esa palabra en este momento. No hace falta que sepan nada más sobre ella; basta con saber de qué se está hablando ahora.</p>
+      <p>Ejemplo: <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">田中さんは今日休みです</span> (<em>«Tanaka hoy no viene»</em>). Quizá el oyente no conoce a Tanaka. Pero al oír <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">田中さん</span> sabe de quién se habla, y eso es suficiente para usar <span lang="ja">は</span>.</p>
       <div class="explain">
         <div class="explain-title">💡 Nota para profes</div>
         <p style="margin-bottom:0">En esta guía no hablamos de información «conocida» o «desconocida». Esa oposición no describe lo que pasa y despista a los estudiantes. Lo que importa es que los dos entiendan de qué se habla.</p>
@@ -452,19 +452,19 @@
 
       <div class="dialogue">
         <div class="lang-tag">Verdad general — referente genérico</div>
-        <div class="jp-text">犬<span class="pp pp-wa">は</span>動物だ。</div>
+        <div class="jp-text"><span lang="ja">犬</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">動物だ。</span></div>
         <div class="es-text">Los perros son animales. (los dos entienden de qué se habla —los perros— y se dice algo general sobre ellos)</div>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Tópico puesto por el hablante — ¿de qué vamos a hablar?</div>
-        <div class="jp-text">田中さん<span class="pp pp-wa">は</span>今日休みです。</div>
+        <div class="jp-text"><span lang="ja">田中さん</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">今日休みです。</span></div>
         <div class="es-text">Tanaka no viene hoy. (el hablante establece a Tanaka como el tópico de lo que va a decir)</div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">はの対比機能は次のセクションで扱います</div>
-        <p style="margin-bottom:0">は tiene una segunda función crucial —el contraste— que se explica en la siguiente sección. Las dos funciones (tópico y contraste) comparten la misma forma y a veces son difíciles de separar, pero producen efectos comunicativos bien distintos.</p>
+        <div class="explain-title" lang="ja">はの対比機能は次のセクションで扱います</div>
+        <p style="margin-bottom:0"><span lang="ja">は</span> tiene una segunda función crucial —el contraste— que se explica en la siguiente sección. Las dos funciones (tópico y contraste) comparten la misma forma y a veces son difíciles de separar, pero producen efectos comunicativos bien distintos.</p>
       </div>
     </div>
   </div>
@@ -480,77 +480,77 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">02</div>
-      <div class="sec-badge"><span class="pp pp-wa">は</span></div>
-      <h2 class="sec-title">は — contraste</h2>
-      <p class="sec-lead">La misma posposición は cumple una segunda función: marcar contraste entre el elemento que lleva は y otro elemento implícito o explícito. Esta función produce efectos pragmáticos importantes en negación y en comparaciones.</p>
+      <div class="sec-badge"><span class="pp pp-wa" lang="ja">は</span></div>
+      <h2 class="sec-title"><span lang="ja">は</span> — contraste</h2>
+      <p class="sec-lead">La misma posposición <span lang="ja">は</span> cumple una segunda función: marcar contraste entre el elemento que lleva <span lang="ja">は</span> y otro elemento implícito o explícito. Esta función produce efectos pragmáticos importantes en negación y en comparaciones.</p>
     </div>
 
     <div class="reveal">
-      <p>El contraste con <span class="pp pp-wa">は</span> puede ser <strong>explícito</strong> (cuando hay dos elementos con は en la misma oración) o <strong>implícito</strong> (cuando el contraste se infiere del contexto). La presuposición de contraste es siempre la misma: <em>«Este elemento tiene esta propiedad; hay otro elemento (mencionado o no) que tiene una propiedad diferente.»</em></p>
+      <p>El contraste con <span class="pp pp-wa" lang="ja">は</span> puede ser <strong>explícito</strong> (cuando hay dos elementos con <span lang="ja">は</span> en la misma oración) o <strong>implícito</strong> (cuando el contraste se infiere del contexto). La presuposición de contraste es siempre la misma: <em>«Este elemento tiene esta propiedad; hay otro elemento (mencionado o no) que tiene una propiedad diferente.»</em></p>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">Contraste explícito — dos は en la misma oración</div>
+      <div class="case-label">Contraste explícito — dos <span lang="ja">は</span> en la misma oración</div>
       <h4></h4>
 
       <div class="dialogue">
         <div class="lang-tag">Afirmación de A, negación de B</div>
-        <div class="jp-text">ビール<span class="pp pp-wa">は</span>飲むが、ワイン<span class="pp pp-wa">は</span>飲まない。</div>
+        <div class="jp-text"><span lang="ja">ビール</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">飲むが、ワイン</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">飲まない。</span></div>
         <div class="es-text">Cerveza bebo, pero vino no.</div>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Atributos contrastados</div>
-        <div class="jp-text">兄<span class="pp pp-wa">は</span>背が高いが、弟<span class="pp pp-wa">は</span>低い。</div>
+        <div class="jp-text"><span lang="ja">兄</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">背が高いが、弟</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">低い。</span></div>
         <div class="es-text">El hermano mayor es alto, pero el menor es bajo.</div>
       </div>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">Contraste implícito — un solo は, pero con presuposición de contraste</div>
-      <h4>は en negación: el contraste siempre está presente</h4>
-      <p>Cuando <span class="pp pp-wa">は</span> aparece en una frase negativa, casi siempre se oye un contraste. La negación con <span class="pp pp-wa">は</span> no dice solo «X no hace Y». Dice algo como «X no hace Y (pero quizá otra cosa u otra persona sí)» o «X no hace Y (en estas circunstancias, aunque quizá sí en otras)».</p>
+      <div class="case-label">Contraste implícito — un solo <span lang="ja">は</span>, pero con presuposición de contraste</div>
+      <h4><span lang="ja">は</span> en negación: el contraste siempre está presente</h4>
+      <p>Cuando <span class="pp pp-wa" lang="ja">は</span> aparece en una frase negativa, casi siempre se oye un contraste. La negación con <span class="pp pp-wa" lang="ja">は</span> no dice solo «X no hace Y». Dice algo como «X no hace Y (pero quizá otra cosa u otra persona sí)» o «X no hace Y (en estas circunstancias, aunque quizá sí en otras)».</p>
 
       <div class="sym-pair">
         <div class="sym-card">
-          <span class="jp-t">彼女<span class="pp pp-wa">は</span>来なかった。</span>
+          <span class="jp-t"><span lang="ja">彼女</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">来なかった。</span></span>
           <span class="es-t">Ella no vino. <em>(implica: los demás sí)</em></span>
         </div>
         <div class="sym-arrow">≠</div>
         <div class="sym-card">
-          <span class="jp-t">彼女<span class="pp pp-ga">が</span>来なかった。</span>
+          <span class="jp-t"><span lang="ja">彼女</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">来なかった。</span></span>
           <span class="es-t">Fue ella quien no vino. <em>(identificación)</em></span>
         </div>
       </div>
 
       <div class="sym-pair">
         <div class="sym-card">
-          <span class="jp-t">お金<span class="pp pp-wa">は</span>ない。</span>
+          <span class="jp-t"><span lang="ja">お金</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">ない。</span></span>
           <span class="es-t">Dinero no tengo. <em>(implica: algo sí tengo)</em></span>
         </div>
         <div class="sym-arrow">≠</div>
         <div class="sym-card">
-          <span class="jp-t">お金<span class="pp pp-ga">が</span>ない。</span>
+          <span class="jp-t"><span lang="ja">お金</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">ない。</span></span>
           <span class="es-t">Es dinero lo que no tengo. <em>(identificación: de lo que me falta, esto)</em></span>
         </div>
       </div>
 
       <div class="sym-pair">
         <div class="sym-card">
-          <span class="jp-t">肉<span class="pp pp-wa">は</span>食べられない。</span>
+          <span class="jp-t"><span lang="ja">肉</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">食べられない。</span></span>
           <span class="es-t">Carne no puedo comer. <em>(implica: otra cosa sí puedo)</em></span>
         </div>
         <div class="sym-arrow">≠</div>
         <div class="sym-card">
-          <span class="jp-t">肉<span class="pp pp-ga">が</span>食べられない。</span>
+          <span class="jp-t"><span lang="ja">肉</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">食べられない。</span></span>
           <span class="es-t">Lo que no puedo comer es (la) carne. <em>(identificación del objeto problemático)</em></span>
         </div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">¿Por qué は siempre implica contraste en negación?</div>
-        <p>Porque は por su naturaleza siempre <em>abre el espacio de alternativas</em>: al convertir un elemento en tópico delimitado (<em>en cuanto a X</em>), implica que hay otros elementos posibles. En una oración afirmativa, ese trasfondo de alternativas no produce efecto notable. En una negación, hace saltar la implicatura: <em>«De entre las opciones, X no — alguna otra sí.»</em></p>
-        <p style="margin-bottom:0">En español, la distinción entre は y が en negación no tiene equivalente morfológico directo. La construcción de identificación se acerca más al efecto de が: <em>«Es dinero lo que no tengo»</em> (お金が) vs. <em>«Dinero no tengo»</em> (お金は). En japonés, la posposición ya lleva incorporada esa diferencia; no es necesario cambiar la estructura de la oración.</p>
+        <div class="explain-title">¿Por qué <span lang="ja">は</span> siempre implica contraste en negación?</div>
+        <p>Porque <span lang="ja">は</span> por su naturaleza siempre <em>abre el espacio de alternativas</em>: al convertir un elemento en tópico delimitado (<em>en cuanto a X</em>), implica que hay otros elementos posibles. En una oración afirmativa, ese trasfondo de alternativas no produce efecto notable. En una negación, hace saltar la implicatura: <em>«De entre las opciones, X no — alguna otra sí.»</em></p>
+        <p style="margin-bottom:0">En español, la distinción entre <span lang="ja">は</span> y <span lang="ja">が</span> en negación no tiene equivalente morfológico directo. La construcción de identificación se acerca más al efecto de <span lang="ja">が</span>: <em>«Es dinero lo que no tengo»</em> (<span lang="ja">お金が</span>) vs. <em>«Dinero no tengo»</em> (<span lang="ja">お金は</span>). En japonés, la posposición ya lleva incorporada esa diferencia; no es necesario cambiar la estructura de la oración.</p>
       </div>
     </div>
 
@@ -560,48 +560,48 @@
 
       <div class="dialogue">
         <div class="lang-tag">Contexto A — hablando específicamente de Tanaka</div>
-        <div class="jp-text">A: 「田中さんは最近どうしてる？」— B: 「田中さん<span class="pp pp-wa">は</span>結婚した。」</div>
+        <div class="jp-text">A: <span lang="ja">「田中さんは最近どうしてる？」</span>— B: <span lang="ja">「田中さん</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">結婚した。」</span></div>
         <div class="es-text">A: ¿Qué tal últimamente Tanaka? — B: Tanaka se ha casado. → función de tópico</div>
       </div>
 
       <div class="explain" style="margin: 0.5rem 0 1rem;">
-        <div class="explain-title">⚠️ Si la pregunta es «¿Qué hay de nuevo?», la respuesta natural es が</div>
-        <p style="margin-bottom:0">Una pregunta general como <span style="font-family:'Noto Sans JP';font-weight:500">「最近何かあった？」</span> (<em>¿Qué hay de nuevo?</em>) no establece ningún tópico previo. En ese contexto, la respuesta natural es <span style="font-family:'Noto Sans JP';font-weight:500">「田中さん<span class="pp pp-ga" style="font-family:'Noto Sans JP'">が</span>結婚した。」</span> — が porque Tanaka todavía no es el tópico. <span class="pp pp-wa">は</span> solo aparece si el interlocutor ya ha puesto a Tanaka como tópico, como en la pregunta de arriba.</p>
+        <div class="explain-title">⚠️ Si la pregunta es «¿Qué hay de nuevo?», la respuesta natural es <span lang="ja">が</span></div>
+        <p style="margin-bottom:0">Una pregunta general como <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">「最近何かあった？」</span> (<em>¿Qué hay de nuevo?</em>) no establece ningún tópico previo. En ese contexto, la respuesta natural es <span style="font-family:'Noto Sans JP';font-weight:500"><span lang="ja">「田中さん</span><span class="pp pp-ga" style="font-family:'Noto Sans JP'" lang="ja">が</span><span lang="ja">結婚した。」</span></span> — <span lang="ja">が</span> porque Tanaka todavía no es el tópico. <span class="pp pp-wa" lang="ja">は</span> solo aparece si el interlocutor ya ha puesto a Tanaka como tópico, como en la pregunta de arriba.</p>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Contexto B — después de «Yamada se ha casado, ¿y Tanaka?»</div>
-        <div class="jp-text">A: 「山田さんは結婚したけど、田中さんは？」— B: 「田中さん<span class="pp pp-wa">は</span>まだだ。」</div>
+        <div class="jp-text">A: <span lang="ja">「山田さんは結婚したけど、田中さんは？」</span>— B: <span lang="ja">「田中さん</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">まだだ。」</span></div>
         <div class="es-text">A: Yamada ya se casó, ¿y Tanaka? — B: Tanaka, todavía no. → función de contraste (él, a diferencia de Yamada)</div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">La forma は es idéntica — el contexto decide</div>
-        <p style="margin-bottom:0">Tanto la función de tópico como la de contraste usan exactamente la misma posposición <span class="pp pp-wa">は</span>. El oyente interpreta cuál de las dos está activa según el contexto discursivo. Esta ambigüedad de superficie es una característica del japonés, no un defecto: la lengua confía en que la situación compartida entre hablante e interlocutor resuelve cualquier ambigüedad.</p>
+        <div class="explain-title">La forma <span lang="ja">は</span> es idéntica — el contexto decide</div>
+        <p style="margin-bottom:0">Tanto la función de tópico como la de contraste usan exactamente la misma posposición <span class="pp pp-wa" lang="ja">は</span>. El oyente interpreta cuál de las dos está activa según el contexto discursivo. Esta ambigüedad de superficie es una característica del japonés, no un defecto: la lengua confía en que la situación compartida entre hablante e interlocutor resuelve cualquier ambigüedad.</p>
       </div>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">は de tópico + は de contraste en la misma oración</div>
-      <h4>Cuando は aparece dos veces: el primer は fija el marco, el segundo contrasta</h4>
-      <p>Es posible —y frecuente en japonés— que una misma oración contenga dos は: el primero en función de tópico y el segundo en función de contraste. Esto muestra que は no es una categoría única y fija.</p>
+      <div class="case-label"><span lang="ja">は</span> de tópico + <span lang="ja">は</span> de contraste en la misma oración</div>
+      <h4>Cuando <span lang="ja">は</span> aparece dos veces: el primer <span lang="ja">は</span> fija el marco, el segundo contrasta</h4>
+      <p>Es posible —y frecuente en japonés— que una misma oración contenga dos <span lang="ja">は</span>: el primero en función de tópico y el segundo en función de contraste. Esto muestra que <span lang="ja">は</span> no es una categoría única y fija.</p>
 
       <div class="dialogue">
         <div class="lang-tag">Contraste dentro del marco del tópico</div>
-        <div class="jp-text">日本語<span class="pp pp-wa">は</span>発音<span class="pp pp-wa">は</span>簡単だ。</div>
+        <div class="jp-text"><span lang="ja">日本語</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">発音</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">簡単だ。</span></div>
         <div class="es-text">Del japonés, la pronunciación al menos es fácil. (implica: otras cosas no lo son tanto)</div>
       </div>
 
       <div class="dialogue">
-        <div class="lang-tag">Tópico (persona) + dos は de contraste</div>
-        <div class="jp-text">あの人<span class="pp pp-wa">は</span>スペイン語<span class="pp pp-wa">は</span>上手だけど、英語<span class="pp pp-wa">は</span>そうでもない。</div>
+        <div class="lang-tag">Tópico (persona) + dos <span lang="ja">は</span> de contraste</div>
+        <div class="jp-text"><span lang="ja">あの人</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">スペイン語</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">上手だけど、英語</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">そうでもない。</span></div>
         <div class="es-text">Esa persona habla bien el español, pero el inglés no tanto. (el 1.º es tópico; el 2.º y 3.º son contraste)</div>
       </div>
 
       <div class="explain">
         <div class="explain-title">Análisis de la estructura</div>
-        <p>En <span style="font-family:'Noto Sans JP';font-weight:500">日本語は発音は簡単だ</span>, el primer <span class="pp pp-wa">は</span> (<span style="font-family:'Noto Sans JP'">日本語は</span>) establece el tópico general del enunciado. El segundo <span class="pp pp-wa">は</span> (<span style="font-family:'Noto Sans JP'">発音は</span>) opera dentro de ese marco como contraste: de todo lo que tiene el japonés, la pronunciación es lo que se señala como fácil, con la implicatura de que otras dimensiones (gramática, escritura…) no lo son tanto.</p>
-        <p style="margin-bottom:0">Este patrón tiene un equivalente frecuente en español con la expresión «al menos» o el énfasis: <em>«Del japonés, al menos la pronunciación es fácil.»</em> La doble aparición de <span class="pp pp-wa">は</span> nunca es redundante — cada instancia cumple una función distinta.</p>
+        <p>En <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">日本語は発音は簡単だ</span>, el primer <span class="pp pp-wa" lang="ja">は</span> (<span style="font-family:'Noto Sans JP'" lang="ja">日本語は</span>) establece el tópico general del enunciado. El segundo <span class="pp pp-wa" lang="ja">は</span> (<span style="font-family:'Noto Sans JP'" lang="ja">発音は</span>) opera dentro de ese marco como contraste: de todo lo que tiene el japonés, la pronunciación es lo que se señala como fácil, con la implicatura de que otras dimensiones (gramática, escritura…) no lo son tanto.</p>
+        <p style="margin-bottom:0">Este patrón tiene un equivalente frecuente en español con la expresión «al menos» o el énfasis: <em>«Del japonés, al menos la pronunciación es fácil.»</em> La doble aparición de <span class="pp pp-wa" lang="ja">は</span> nunca es redundante — cada instancia cumple una función distinta.</p>
       </div>
     </div>
   </div>
@@ -617,23 +617,23 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">03</div>
-      <div class="sec-badge"><span class="pp pp-wa">は</span></div>
-      <h2 class="sec-title">は — la estructura tópico-comentario compleja</h2>
-      <p class="sec-lead">Cuando は y が coexisten en la misma oración, は fija el marco general y が señala el complemento nominativo dentro de ese marco. Este patrón no tiene equivalente directo en español.</p>
+      <div class="sec-badge"><span class="pp pp-wa" lang="ja">は</span></div>
+      <h2 class="sec-title"><span lang="ja">は</span> — la estructura tópico-comentario compleja</h2>
+      <p class="sec-lead">Cuando <span lang="ja">は</span> y <span lang="ja">が</span> coexisten en la misma oración, <span lang="ja">は</span> fija el marco general y <span lang="ja">が</span> señala el complemento nominativo dentro de ese marco. Este patrón no tiene equivalente directo en español.</p>
     </div>
 
     <div class="reveal">
-      <p>En la Guía 1 vimos que <span class="pp pp-ga">が</span> marca el complemento nominativo. En una frase como 象は鼻が長い, cada una hace un trabajo distinto: <span class="pp pp-wa">は</span> dice de qué hablamos (el elefante) y <span class="pp pp-ga">が</span> señala lo que describe el predicado (la trompa: «larga»).</p>
-      <p>Este patrón は〜が〜 es especialmente frecuente en japonés para describir <strong>atributos físicos, capacidades y estados internos</strong>. Los predicados de este tipo — <span style="font-family:'Noto Sans JP';font-weight:500">頭がいい, 背が高い, 目が黒い, 足が速い, 気が強い</span>… — siempre toman un argumento con <span class="pp pp-ga">が</span> que describe una parte, aspecto o dimensión del referente puesto como tópico. El esquema <em>parte del cuerpo / dimensión</em> + が + <em>adjetivo</em> es una de las construcciones más productivas del japonés.</p>
+      <p>En la Guía 1 vimos que <span class="pp pp-ga" lang="ja">が</span> marca el complemento nominativo. En una frase como <span lang="ja">象は鼻が長い</span>, cada una hace un trabajo distinto: <span class="pp pp-wa" lang="ja">は</span> dice de qué hablamos (el elefante) y <span class="pp pp-ga" lang="ja">が</span> señala lo que describe el predicado (la trompa: «larga»).</p>
+      <p>Este patrón <span lang="ja">は〜が〜</span> es especialmente frecuente en japonés para describir <strong>atributos físicos, capacidades y estados internos</strong>. Los predicados de este tipo — <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">頭がいい, 背が高い, 目が黒い, 足が速い, 気が強い</span>… — siempre toman un argumento con <span class="pp pp-ga" lang="ja">が</span> que describe una parte, aspecto o dimensión del referente puesto como tópico. El esquema <em>parte del cuerpo / dimensión</em> + <span lang="ja">が</span> + <em>adjetivo</em> es una de las construcciones más productivas del japonés.</p>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">Estructura は〜が〜 — marco y lo que se dice internamente</div>
-      <h4>象は鼻が長い — análisis del patrón</h4>
+      <div class="case-label">Estructura <span lang="ja">は〜が〜</span> — marco y lo que se dice internamente</div>
+      <h4><span lang="ja">象は鼻が長い</span> — análisis del patrón</h4>
 
       <div class="dialogue">
         <div class="lang-tag">Descripción de una característica prototípica</div>
-        <div class="jp-text">象<span class="pp pp-wa">は</span>鼻<span class="pp pp-ga">が</span>長い。</div>
+        <div class="jp-text"><span lang="ja">象</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">鼻</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">長い。</span></div>
         <div class="es-text">El elefante tiene la trompa larga. / Del elefante, la trompa es larga.</div>
       </div>
 
@@ -649,19 +649,19 @@
           </thead>
           <tbody>
             <tr>
-              <td class="jp-c">象</td>
-              <td><span class="pp pp-wa">は</span></td>
+              <td class="jp-c" lang="ja">象</td>
+              <td><span class="pp pp-wa" lang="ja">は</span></td>
               <td>Tópico del enunciado (marco general)</td>
               <td>«El elefante» (como tópico de lo que se dice)</td>
             </tr>
             <tr>
-              <td class="jp-c">鼻</td>
-              <td><span class="pp pp-ga">が</span></td>
-              <td>Complemento nominativo del predicado 長い</td>
+              <td class="jp-c" lang="ja">鼻</td>
+              <td><span class="pp pp-ga" lang="ja">が</span></td>
+              <td>Complemento nominativo del predicado <span lang="ja">長い</span></td>
               <td>«la trompa» (sujeto gramatical de «es larga»)</td>
             </tr>
             <tr>
-              <td class="jp-c">長い</td>
+              <td class="jp-c" lang="ja">長い</td>
               <td>—</td>
               <td>Predicado</td>
               <td>«es larga»</td>
@@ -674,35 +674,35 @@
         <table class="data-table">
           <thead>
             <tr>
-              <th>Marco con は</th>
-              <th>Parte / dimensión con が</th>
+              <th>Marco con <span lang="ja">は</span></th>
+              <th>Parte / dimensión con <span lang="ja">が</span></th>
               <th>Predicado</th>
               <th>Traducción</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td class="jp-c">彼女<span class="pp pp-wa">は</span></td>
-              <td class="jp-c">頭<span class="pp pp-ga">が</span></td>
-              <td class="jp-c">いい</td>
+              <td class="jp-c"><span lang="ja">彼女</span><span class="pp pp-wa" lang="ja">は</span></td>
+              <td class="jp-c"><span lang="ja">頭</span><span class="pp pp-ga" lang="ja">が</span></td>
+              <td class="jp-c" lang="ja">いい</td>
               <td>Ella es inteligente. (Literalmente: «En cuanto a ella, cabeza, buena.»)</td>
             </tr>
             <tr>
-              <td class="jp-c">田中さん<span class="pp pp-wa">は</span></td>
-              <td class="jp-c">背<span class="pp pp-ga">が</span></td>
-              <td class="jp-c">高い</td>
+              <td class="jp-c"><span lang="ja">田中さん</span><span class="pp pp-wa" lang="ja">は</span></td>
+              <td class="jp-c"><span lang="ja">背</span><span class="pp pp-ga" lang="ja">が</span></td>
+              <td class="jp-c" lang="ja">高い</td>
               <td>Tanaka es alto. (Literalmente: «En cuanto a Tanaka-san, estatura, alta.»)</td>
             </tr>
             <tr>
-              <td class="jp-c">あの犬<span class="pp pp-wa">は</span></td>
-              <td class="jp-c">目<span class="pp pp-ga">が</span></td>
-<td class="jp-c">黒い</td>
+              <td class="jp-c"><span lang="ja">あの犬</span><span class="pp pp-wa" lang="ja">は</span></td>
+              <td class="jp-c"><span lang="ja">目</span><span class="pp pp-ga" lang="ja">が</span></td>
+<td class="jp-c" lang="ja">黒い</td>
               <td>Ese perro tiene los ojos negros. (Literalmente: «En cuanto a ese perro, ojo, negro.»)</td>
             </tr>
             <tr>
-              <td class="jp-c">山田さん<span class="pp pp-wa">は</span></td>
-              <td class="jp-c">足<span class="pp pp-ga">が</span></td>
-              <td class="jp-c">速い</td>
+              <td class="jp-c"><span lang="ja">山田さん</span><span class="pp pp-wa" lang="ja">は</span></td>
+              <td class="jp-c"><span lang="ja">足</span><span class="pp pp-ga" lang="ja">が</span></td>
+              <td class="jp-c" lang="ja">速い</td>
               <td>Yamada corre rápido. (Literalmente: «Yamada-san, pie, rápido.»)</td>
             </tr>
           </tbody>
@@ -712,25 +712,25 @@
 
     <!-- Más ejemplos del patrón -->
     <div class="case-card reveal">
-      <div class="case-label">Más ejemplos del patrón は〜が〜 — marcos no personales</div>
+      <div class="case-label">Más ejemplos del patrón <span lang="ja">は〜が〜</span> — marcos no personales</div>
       <h4></h4>
-      <p>El marco con <span class="pp pp-wa">は</span> no tiene por qué ser una persona. Estaciones, lugares, situaciones — cualquier elemento puede funcionar como referente del predicado marcado con <span class="pp pp-ga">が</span>.</p>
+      <p>El marco con <span class="pp pp-wa" lang="ja">は</span> no tiene por qué ser una persona. Estaciones, lugares, situaciones — cualquier elemento puede funcionar como referente del predicado marcado con <span class="pp pp-ga" lang="ja">が</span>.</p>
 
       <div class="dialogue">
         <div class="lang-tag">Marco temporal — estación del año</div>
-        <div class="jp-text">春<span class="pp pp-wa">は</span>桜<span class="pp pp-ga">が</span>きれいだ。</div>
+        <div class="jp-text"><span lang="ja">春</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">桜</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">きれいだ。</span></div>
         <div class="es-text">En primavera, los cerezos son preciosos. (Literalmente: «De la primavera, los cerezos son preciosos.»)</div>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Marco de lugar — establecimiento</div>
-        <div class="jp-text">あの店<span class="pp pp-wa">は</span>ラーメン<span class="pp pp-ga">が</span>うまい。</div>
+        <div class="jp-text"><span lang="ja">あの店</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">ラーメン</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">うまい。</span></div>
         <div class="es-text">En ese local, el ramen está rico. (Literalmente: «De aquel local, el ramen está bueno.»)</div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">El patrón は〜が〜 más allá de las personas</div>
-        <p style="margin-bottom:0">El esquema se generaliza a cualquier tipo de marco: estaciones (<span style="font-family:'Noto Sans JP';font-weight:500">春は〜が…</span>), lugares (<span style="font-family:'Noto Sans JP';font-weight:500">あの店は〜が…</span>), eventos (<span style="font-family:'Noto Sans JP';font-weight:500">この映画は〜が…</span>). En todos los casos, <span class="pp pp-wa">は</span> dice de qué hablamos (el marco) y <span class="pp pp-ga">が</span> señala lo que el predicado describe dentro de ese marco. El español traduce estas construcciones con muy diversas estructuras: <em>«tiene»</em>, <em>«es conocido por»</em>, <em>«allí se…»</em>, <em>«en X, lo mejor es Y»</em>.</p>
+        <div class="explain-title">El patrón <span lang="ja">は〜が〜</span> más allá de las personas</div>
+        <p style="margin-bottom:0">El esquema se generaliza a cualquier tipo de marco: estaciones (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">春は〜が…</span>), lugares (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">あの店は〜が…</span>), eventos (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">この映画は〜が…</span>). En todos los casos, <span class="pp pp-wa" lang="ja">は</span> dice de qué hablamos (el marco) y <span class="pp pp-ga" lang="ja">が</span> señala lo que el predicado describe dentro de ese marco. El español traduce estas construcciones con muy diversas estructuras: <em>«tiene»</em>, <em>«es conocido por»</em>, <em>«allí se…»</em>, <em>«en X, lo mejor es Y»</em>.</p>
       </div>
     </div>
   </div>
@@ -746,66 +746,66 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">04</div>
-      <div class="sec-badge"><span class="pp pp-ga">が</span></div>
-      <h2 class="sec-title">が — respuesta a ¿quién? e identificación</h2>
-      <p class="sec-lead">が marca siempre el complemento nominativo. En ciertos contextos aparecen dos efectos: señala el referente que responde a ¿quién? o ¿qué?, o señala el elemento que satisface una condición de búsqueda (identificación exhaustiva). Ambos usos son distintos del tópico con は.</p>
+      <div class="sec-badge"><span class="pp pp-ga" lang="ja">が</span></div>
+      <h2 class="sec-title"><span lang="ja">が</span> — respuesta a ¿quién? e identificación</h2>
+      <p class="sec-lead"><span lang="ja">が</span> marca siempre el complemento nominativo. En ciertos contextos aparecen dos efectos: señala el referente que responde a ¿quién? o ¿qué?, o señala el elemento que satisface una condición de búsqueda (identificación exhaustiva). Ambos usos son distintos del tópico con <span lang="ja">は</span>.</p>
     </div>
 
     <!-- が de foco neutro -->
     <div class="case-card reveal">
-      <div class="case-label">が como respuesta a ¿quién? / ¿qué?</div>
-      <h4>が en respuestas a preguntas con 誰 · 何 · どれ</h4>
-      <p>La Guía 1 explica que <span class="pp pp-ga">が</span> suele sonar identificativo: 「田中さんが来た」 no dice solo «Tanaka vino», sino «fue Tanaka quien vino». Por eso <span class="pp pp-ga">が</span> es lo natural al responder a preguntas con 誰, 何, どれ («¿quién?», «¿qué?», «¿cuál?»), que piden decir cuál es la palabra a la que apunta el predicado.</p>
+      <div class="case-label"><span lang="ja">が</span> como respuesta a ¿quién? / ¿qué?</div>
+      <h4><span lang="ja">が</span> en respuestas a preguntas con <span lang="ja">誰</span> · <span lang="ja">何</span> · <span lang="ja">どれ</span></h4>
+      <p>La Guía 1 explica que <span class="pp pp-ga" lang="ja">が</span> suele sonar identificativo: <span lang="ja">「田中さんが来た」</span> no dice solo «Tanaka vino», sino «fue Tanaka quien vino». Por eso <span class="pp pp-ga" lang="ja">が</span> es lo natural al responder a preguntas con <span lang="ja">誰</span>, <span lang="ja">何</span>, <span lang="ja">どれ</span> («¿quién?», «¿qué?», «¿cuál?»), que piden decir cuál es la palabra a la que apunta el predicado.</p>
 
       <div class="dialogue">
-        <div class="lang-tag">¿Quién? → respuesta con が</div>
-        <div class="jp-text">A: 「誰<span class="pp pp-ga">が</span>電話した？」— B: 「田中さん<span class="pp pp-ga">が</span>電話した。」</div>
+        <div class="lang-tag">¿Quién? → respuesta con <span lang="ja">が</span></div>
+        <div class="jp-text">A: <span lang="ja">「誰</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">電話した？」</span>— B: <span lang="ja">「田中さん</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">電話した。」</span></div>
         <div class="es-text">A: ¿Quién llamó? — B: Fue Tanaka quien llamó. (identificación del agente)</div>
       </div>
 
       <div class="dialogue">
-        <div class="lang-tag">¿Qué ocurrió? → primera aparición del evento con が</div>
-        <div class="jp-text">地震<span class="pp pp-ga">が</span>あった。</div>
+        <div class="lang-tag">¿Qué ocurrió? → primera aparición del evento con <span lang="ja">が</span></div>
+        <div class="jp-text"><span lang="ja">地震</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">あった。</span></div>
         <div class="es-text">Hubo un terremoto. (un hecho que se anuncia)</div>
       </div>
 
       <div class="dialogue">
-        <div class="lang-tag">¿Cuál? → が identifica el elemento del predicado</div>
-        <div class="jp-text">A: 「どれ<span class="pp pp-ga">が</span>一番安いですか？」— B: 「これ<span class="pp pp-ga">が</span>一番安いです。」</div>
+        <div class="lang-tag">¿Cuál? → <span lang="ja">が</span> identifica el elemento del predicado</div>
+        <div class="jp-text">A: <span lang="ja">「どれ</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">一番安いですか？」</span>— B: <span lang="ja">「これ</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">一番安いです。」</span></div>
         <div class="es-text">A: ¿Cuál es el más barato? — B: Este es el más barato.</div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">が の識別性 — por qué la traducción cambia con が</div>
-        <p>La carga identificativa de <span class="pp pp-ga">が</span> produce una diferencia de matiz que el español no puede marcar morfológicamente. Compara:</p>
-        <p style="margin:0.4rem 0"><span style="font-family:'Noto Sans JP';font-weight:500">田中さん<span class="pp pp-wa" style="font-family:'Noto Sans JP'">は</span>来た。</span> → <em>Tanaka vino.</em> (neutro; Tanaka es el tópico, y de él se dice que vino)</p>
-        <p style="margin:0.4rem 0 1rem"><span style="font-family:'Noto Sans JP';font-weight:500">田中さん<span class="pp pp-ga" style="font-family:'Noto Sans JP'">が</span>来た。</span> → <em>Fue Tanaka quien vino.</em> (identificativo; de entre los que podrían venir, es Tanaka el que llegó)</p>
-        <p style="margin-bottom:0">Este matiz aparece en ciertos contextos; no es lo que define a <span class="pp pp-ga">が</span>. Lo básico es que <span class="pp pp-ga">が</span> marca el <em>complemento nominativo</em>, y por eso la Guía 1 lo llama así y no «sujeto». Con <span style="font-family:'Noto Sans JP';font-weight:500">田中さんが来た</span>, la situación pide saber quién vino, y <span class="pp pp-ga">が</span> hace que se lea como «fue Tanaka».</p>
+        <div class="explain-title"><span lang="ja">が</span> <span lang="ja">の識別性</span> — por qué la traducción cambia con <span lang="ja">が</span></div>
+        <p>La carga identificativa de <span class="pp pp-ga" lang="ja">が</span> produce una diferencia de matiz que el español no puede marcar morfológicamente. Compara:</p>
+        <p style="margin:0.4rem 0"><span style="font-family:'Noto Sans JP';font-weight:500"><span lang="ja">田中さん</span><span class="pp pp-wa" style="font-family:'Noto Sans JP'" lang="ja">は</span><span lang="ja">来た。</span></span> → <em>Tanaka vino.</em> (neutro; Tanaka es el tópico, y de él se dice que vino)</p>
+        <p style="margin:0.4rem 0 1rem"><span style="font-family:'Noto Sans JP';font-weight:500"><span lang="ja">田中さん</span><span class="pp pp-ga" style="font-family:'Noto Sans JP'" lang="ja">が</span><span lang="ja">来た。</span></span> → <em>Fue Tanaka quien vino.</em> (identificativo; de entre los que podrían venir, es Tanaka el que llegó)</p>
+        <p style="margin-bottom:0">Este matiz aparece en ciertos contextos; no es lo que define a <span class="pp pp-ga" lang="ja">が</span>. Lo básico es que <span class="pp pp-ga" lang="ja">が</span> marca el <em>complemento nominativo</em>, y por eso la Guía 1 lo llama así y no «sujeto». Con <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">田中さんが来た</span>, la situación pide saber quién vino, y <span class="pp pp-ga" lang="ja">が</span> hace que se lea como «fue Tanaka».</p>
       </div>
     </div>
 
     <!-- が de identificación exhaustiva -->
     <div class="case-card reveal">
-      <div class="case-label">が de identificación exhaustiva — «el único que satisface la condición»</div>
-      <h4>が como resultado de búsqueda o comparación</h4>
-      <p>Un segundo uso de <span class="pp pp-ga">が</span> aparece cuando hay un conjunto de candidatos y se identifica <em>cuál de ellos</em> cumple una condición. Este uso se explica con detalle en la Guía 1 con el ejemplo del bolígrafo. Aquí añadimos el patrón general.</p>
-      <p>Las condiciones necesarias son tres: (1) existe un conjunto de alternativas, (2) se ha planteado una condición o propiedad buscada, (3) が señala el elemento que la satisface. Sin estas condiciones, が de identificación no es natural.</p>
+      <div class="case-label"><span lang="ja">が</span> de identificación exhaustiva — «el único que satisface la condición»</div>
+      <h4><span lang="ja">が</span> como resultado de búsqueda o comparación</h4>
+      <p>Un segundo uso de <span class="pp pp-ga" lang="ja">が</span> aparece cuando hay un conjunto de candidatos y se identifica <em>cuál de ellos</em> cumple una condición. Este uso se explica con detalle en la Guía 1 con el ejemplo del bolígrafo. Aquí añadimos el patrón general.</p>
+      <p>Las condiciones necesarias son tres: (1) existe un conjunto de alternativas, (2) se ha planteado una condición o propiedad buscada, (3) <span lang="ja">が</span> señala el elemento que la satisface. Sin estas condiciones, <span lang="ja">が</span> de identificación no es natural.</p>
 
       <div class="dialogue">
         <div class="lang-tag">Identificación de la persona responsable de una tarea</div>
-        <div class="jp-text">A: 「この仕事、誰ができる？」— B: 「花子さん<span class="pp pp-ga">が</span>できる。」</div>
+        <div class="jp-text">A: <span lang="ja">「この仕事、誰ができる？」</span>— B: <span lang="ja">「花子さん</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">できる。」</span></div>
         <div class="es-text">A: ¿Quién puede hacer este trabajo? — B: Hanako es quien puede. (de los candidatos, ella)</div>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Conclusión tras proceso de selección</div>
-        <div class="jp-text">やっぱり、これ<span class="pp pp-ga">が</span>いい。</div>
+        <div class="jp-text"><span lang="ja">やっぱり、これ</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">いい。</span></div>
         <div class="es-text">Al final, este es el que me gusta. (de todas las opciones vistas, este)</div>
       </div>
 
       <div class="explain">
-        <div class="explain-title">が de identificación vs. は de tópico con predicado declarativo</div>
-        <p>La diferencia se vuelve muy visible con el declarativo だ (se analiza en detalle en la sección 8). En resumen: <span style="font-family:'Noto Sans JP';font-weight:500">Xは山田だ</span> establece X como tópico y dice que es Yamada; <span style="font-family:'Noto Sans JP';font-weight:500">Xが山田だ</span> identifica X como el que resulta ser Yamada en un proceso de determinación.</p>
+        <div class="explain-title"><span lang="ja">が</span> de identificación vs. <span lang="ja">は</span> de tópico con predicado declarativo</div>
+        <p>La diferencia se vuelve muy visible con el declarativo <span lang="ja">だ</span> (se analiza en detalle en la sección 8). En resumen: <span style="font-family:'Noto Sans JP';font-weight:500">X<span lang="ja">は山田だ</span></span> establece X como tópico y dice que es Yamada; <span style="font-family:'Noto Sans JP';font-weight:500">X<span lang="ja">が山田だ</span></span> identifica X como el que resulta ser Yamada en un proceso de determinación.</p>
         <p style="margin-bottom:0">En español, la identificación exhaustiva se expresa a menudo con énfasis prosódico («Quien es el culpable es YAMADA»), con oraciones hendidas («Es Yamada quien…») o con pronombres de identificación («El que lo hizo fue él»).</p>
       </div>
     </div>
@@ -822,17 +822,17 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">05</div>
-      <div class="sec-badge"><span class="pp pp-ga">が</span></div>
-      <h2 class="sec-title">が en cláusulas subordinadas</h2>
-      <p class="sec-lead">は opera a nivel del discurso completo y no suele aparecer dentro de las cláusulas subordinadas que se integran en la frase principal. En esa posición, が es lo normal.</p>
+      <div class="sec-badge"><span class="pp pp-ga" lang="ja">が</span></div>
+      <h2 class="sec-title"><span lang="ja">が</span> en cláusulas subordinadas</h2>
+      <p class="sec-lead"><span lang="ja">は</span> opera a nivel del discurso completo y no suele aparecer dentro de las cláusulas subordinadas que se integran en la frase principal. En esa posición, <span lang="ja">が</span> es lo normal.</p>
     </div>
 
     <div class="reveal">
-      <p>En la oración principal, el hablante elige entre <span class="pp pp-wa">は</span> y <span class="pp pp-ga">が</span> según la organización informativa del discurso. Pero dentro de una cláusula subordinada muy integrada en la frase principal (relativa, condicional, temporal, nominalizada), esa elección casi deja de estar disponible: <span class="pp pp-wa">は</span> opera a nivel del enunciado completo y no suele aparecer en el interior de una cláusula así. El marcador que aparece en esa posición es <span class="pp pp-ga">が</span>.</p>
+      <p>En la oración principal, el hablante elige entre <span class="pp pp-wa" lang="ja">は</span> y <span class="pp pp-ga" lang="ja">が</span> según la organización informativa del discurso. Pero dentro de una cláusula subordinada muy integrada en la frase principal (relativa, condicional, temporal, nominalizada), esa elección casi deja de estar disponible: <span class="pp pp-wa" lang="ja">は</span> opera a nivel del enunciado completo y no suele aparecer en el interior de una cláusula así. El marcador que aparece en esa posición es <span class="pp pp-ga" lang="ja">が</span>.</p>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">が en cláusulas subordinadas integradas — は no aparece</div>
+      <div class="case-label"><span lang="ja">が</span> en cláusulas subordinadas integradas — <span lang="ja">は</span> no aparece</div>
       <h4></h4>
 
       <div class="table-wrap">
@@ -840,39 +840,39 @@
           <thead>
             <tr>
               <th>Tipo de cláusula</th>
-              <th>Con が — correcto</th>
-              <th>Con は — no aparece</th>
+              <th>Con <span lang="ja">が</span> — correcto</th>
+              <th>Con <span lang="ja">は</span> — no aparece</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td class="row-label">Relativa</td>
-              <td class="jp-c">田中さん<span class="pp pp-ga">が</span>書いた手紙</td>
-              <td class="ng-c">*田中さんは書いた手紙</td>
+              <td class="jp-c"><span lang="ja">田中さん</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">書いた手紙</span></td>
+              <td class="ng-c" lang="ja">*田中さんは書いた手紙</td>
             </tr>
             <tr>
               <td class="row-label">Condicional</td>
-              <td class="jp-c">雨<span class="pp pp-ga">が</span>降ったら、中止します。</td>
-              <td class="ng-c">*雨は降ったら、中止します。</td>
+              <td class="jp-c"><span lang="ja">雨</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">降ったら、中止します。</span></td>
+              <td class="ng-c" lang="ja">*雨は降ったら、中止します。</td>
             </tr>
             <tr>
               <td class="row-label">Temporal</td>
-              <td class="jp-c">彼<span class="pp pp-ga">が</span>来たとき、出かけた。</td>
-              <td class="ng-c">*彼は来たとき、出かけた。</td>
+              <td class="jp-c"><span lang="ja">彼</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">来たとき、出かけた。</span></td>
+              <td class="ng-c" lang="ja">*彼は来たとき、出かけた。</td>
             </tr>
             <tr>
-              <td class="row-label">Nominalizada (こと)</td>
-              <td class="jp-c">彼<span class="pp pp-ga">が</span>来ることは知っていた。</td>
-              <td class="ng-c">*彼は来ることは知っていた。</td>
+              <td class="row-label">Nominalizada (<span lang="ja">こと</span>)</td>
+              <td class="jp-c"><span lang="ja">彼</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">来ることは知っていた。</span></td>
+              <td class="ng-c" lang="ja">*彼は来ることは知っていた。</td>
             </tr>
           </tbody>
         </table>
       </div>
 
       <div class="explain">
-        <div class="explain-title">Por qué は no suele aparecer en estas subordinadas</div>
-        <p><span class="pp pp-wa">は</span> actúa sobre la frase completa: pone el tópico del predicado principal. Una cláusula subordinada tiene su propio predicado y su propio «mundo». El tópico de la frase principal no llega hasta allí. Por eso <span class="pp pp-wa">は</span> normalmente no se usa dentro de ese «mundo».</p>
-        <p style="margin-bottom:0"><span class="pp pp-ga">が</span>, en cambio, es un marcador de caso: señala el complemento nominativo del predicado más cercano — el elemento sobre el que ese predicado predica, como se vio en la <a href="#origen" style="color:var(--teal-dark)">sección de origen</a>. Esa función es local a cada predicado, sea este el principal o el de una subordinada, lo que explica que が pueda aparecer en cualquier posición donde haya un predicado que lo requiera.</p>
+        <div class="explain-title">Por qué <span lang="ja">は</span> no suele aparecer en estas subordinadas</div>
+        <p><span class="pp pp-wa" lang="ja">は</span> actúa sobre la frase completa: pone el tópico del predicado principal. Una cláusula subordinada tiene su propio predicado y su propio «mundo». El tópico de la frase principal no llega hasta allí. Por eso <span class="pp pp-wa" lang="ja">は</span> normalmente no se usa dentro de ese «mundo».</p>
+        <p style="margin-bottom:0"><span class="pp pp-ga" lang="ja">が</span>, en cambio, es un marcador de caso: señala el complemento nominativo del predicado más cercano — el elemento sobre el que ese predicado predica, como se vio en la <a href="#origen" style="color:var(--teal-dark)">sección de origen</a>. Esa función es local a cada predicado, sea este el principal o el de una subordinada, lo que explica que <span lang="ja">が</span> pueda aparecer en cualquier posición donde haya un predicado que lo requiera.</p>
       </div>
     </div>
 
@@ -890,10 +890,10 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">06</div>
-      <h2 class="sec-title">が y は: cuatro fenómenos, un sistema
-        <span class="jp" style="font-family:'Noto Serif JP',serif; display:block; font-size:0.55em; margin-top:0.3em; color:var(--teal-dark);">「誰が来る？」「Aは来る？」から見えてくるもの</span>
+      <h2 class="sec-title"><span lang="ja">が</span> y <span lang="ja">は</span>: cuatro fenómenos, un sistema
+        <span class="jp" style="font-family:'Noto Serif JP',serif; display:block; font-size:max(0.55em,14px); margin-top:0.3em; color:var(--teal-dark);"><span lang="ja">「誰が来る？」「</span>A<span lang="ja">は来る？」から見えてくるもの</span></span>
       </h2>
-      <p class="sec-lead">Las preguntas 「誰が来る？」y 「Aは来る？」y sus respuestas posibles e imposibles forman un conjunto de ocho datos que se explican desde una sola diferencia estructural.</p>
+      <p class="sec-lead">Las preguntas <span lang="ja">「誰が来る？」</span>y 「A<span lang="ja">は来る？」</span>y sus respuestas posibles e imposibles forman un conjunto de ocho datos que se explican desde una sola diferencia estructural.</p>
     </div>
 
     <!-- Tabla de datos de partida -->
@@ -908,42 +908,42 @@
         </thead>
         <tbody>
           <tr>
-            <td class="jp-c">誰<span class="pp pp-ga">が</span>来る？</td>
+            <td class="jp-c"><span lang="ja">誰</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">来る？</span></td>
             <td class="ok-c">✓</td>
             <td>Pregunta por el referente del predicado</td>
           </tr>
           <tr>
-            <td class="jp-c"><span style="text-decoration:line-through;text-decoration-color:var(--danger)">誰<span class="pp pp-wa">は</span>来る？</span></td>
+            <td class="jp-c"><span style="text-decoration:line-through;text-decoration-color:var(--danger)"><span lang="ja">誰</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る？</span></span></td>
             <td class="ng-c">✗</td>
-            <td>Agramatical — con 誰 todavía no hay «algo» de lo que hablar</td>
+            <td>Agramatical — con <span lang="ja">誰</span> todavía no hay «algo» de lo que hablar</td>
           </tr>
           <tr>
-            <td class="jp-c">誰が来る？ → A<span class="pp pp-ga">が</span>来る。</td>
+            <td class="jp-c"><span lang="ja">誰が来る？</span> → A<span class="pp pp-ga" lang="ja">が</span><span lang="ja">来る。</span></td>
             <td class="ok-c">✓</td>
             <td>Respuesta directa: llena el hueco referencial</td>
           </tr>
           <tr>
-            <td class="jp-c">誰が来る？ → A<span class="pp pp-wa">は</span>来る。</td>
+            <td class="jp-c"><span lang="ja">誰が来る？</span> → A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る。</span></td>
             <td class="ok-c">✓</td>
             <td>Respuesta con contraste: extrae A del conjunto</td>
           </tr>
           <tr>
-            <td class="jp-c">A<span class="pp pp-wa">は</span>来る？</td>
+            <td class="jp-c">A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る？</span></td>
             <td class="ok-c">✓</td>
             <td>Pregunta sobre el predicado; A ya es identificable</td>
           </tr>
           <tr>
-            <td class="jp-c">Aは来る？ → A<span class="pp pp-wa">は</span>来る。</td>
+            <td class="jp-c">A<span lang="ja">は来る？</span> → A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る。</span></td>
             <td class="ok-c">✓</td>
             <td>Confirma el predicado para A</td>
           </tr>
           <tr>
-            <td class="jp-c">Aは来る？ → A<span class="pp pp-wa">は</span>来ない。</td>
+            <td class="jp-c">A<span lang="ja">は来る？</span> → A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来ない。</span></td>
             <td class="ok-c">✓</td>
             <td>Niega el predicado para A</td>
           </tr>
           <tr>
-            <td class="jp-c">Aは来る？ → <span style="text-decoration:line-through;text-decoration-color:var(--danger)">A<span class="pp pp-ga">が</span>来る。</span></td>
+            <td class="jp-c">A<span lang="ja">は来る？</span> → <span style="text-decoration:line-through;text-decoration-color:var(--danger)">A<span class="pp pp-ga" lang="ja">が</span><span lang="ja">来る。</span></span></td>
             <td class="ng-c">✗</td>
             <td>No funciona como respuesta — no hay hueco referencial abierto</td>
           </tr>
@@ -954,81 +954,81 @@
     <!-- Diferencia estructural de base -->
     <div class="case-card reveal">
       <div class="case-label">La diferencia estructural de base</div>
-      <h4>が y は no operan en el mismo nivel</h4>
-      <p><span class="pp pp-ga">が</span> es una posposición de caso. Marca el <strong>complemento nominativo</strong> del predicado: el elemento que llena el hueco referencial que el predicado deja abierto. Su función es interna a la estructura del predicado. No dice nada sobre el resto del mundo — solo completa la referencia del predicado.</p>
-      <p style="margin-bottom:0"><span class="pp pp-wa">は</span> no es una posposición de caso: no dice qué papel tiene la palabra en la acción. Marca el tópico y tiene dos rasgos. (1) Hablante y oyente entienden a qué se refiere esa palabra, aunque no sepan nada más sobre ella. (2) Entre todas las cosas posibles se toma una, y el predicado se dice solo de esa. Por eso a veces se oye un contraste («esta sí, las demás no»). No es un uso especial de <span class="pp pp-wa">は</span>: es lo que hace siempre. A veces el contraste se nota mucho y a veces casi nada, según la situación.</p>
+      <h4><span lang="ja">が</span> y <span lang="ja">は</span> no operan en el mismo nivel</h4>
+      <p><span class="pp pp-ga" lang="ja">が</span> es una posposición de caso. Marca el <strong>complemento nominativo</strong> del predicado: el elemento que llena el hueco referencial que el predicado deja abierto. Su función es interna a la estructura del predicado. No dice nada sobre el resto del mundo — solo completa la referencia del predicado.</p>
+      <p style="margin-bottom:0"><span class="pp pp-wa" lang="ja">は</span> no es una posposición de caso: no dice qué papel tiene la palabra en la acción. Marca el tópico y tiene dos rasgos. (1) Hablante y oyente entienden a qué se refiere esa palabra, aunque no sepan nada más sobre ella. (2) Entre todas las cosas posibles se toma una, y el predicado se dice solo de esa. Por eso a veces se oye un contraste («esta sí, las demás no»). No es un uso especial de <span class="pp pp-wa" lang="ja">は</span>: es lo que hace siempre. A veces el contraste se nota mucho y a veces casi nada, según la situación.</p>
     </div>
 
     <!-- 誰は来る？ -->
     <div class="case-card accent reveal">
-      <div class="case-label">La prueba más directa: ~~誰は来る？~~</div>
-      <h4>Por qué は no puede combinarse con 誰</h4>
-      <p>La agramaticalidad de <span style="font-family:'Noto Sans JP';font-weight:500;text-decoration:line-through;text-decoration-color:var(--danger)">誰は来る？</span> no es un accidente: es la demostración más directa de cómo funciona は.</p>
-      <p>誰 es una pregunta: el hablante todavía no tiene a nadie en mente. Para usar は, los dos tienen que entender de qué se habla: tiene que haber «algo sobre lo que hablar». Con 誰 todavía no hay ese «algo». Por eso 誰は来る？ no funciona.</p>
-      <p style="margin-bottom:0"><span class="pp pp-ga">が</span>, en cambio, sí se puede usar con 誰. Su trabajo es marcar el complemento nominativo, no dar por entendido quién es. Preguntar 「誰が来る？」es preguntar quién viene. <span class="pp pp-ga">が</span> no da nada por entendido: pregunta.</p>
+      <div class="case-label">La prueba más directa: ~~<span lang="ja">誰は来る？</span>~~</div>
+      <h4>Por qué <span lang="ja">は</span> no puede combinarse con <span lang="ja">誰</span></h4>
+      <p>La agramaticalidad de <span style="font-family:'Noto Sans JP';font-weight:500;text-decoration:line-through;text-decoration-color:var(--danger)" lang="ja">誰は来る？</span> no es un accidente: es la demostración más directa de cómo funciona <span lang="ja">は</span>.</p>
+      <p><span lang="ja">誰</span> es una pregunta: el hablante todavía no tiene a nadie en mente. Para usar <span lang="ja">は</span>, los dos tienen que entender de qué se habla: tiene que haber «algo sobre lo que hablar». Con <span lang="ja">誰</span> todavía no hay ese «algo». Por eso <span lang="ja">誰は来る？</span> no funciona.</p>
+      <p style="margin-bottom:0"><span class="pp pp-ga" lang="ja">が</span>, en cambio, sí se puede usar con <span lang="ja">誰</span>. Su trabajo es marcar el complemento nominativo, no dar por entendido quién es. Preguntar <span lang="ja">「誰が来る？」</span>es preguntar quién viene. <span class="pp pp-ga" lang="ja">が</span> no da nada por entendido: pregunta.</p>
 
       <div class="explain" style="margin-top:1.2rem;">
         <div class="explain-title">Principio</div>
-        <p style="margin-bottom:0"><span class="pp pp-ga">が</span> puede preguntar quién o qué es: lo busca. <span class="pp pp-wa">は</span> necesita que los dos ya entiendan de qué se habla, y dice algo solo de ese elemento.</p>
+        <p style="margin-bottom:0"><span class="pp pp-ga" lang="ja">が</span> puede preguntar quién o qué es: lo busca. <span class="pp pp-wa" lang="ja">は</span> necesita que los dos ya entiendan de qué se habla, y dice algo solo de ese elemento.</p>
       </div>
     </div>
 
     <!-- 誰が来る？ y sus dos respuestas -->
     <div class="case-card reveal">
-      <div class="case-label">「誰が来る？」— dos respuestas estructuralmente distintas</div>
-      <h4>Aが来る。 vs. Aは来る。</h4>
-      <p>「誰が来る？」abre el hueco nominativo de 来る. Las dos respuestas posibles operan de manera distinta sobre ese hueco.</p>
+      <div class="case-label"><span lang="ja">「誰が来る？」</span>— dos respuestas estructuralmente distintas</div>
+      <h4>A<span lang="ja">が来る。</span> vs. A<span lang="ja">は来る。</span></h4>
+      <p><span lang="ja">「誰が来る？」</span>abre el hueco nominativo de <span lang="ja">来る</span>. Las dos respuestas posibles operan de manera distinta sobre ese hueco.</p>
 
       <div class="sym-pair">
         <div class="sym-card">
-          <span class="jp-t">A<span class="pp pp-ga">が</span>来る。</span>
+          <span class="jp-t">A<span class="pp pp-ga" lang="ja">が</span><span lang="ja">来る。</span></span>
           <span class="es-t">A viene. / Es A quien viene.<br><em>Llena directamente el hueco referencial.<br>No implica nada sobre los demás.</em></span>
         </div>
         <div class="sym-arrow">≠</div>
         <div class="sym-card">
-          <span class="jp-t">A<span class="pp pp-wa">は</span>来る。</span>
+          <span class="jp-t">A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る。</span></span>
           <span class="es-t">A sí viene (los demás, no sabemos).<br><em>Extrae a A del conjunto.<br>Los demás quedan sin pronunciamiento.</em></span>
         </div>
       </div>
 
-      <p>「Aが来る。」responde directamente a 誰が: pone a A donde la pregunta tenía «quién». No dice nada sobre los demás.</p>
-      <p style="margin-bottom:0">「Aは来る。」no responde directamente a 誰が. Toma a A, de quien se está hablando, y dice solo de A que viene. Las demás personas que podrían venir siguen ahí, de fondo, y sobre ellas no se dice nada. Eso es el contraste de <span class="pp pp-wa">は</span>: no es un énfasis añadido, sino lo que ocurre siempre que <span class="pp pp-wa">は</span> dice algo solo del elemento que toma.</p>
+      <p>「A<span lang="ja">が来る。」</span>responde directamente a <span lang="ja">誰が</span>: pone a A donde la pregunta tenía «quién». No dice nada sobre los demás.</p>
+      <p style="margin-bottom:0">「A<span lang="ja">は来る。」</span>no responde directamente a <span lang="ja">誰が</span>. Toma a A, de quien se está hablando, y dice solo de A que viene. Las demás personas que podrían venir siguen ahí, de fondo, y sobre ellas no se dice nada. Eso es el contraste de <span class="pp pp-wa" lang="ja">は</span>: no es un énfasis añadido, sino lo que ocurre siempre que <span class="pp pp-wa" lang="ja">は</span> dice algo solo del elemento que toma.</p>
 
       <div class="explain" style="margin-top:1.2rem;">
-        <div class="explain-title">Cuándo aparece 「Aは来る。」como respuesta a 「誰が来る？」</div>
+        <div class="explain-title">Cuándo aparece 「A<span lang="ja">は来る。」</span>como respuesta a <span lang="ja">「誰が来る？」</span></div>
         <p>El contexto debe justificar la extracción. Tres situaciones típicas:</p>
         <ul style="padding-left:1.4rem; margin:0.4rem 0 0;">
-          <li style="margin-bottom:0.5rem">Hay varias personas en juego y el hablante solo puede confirmar a A: <span style="font-family:'Noto Sans JP';font-weight:500">Aは来る。BとCは分からない。</span></li>
-          <li style="margin-bottom:0.5rem">La pregunta tiene trasfondo de duda («¿vendrá alguien siquiera?»): <span style="font-family:'Noto Sans JP';font-weight:500">Aは来る。</span> funciona como «al menos A sí».</li>
-          <li style="margin-bottom:0">El interlocutor daba por sentado que A no vendría: <span style="font-family:'Noto Sans JP';font-weight:500">Aは来る。</span> corrige esa presuposición.</li>
+          <li style="margin-bottom:0.5rem">Hay varias personas en juego y el hablante solo puede confirmar a A: <span style="font-family:'Noto Sans JP';font-weight:500">A<span lang="ja">は来る。</span>B<span lang="ja">と</span>C<span lang="ja">は分からない。</span></span></li>
+          <li style="margin-bottom:0.5rem">La pregunta tiene trasfondo de duda («¿vendrá alguien siquiera?»): <span style="font-family:'Noto Sans JP';font-weight:500">A<span lang="ja">は来る。</span></span> funciona como «al menos A sí».</li>
+          <li style="margin-bottom:0">El interlocutor daba por sentado que A no vendría: <span style="font-family:'Noto Sans JP';font-weight:500">A<span lang="ja">は来る。</span></span> corrige esa presuposición.</li>
         </ul>
       </div>
     </div>
 
     <!-- Aは来る？ y la imposibilidad de Aが来る。 -->
     <div class="case-card reveal">
-      <div class="case-label">「Aは来る？」— por qué 「Aが来る。」no funciona como respuesta</div>
-      <h4>Cuando el tópico ya está fijado, no hay hueco referencial que が pueda llenar</h4>
-      <p>「Aは来る？」es una pregunta de predicado. Se entiende a quién se refiere A en el contexto. La pregunta no busca al referente de 来る; eso lo marca el tópico は. Lo que se pregunta es: <em>¿se cumple el predicado para A?</em></p>
+      <div class="case-label">「A<span lang="ja">は来る？」</span>— por qué 「A<span lang="ja">が来る。」</span>no funciona como respuesta</div>
+      <h4>Cuando el tópico ya está fijado, no hay hueco referencial que <span lang="ja">が</span> pueda llenar</h4>
+      <p>「A<span lang="ja">は来る？」</span>es una pregunta de predicado. Se entiende a quién se refiere A en el contexto. La pregunta no busca al referente de <span lang="ja">来る</span>; eso lo marca el tópico <span lang="ja">は</span>. Lo que se pregunta es: <em>¿se cumple el predicado para A?</em></p>
 
       <div class="dialogue">
         <div class="lang-tag">Confirmación — el predicado se cumple para A</div>
-        <div class="jp-text">A<span class="pp pp-wa">は</span>来る。</div>
+        <div class="jp-text">A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来る。</span></div>
         <div class="es-text">A (sí) viene. ✓</div>
       </div>
       <div class="dialogue">
         <div class="lang-tag">Negación — el predicado no se cumple para A</div>
-        <div class="jp-text">A<span class="pp pp-wa">は</span>来ない。</div>
+        <div class="jp-text">A<span class="pp pp-wa" lang="ja">は</span><span lang="ja">来ない。</span></div>
         <div class="es-text">A no viene. ✓</div>
       </div>
       <div class="ng-block" style="margin-top:0.9rem;">
         <div class="ng-marker">✗ No funciona como respuesta</div>
-        <p class="jp-text">A<span class="pp pp-ga" style="color:var(--danger); background:#fde8e7; font-family:'Noto Serif JP',serif; font-size:0.92em; font-weight:700; padding:0.05em 0.35em; border-radius:4px;">が</span>来る。</p>
+        <p class="jp-text">A<span class="pp pp-ga" style="color:var(--danger); background:#fde8e7; font-family:'Noto Serif JP',serif; font-size:max(0.92em,14px); font-weight:700; padding:0.05em 0.35em; border-radius:4px;" lang="ja">が</span><span lang="ja">来る。</span></p>
       </div>
 
       <div class="explain" style="margin-top:1rem;">
         <div class="explain-title">La razón es precisa</div>
-        <p style="margin-bottom:0">「Aが来る。」responde a «¿quién viene?». Pero 「Aは来る？」no pregunta quién viene: ya dice de quién se habla (A) y pregunta si viene. Responder con <span class="pp pp-ga">が</span> sería contestar otra pregunta (「誰が来る？」) y no seguir la que <span class="pp pp-wa">は</span> había planteado. No es una irregularidad: es la misma diferencia de siempre. <span class="pp pp-ga">が</span> responde a «¿quién?» o «¿qué?»; <span class="pp pp-wa">は</span> fija de qué se habla.</p>
+        <p style="margin-bottom:0">「A<span lang="ja">が来る。」</span>responde a «¿quién viene?». Pero 「A<span lang="ja">は来る？」</span>no pregunta quién viene: ya dice de quién se habla (A) y pregunta si viene. Responder con <span class="pp pp-ga" lang="ja">が</span> sería contestar otra pregunta (<span lang="ja">「誰が来る？」</span>) y no seguir la que <span class="pp pp-wa" lang="ja">は</span> había planteado. No es una irregularidad: es la misma diferencia de siempre. <span class="pp pp-ga" lang="ja">が</span> responde a «¿quién?» o «¿qué?»; <span class="pp pp-wa" lang="ja">は</span> fija de qué se habla.</p>
       </div>
     </div>
 
@@ -1042,8 +1042,8 @@
           <thead>
             <tr>
               <th></th>
-              <th><span class="pp pp-ga">が</span></th>
-              <th class="col-b" style="background:var(--teal-light); border-bottom-color:var(--teal);"><span class="pp pp-wa">は</span></th>
+              <th><span class="pp pp-ga" lang="ja">が</span></th>
+              <th class="col-b" style="background:var(--teal-light); border-bottom-color:var(--teal);"><span class="pp pp-wa" lang="ja">は</span></th>
             </tr>
           </thead>
           <tbody>
@@ -1063,9 +1063,9 @@
               <td>No es un uso especial: es la consecuencia necesaria de su operación básica. Siempre hay un conjunto de fondo; lo que varía es si resulta contextualmente saliente</td>
             </tr>
             <tr>
-              <td class="row-label">Con 誰</td>
-              <td class="jp-c ok-c">誰が来る？ ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Busca el referente</span></td>
-              <td class="jp-c ng-c">誰は来る？ ✗<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Con 誰 todavía no hay de qué hablar</span></td>
+              <td class="row-label">Con <span lang="ja">誰</span></td>
+              <td class="jp-c ok-c"><span lang="ja">誰が来る？</span> ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Busca el referente</span></td>
+              <td class="jp-c ng-c"><span lang="ja">誰は来る？</span> ✗<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Con <span lang="ja">誰</span> todavía no hay de qué hablar</span></td>
             </tr>
             <tr>
               <td class="row-label">En preguntas</td>
@@ -1073,14 +1073,14 @@
               <td>Presupone el referente; pregunta sobre el predicado</td>
             </tr>
             <tr>
-              <td class="row-label">Como respuesta a 「誰が来る？」</td>
-              <td class="jp-c ok-c">Aが来る。 ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Llena el hueco; sin implicatura</span></td>
-              <td class="jp-c ok-c" style="color:var(--ink)">Aは来る。 ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Extrae A; los demás sin pronunciamiento</span></td>
+              <td class="row-label">Como respuesta a <span lang="ja">「誰が来る？」</span></td>
+              <td class="jp-c ok-c">A<span lang="ja">が来る。</span> ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Llena el hueco; sin implicatura</span></td>
+              <td class="jp-c ok-c" style="color:var(--ink)">A<span lang="ja">は来る。</span> ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Extrae A; los demás sin pronunciamiento</span></td>
             </tr>
             <tr>
-              <td class="row-label">Como respuesta a 「Aは来る？」</td>
-              <td class="jp-c ng-c">Aが来る。 ✗<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">No hay hueco referencial abierto</span></td>
-              <td class="jp-c ok-c" style="color:var(--ink)">Aは来る。/ Aは来ない。 ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Confirma o niega el predicado</span></td>
+              <td class="row-label">Como respuesta a 「A<span lang="ja">は来る？」</span></td>
+              <td class="jp-c ng-c">A<span lang="ja">が来る。</span> ✗<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">No hay hueco referencial abierto</span></td>
+              <td class="jp-c ok-c" style="color:var(--ink)">A<span lang="ja">は来る。</span>/ A<span lang="ja">は来ない。</span> ✓<br><span style="font-style:normal; font-family:inherit; font-size:0.88rem;">Confirma o niega el predicado</span></td>
             </tr>
           </tbody>
         </table>
@@ -1088,7 +1088,7 @@
 
       <div class="explain" style="margin-top:1.4rem;">
         <div class="explain-title">Lo que esto demuestra</div>
-        <p style="margin-bottom:0"><span class="pp pp-ga">が</span> y <span class="pp pp-wa">は</span> no son dos formas del mismo marcador. No se cambian según lo formal que sea la frase ni según el «énfasis». Hacen trabajos distintos: <span class="pp pp-ga">が</span> marca lo que el predicado señala; <span class="pp pp-wa">は</span> dice de qué hablamos. El «contraste» de <span class="pp pp-wa">は</span> no es un uso aparte: sale de lo que <span class="pp pp-wa">は</span> hace siempre. Enseñar que <span class="pp pp-wa">は</span> «es el sujeto», o que <span class="pp pp-ga">が</span> «también puede ser el sujeto», borra justo esta diferencia.</p>
+        <p style="margin-bottom:0"><span class="pp pp-ga" lang="ja">が</span> y <span class="pp pp-wa" lang="ja">は</span> no son dos formas del mismo marcador. No se cambian según lo formal que sea la frase ni según el «énfasis». Hacen trabajos distintos: <span class="pp pp-ga" lang="ja">が</span> marca lo que el predicado señala; <span class="pp pp-wa" lang="ja">は</span> dice de qué hablamos. El «contraste» de <span class="pp pp-wa" lang="ja">は</span> no es un uso aparte: sale de lo que <span class="pp pp-wa" lang="ja">は</span> hace siempre. Enseñar que <span class="pp pp-wa" lang="ja">は</span> «es el sujeto», o que <span class="pp pp-ga" lang="ja">が</span> «también puede ser el sujeto», borra justo esta diferencia.</p>
       </div>
     </div>
 
@@ -1106,33 +1106,33 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">07</div>
-      <h2 class="sec-title">Predicados con dos complementos nominativos: 好きだ, わかる, できる</h2>
-      <p class="sec-lead">Ciertos predicados toman dos argumentos que en japonés pueden llevar は o が de forma intercambiable — solo cambia la organización informativa. Ninguno de los dos es «sujeto» ni «objeto».</p>
+      <h2 class="sec-title">Predicados con dos complementos nominativos: <span lang="ja">好きだ</span>, <span lang="ja">わかる</span>, <span lang="ja">できる</span></h2>
+      <p class="sec-lead">Ciertos predicados toman dos argumentos que en japonés pueden llevar <span lang="ja">は</span> o <span lang="ja">が</span> de forma intercambiable — solo cambia la organización informativa. Ninguno de los dos es «sujeto» ni «objeto».</p>
     </div>
 
     <div class="reveal">
-      <p>En español, verbos como gustar reparten papeles fijos: en «me gusta el pescado», el pescado es el sujeto y «me» es el objeto indirecto. En japonés, predicados parecidos (好きだ, 嫌いだ, 得意だ, 苦手だ, わかる, できる, ほしい, 上手だ…) pueden tener dos complementos nominativos (por ejemplo, la persona y lo que le gusta), y ninguno es «sujeto». Cuál lleva <span class="pp pp-wa">は</span> y cuál lleva <span class="pp pp-ga">が</span> depende de lo que se quiere decir: de qué hablamos (<span class="pp pp-wa">は</span>) y qué se dice de ello (<span class="pp pp-ga">が</span>).</p>
+      <p>En español, verbos como gustar reparten papeles fijos: en «me gusta el pescado», el pescado es el sujeto y «me» es el objeto indirecto. En japonés, predicados parecidos (<span lang="ja">好きだ</span>, <span lang="ja">嫌いだ</span>, <span lang="ja">得意だ</span>, <span lang="ja">苦手だ</span>, <span lang="ja">わかる</span>, <span lang="ja">できる</span>, <span lang="ja">ほしい</span>, <span lang="ja">上手だ</span>…) pueden tener dos complementos nominativos (por ejemplo, la persona y lo que le gusta), y ninguno es «sujeto». Cuál lleva <span class="pp pp-wa" lang="ja">は</span> y cuál lleva <span class="pp pp-ga" lang="ja">が</span> depende de lo que se quiere decir: de qué hablamos (<span class="pp pp-wa" lang="ja">は</span>) y qué se dice de ello (<span class="pp pp-ga" lang="ja">が</span>).</p>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">Dos papeles en la frase: tópico (は) y complemento nominativo (が)</div>
+      <div class="case-label">Dos papeles en la frase: tópico (<span lang="ja">は</span>) y complemento nominativo (<span lang="ja">が</span>)</div>
       <h4>Mismo contenido semántico — diferente organización discursiva</h4>
 
       <div class="dialogue">
         <div class="lang-tag">Contexto: hablando de mí — «yo» es el tópico</div>
-        <div class="jp-text">私<span class="pp pp-wa">は</span>魚<span class="pp pp-ga">が</span>好きだ。</div>
+        <div class="jp-text"><span lang="ja">私</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">魚</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">好きだ。</span></div>
         <div class="es-text">A mí me gusta el pescado. (yo = tópico; pescado = lo que me gusta)</div>
       </div>
 
       <div class="dialogue">
         <div class="lang-tag">Contexto: hablando del pescado — «pescado» es ahora el tópico</div>
-        <div class="jp-text">魚<span class="pp pp-wa">は</span>私<span class="pp pp-ga">が</span>好きだ。</div>
+        <div class="jp-text"><span lang="ja">魚</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">私</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">好きだ。</span></div>
         <div class="es-text">El pescado, a mí me gusta. / En cuanto al pescado, me gusta a mí.</div>
       </div>
 
       <div class="explain">
         <div class="explain-title">La segunda forma no es libre — requiere un tópico ya puesto</div>
-        <p style="margin-bottom:0">La forma <span style="font-family:'Noto Sans JP';font-weight:500">魚は私が好きだ</span> no es una variante libre de <span style="font-family:'Noto Sans JP';font-weight:500">私は魚が好きだ</span>. Requiere que «pescado» haya sido puesto antes como tópico — por ejemplo, en una conversación sobre distintos alimentos donde toca hablar del pescado. Si no existe ese contexto previo, la segunda forma resulta forzada.</p>
+        <p style="margin-bottom:0">La forma <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">魚は私が好きだ</span> no es una variante libre de <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">私は魚が好きだ</span>. Requiere que «pescado» haya sido puesto antes como tópico — por ejemplo, en una conversación sobre distintos alimentos donde toca hablar del pescado. Si no existe ese contexto previo, la segunda forma resulta forzada.</p>
       </div>
     </div>
 
@@ -1151,28 +1151,28 @@
           </thead>
           <tbody>
             <tr>
-              <td class="row-label jp-c">わかる</td>
-              <td class="jp-c">彼女<span class="pp pp-wa">は</span>英語<span class="pp pp-ga">が</span>わかる。</td>
+              <td class="row-label jp-c" lang="ja">わかる</td>
+              <td class="jp-c"><span lang="ja">彼女</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">英語</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">わかる。</span></td>
               <td>Ella entiende inglés.</td>
             </tr>
             <tr>
-              <td class="row-label jp-c">できる</td>
-              <td class="jp-c">彼<span class="pp pp-wa">は</span>料理<span class="pp pp-ga">が</span>できる。</td>
+              <td class="row-label jp-c" lang="ja">できる</td>
+              <td class="jp-c"><span lang="ja">彼</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">料理</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">できる。</span></td>
               <td>Él sabe cocinar.</td>
             </tr>
             <tr>
-              <td class="row-label jp-c">得意だ</td>
-              <td class="jp-c">田中さん<span class="pp pp-wa">は</span>数学<span class="pp pp-ga">が</span>得意だ。</td>
+              <td class="row-label jp-c" lang="ja">得意だ</td>
+              <td class="jp-c"><span lang="ja">田中さん</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">数学</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">得意だ。</span></td>
               <td>A Tanaka se le dan bien las matemáticas.</td>
             </tr>
             <tr>
-              <td class="row-label jp-c">ほしい</td>
-              <td class="jp-c">私<span class="pp pp-wa">は</span>新しい自転車<span class="pp pp-ga">が</span>ほしい。</td>
+              <td class="row-label jp-c" lang="ja">ほしい</td>
+              <td class="jp-c"><span lang="ja">私</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">新しい自転車</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">ほしい。</span></td>
               <td>Quiero una bicicleta nueva.</td>
             </tr>
             <tr>
-              <td class="row-label jp-c">見える</td>
-              <td class="jp-c">ここから富士山<span class="pp pp-ga">が</span>見える。</td>
+              <td class="row-label jp-c" lang="ja">見える</td>
+              <td class="jp-c"><span lang="ja">ここから富士山</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">見える。</span></td>
               <td>Desde aquí se ve el Fuji.</td>
             </tr>
           </tbody>
@@ -1180,8 +1180,8 @@
       </div>
 
       <div class="explain">
-        <div class="explain-title">見える · 聞こえる · 匂う: experiencia espontánea — solo un argumento con が</div>
-        <p style="margin-bottom:0">Los verbos de percepción espontánea (<span style="font-family:'Noto Sans JP';font-weight:500">見える, 聞こえる, 匂う</span>) toman un solo argumento con <span class="pp pp-ga">が</span>: lo que se ve/oye/huele. El experimentante (la persona) normalmente no se verbaliza porque está dado por la situación, o aparece como tópico con <span class="pp pp-wa">は</span>: <span style="font-family:'Noto Sans JP';font-weight:500">私には音が聞こえない</span> (<em>A mí no me llega el sonido</em>). Aquí <span style="font-family:'Noto Sans JP';font-weight:500">には</span> es la combinación de la posposición de dirección に y el realce は.</p>
+        <div class="explain-title"><span lang="ja">見える</span> · <span lang="ja">聞こえる</span> · <span lang="ja">匂う</span>: experiencia espontánea — solo un argumento con <span lang="ja">が</span></div>
+        <p style="margin-bottom:0">Los verbos de percepción espontánea (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">見える, 聞こえる, 匂う</span>) toman un solo argumento con <span class="pp pp-ga" lang="ja">が</span>: lo que se ve/oye/huele. El experimentante (la persona) normalmente no se verbaliza porque está dado por la situación, o aparece como tópico con <span class="pp pp-wa" lang="ja">は</span>: <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">私には音が聞こえない</span> (<em>A mí no me llega el sonido</em>). Aquí <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">には</span> es la combinación de la posposición de dirección <span lang="ja">に</span> y el realce <span lang="ja">は</span>.</p>
       </div>
     </div>
   </div>
@@ -1197,54 +1197,54 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">08</div>
-      <h2 class="sec-title">は vs が con el declarativo だ</h2>
-      <p class="sec-lead">En oraciones con predicado declarativo だ, la elección entre は y が para el primer elemento produce diferencias de significado que no tienen equivalente morfológico en español: predicación neutral vs. identificación restrictiva.</p>
+      <h2 class="sec-title"><span lang="ja">は</span> vs <span lang="ja">が</span> con el declarativo <span lang="ja">だ</span></h2>
+      <p class="sec-lead">En oraciones con predicado declarativo <span lang="ja">だ</span>, la elección entre <span lang="ja">は</span> y <span lang="ja">が</span> para el primer elemento produce diferencias de significado que no tienen equivalente morfológico en español: predicación neutral vs. identificación restrictiva.</p>
     </div>
 
     <div class="case-card reveal">
-      <div class="case-label">Predicación neutral (は) vs. identificación restrictiva (が)</div>
+      <div class="case-label">Predicación neutral (<span lang="ja">は</span>) vs. identificación restrictiva (<span lang="ja">が</span>)</div>
       <h4>La diferencia en un par mínimo</h4>
 
       <div class="sym-pair">
         <div class="sym-card">
-          <span class="jp-t">犯人<span class="pp pp-wa">は</span>山田だ。</span>
+          <span class="jp-t"><span lang="ja">犯人</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">山田だ。</span></span>
           <span class="es-t">El culpable es Yamada.<br><em>(tópico: «del culpable» se dice quién es)</em></span>
         </div>
         <div class="sym-arrow">≠</div>
         <div class="sym-card">
-          <span class="jp-t">犯人<span class="pp pp-ga">が</span>山田だ。</span>
+          <span class="jp-t"><span lang="ja">犯人</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">山田だ。</span></span>
           <span class="es-t">Quien resulta ser el culpable es Yamada.<br><em>(identificación: de los candidatos, este)</em></span>
         </div>
       </div>
 
       <div class="explain">
         <div class="explain-title">¿Cuál es la diferencia en la práctica?</div>
-        <p><span style="font-family:'Noto Sans JP';font-weight:500">犯人は山田だ</span>: el hablante ya sabe de qué se habla (el culpable) y simplemente declara quién es. No hay un conjunto de candidatos que explorar.</p>
-        <p style="margin-bottom:0"><span style="font-family:'Noto Sans JP';font-weight:500">犯人が山田だ</span>: hay un proceso de identificación — de entre varios sospechosos o candidatos posibles, el que resulta ser el culpable es precisamente Yamada. En español esto se expresa con énfasis (<em>«El culpable es YAMADA»</em>), con una oración hendida (<em>«Es Yamada quien es el culpable»</em>), o con verbos de identificación (<em>«Resulta que el culpable es Yamada»</em>).</p>
+        <p><span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">犯人は山田だ</span>: el hablante ya sabe de qué se habla (el culpable) y simplemente declara quién es. No hay un conjunto de candidatos que explorar.</p>
+        <p style="margin-bottom:0"><span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">犯人が山田だ</span>: hay un proceso de identificación — de entre varios sospechosos o candidatos posibles, el que resulta ser el culpable es precisamente Yamada. En español esto se expresa con énfasis (<em>«El culpable es YAMADA»</em>), con una oración hendida (<em>«Es Yamada quien es el culpable»</em>), o con verbos de identificación (<em>«Resulta que el culpable es Yamada»</em>).</p>
       </div>
     </div>
 
     <!-- ウナギ文 -->
     <div class="case-card gold reveal">
-      <div class="case-label">Caso especial — la «oración anguila» (ウナギ文)</div>
-      <h4>私はウナギだ — cuando el tópico no tiene relación directa con lo que se dice</h4>
+      <div class="case-label">Caso especial — la «oración anguila» (<span lang="ja">ウナギ文</span>)</div>
+      <h4><span lang="ja">私はウナギだ</span> — cuando el tópico no tiene relación directa con lo que se dice</h4>
 
       <div class="dialogue">
         <div class="lang-tag">En un restaurante — respuesta a «¿Qué va a pedir?»</div>
-        <div class="jp-text">私<span class="pp pp-wa">は</span>ウナギだ。</div>
+        <div class="jp-text"><span lang="ja">私</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">ウナギだ。</span></div>
         <div class="es-text">Para mí, anguila. / Yo pido anguila.</div>
       </div>
 
       <div class="explain">
         <div class="explain-title">¿Por qué «yo = anguila» funciona?</div>
-        <p>Gramaticalmente, esta oración afirma que «yo soy una anguila», lo cual es biológicamente absurdo. Lo que funciona es el principio de <span class="pp pp-wa">は</span> como tópico: <span style="font-family:'Noto Sans JP';font-weight:500">私は</span> establece «yo» como el marco, y el predicado <span style="font-family:'Noto Sans JP';font-weight:500">ウナギだ</span> expresa lo que <em>corresponde a ese marco en la situación comunicativa concreta</em> del restaurante: <em>«En cuanto a mí, [lo que pido es] anguila.»</em></p>
-        <p style="margin-bottom:0">Esta oración es una demostración clásica de que <span class="pp pp-wa">は</span> no marca sujeto sino tópico. El predicado no dice algo sobre «yo» en sentido existencial — dice algo sobre «yo» como posición dentro del contexto situacional (reparto de pedidos). Si se usara <span class="pp pp-ga">が</span> (<span style="font-family:'Noto Sans JP';font-weight:500">私がウナギだ</span>), la frase diría que «la persona que es la anguila soy yo» — una identificación muy distinta, que podría tener sentido si el camarero lleva la anguila y busca a quién dársela.</p>
+        <p>Gramaticalmente, esta oración afirma que «yo soy una anguila», lo cual es biológicamente absurdo. Lo que funciona es el principio de <span class="pp pp-wa" lang="ja">は</span> como tópico: <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">私は</span> establece «yo» como el marco, y el predicado <span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">ウナギだ</span> expresa lo que <em>corresponde a ese marco en la situación comunicativa concreta</em> del restaurante: <em>«En cuanto a mí, [lo que pido es] anguila.»</em></p>
+        <p style="margin-bottom:0">Esta oración es una demostración clásica de que <span class="pp pp-wa" lang="ja">は</span> no marca sujeto sino tópico. El predicado no dice algo sobre «yo» en sentido existencial — dice algo sobre «yo» como posición dentro del contexto situacional (reparto de pedidos). Si se usara <span class="pp pp-ga" lang="ja">が</span> (<span style="font-family:'Noto Sans JP';font-weight:500" lang="ja">私がウナギだ</span>), la frase diría que «la persona que es la anguila soy yo» — una identificación muy distinta, que podría tener sentido si el camarero lleva la anguila y busca a quién dársela.</p>
       </div>
     </div>
 
     <!-- は vs が final comparison -->
     <div class="case-card reveal">
-      <div class="case-label">Tabla de resumen — は vs が con だ</div>
+      <div class="case-label">Tabla de resumen — <span lang="ja">は</span> vs <span lang="ja">が</span> con <span lang="ja">だ</span></div>
       <h4></h4>
 
       <div class="table-wrap">
@@ -1252,8 +1252,8 @@
           <thead>
             <tr>
               <th>Aspecto</th>
-              <th>X<span class="pp pp-wa">は</span>Yだ</th>
-              <th class="col-b">X<span class="pp pp-ga">が</span>Yだ</th>
+              <th>X<span class="pp pp-wa" lang="ja">は</span>Y<span lang="ja">だ</span></th>
+              <th class="col-b">X<span class="pp pp-ga" lang="ja">が</span>Y<span lang="ja">だ</span></th>
             </tr>
           </thead>
           <tbody>
@@ -1274,8 +1274,8 @@
             </tr>
             <tr>
               <td class="row-label">Ejemplo</td>
-              <td class="jp-c">犯人<span class="pp pp-wa">は</span>山田だ。<br><span style="font-family:inherit;font-size:0.85rem;color:var(--warm-gray)">El culpable es Yamada.</span></td>
-              <td class="jp-c ok-c" style="color:var(--ink)">犯人<span class="pp pp-ga">が</span>山田だ。<br><span style="font-family:inherit;font-size:0.85rem;color:var(--warm-gray)">Quien resultó ser el culpable es Yamada.</span></td>
+              <td class="jp-c"><span lang="ja">犯人</span><span class="pp pp-wa" lang="ja">は</span><span lang="ja">山田だ。</span><br><span style="font-family:inherit;font-size:14px;color:var(--warm-gray)">El culpable es Yamada.</span></td>
+              <td class="jp-c ok-c" style="color:var(--ink)"><span lang="ja">犯人</span><span class="pp pp-ga" lang="ja">が</span><span lang="ja">山田だ。</span><br><span style="font-family:inherit;font-size:14px;color:var(--warm-gray)">Quien resultó ser el culpable es Yamada.</span></td>
             </tr>
           </tbody>
         </table>
@@ -1294,8 +1294,8 @@
   <div class="container">
     <div class="reveal">
       <div class="sec-num">09</div>
-      <h2 class="sec-title">Resumen: は・が al comienzo de la frase</h2>
-      <p class="sec-lead">Al comienzo de la frase puede aparecer は, が o nada — según la función comunicativa. Aquí está la lógica completa.</p>
+      <h2 class="sec-title">Resumen: <span lang="ja">は・が</span> al comienzo de la frase</h2>
+      <p class="sec-lead">Al comienzo de la frase puede aparecer <span lang="ja">は</span>, <span lang="ja">が</span> o nada — según la función comunicativa. Aquí está la lógica completa.</p>
     </div>
 
     <div class="table-wrap reveal">
@@ -1316,13 +1316,13 @@
             <td>—</td>
           </tr>
           <tr>
-            <td><span class="pp pp-wa">は</span></td>
+            <td><span class="pp pp-wa" lang="ja">は</span></td>
             <td>Tópico / contraste</td>
             <td>Los dos entienden de qué se habla (también si es una verdad general), o se contrapone a otro</td>
             <td>«En cuanto a…», «lo que es…», o solo el orden de las palabras y la entonación</td>
           </tr>
           <tr>
-            <td><span class="pp pp-ga">が</span></td>
+            <td><span class="pp pp-ga" lang="ja">が</span></td>
             <td>Complemento nominativo / identificación</td>
             <td>Respuesta a ¿quién?, identificación, cláusula subordinada</td>
             <td>«Es … quien / el que…», o el elemento de una subordinada</td>
@@ -1335,26 +1335,26 @@
       <h3>La pregunta correcta no es «¿qué posposición va como sujeto?»</h3>
       <ol class="steps-list">
         <li><strong>¿Hablante y oyente ya entienden de qué se está hablando?</strong><br>
-          Si esa palabra es el punto de partida que los dos entienden → <span class="pp pp-wa">は</span> (tópico). Si esa palabra completa lo que el predicado deja abierto (por ejemplo, responde a «¿quién?») → <span class="pp pp-ga">が</span>.</li>
+          Si esa palabra es el punto de partida que los dos entienden → <span class="pp pp-wa" lang="ja">は</span> (tópico). Si esa palabra completa lo que el predicado deja abierto (por ejemplo, responde a «¿quién?») → <span class="pp pp-ga" lang="ja">が</span>.</li>
         <li><strong>¿Lo que se quiere señalar es contraste?</strong><br>
-          «Este sí / otro no», «este pero no aquello» → <span class="pp pp-wa">は</span> (contraste). La presuposición de contraste siempre acompaña a は.</li>
+          «Este sí / otro no», «este pero no aquello» → <span class="pp pp-wa" lang="ja">は</span> (contraste). La presuposición de contraste siempre acompaña a <span lang="ja">は</span>.</li>
         <li><strong>¿Se está identificando cuál de varios candidatos cumple una condición?</strong><br>
-          Búsqueda → resultado → identificación → <span class="pp pp-ga">が</span> (identificación exhaustiva).</li>
+          Búsqueda → resultado → identificación → <span class="pp pp-ga" lang="ja">が</span> (identificación exhaustiva).</li>
         <li><strong>¿Está dentro de una cláusula subordinada?</strong><br>
-          Solo <span class="pp pp-ga">が</span>. は no suele aparecer en estas subordinadas.</li>
+          Solo <span class="pp pp-ga" lang="ja">が</span>. <span lang="ja">は</span> no suele aparecer en estas subordinadas.</li>
       </ol>
     </div>
 
     <div class="reveal" style="text-align:center; margin-top:3rem;">
       <p style="color:var(--warm-gray); font-size:0.95rem; margin-bottom:0.5rem;">
-        → <a href="mo.html" style="color:var(--teal-dark); font-weight:600">も — adición e inclusión</a>: el uso de も en posición de は y が, y en negación total.
+        → <a href="mo.html" style="color:var(--teal-dark); font-weight:600"><span lang="ja">も</span> — adición e inclusión</a>: el uso de <span lang="ja">も</span> en posición de <span lang="ja">は</span> y <span lang="ja">が</span>, y en negación total.
       </p>
       <p style="font-family:'Noto Serif JP', serif; font-size:1.3rem; color:var(--teal);">
-        次のステップへ進みましょう。<br>
+        <span lang="ja">次のステップへ進みましょう。</span><br>
         <span style="font-size:0.9rem; color:var(--warm-gray);">Avancemos al siguiente paso.</span>
       </p>
       <p style="color:var(--warm-gray); font-size:0.95rem; margin-bottom:0;">
-        → Guía 3: El núcleo del predicado — las cuatro clases (V, A, Na, N) y el papel del declarativo だ.
+        → Guía 3: El núcleo del predicado — las cuatro clases (V, A, Na, N) y el papel del declarativo <span lang="ja">だ</span>.
       </p>
     </div>
   </div>
@@ -1363,8 +1363,8 @@
 
 <!-- ===== FOOTER ===== -->
 <footer class="site-footer">
-  <p class="footer-title"><a href="../index.html"><strong>日本語 — Japonés para Todos</strong></a></p>
-  <p class="footer-jp">スペイン語話者のための日本語学習サイト</p>
+  <p class="footer-title"><a href="../index.html"><strong><span lang="ja">日本語</span> — Japonés para Todos</strong></a></p>
+  <p class="footer-jp" lang="ja">スペイン語話者のための日本語学習サイト</p>
   <nav class="footer-nav" aria-label="Navegación del pie de página">
     <a href="../index.html">Inicio</a>
     <a href="index.html">Para profes y curiosos</a>

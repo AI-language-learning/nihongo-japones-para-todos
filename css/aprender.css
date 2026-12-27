@@ -6,8 +6,8 @@
   --kaki:#d9480f; --kaki-soft:#fff1e6;
   --mizu:#0b7a80; --mizu-soft:#e3f6f5;
   --sol:#ffd23f; --sol-soft:#fff8d9;
-  --f-es:'Nunito','M PLUS Rounded 1c',system-ui,sans-serif;
-  --f-ja:'M PLUS Rounded 1c','Hiragino Maru Gothic ProN','Hiragino Sans','Noto Sans JP',sans-serif;
+  --f-es:'Nunito','Noto Sans JP',system-ui,sans-serif;
+  --f-ja:'Noto Sans JP','Hiragino Sans','Hiragino Kaku Gothic ProN',sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -248,3 +248,8 @@ body.ver-kata .kc-n{display:none}
 @media (max-width:520px){.mascota{width:60px;height:auto}}
 .p-otravez{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 0 6px}
 .p-otravez p{margin:0;background:#fff;border:2px solid var(--fg);border-radius:18px;padding:6px 14px;font-weight:800}
+/* かなを含む小さい字は 14px 以上（2026-12-27） */
+.v-kj{font-size:max(.88em,14px)}
+.h2-ja{font-size:max(.85rem,14px)}
+.caja-etq{font-size:max(.78rem,14px)}
+.tabla-kana th.fila{padding-left:2px;padding-right:2px}

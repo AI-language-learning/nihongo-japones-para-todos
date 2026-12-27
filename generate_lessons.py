@@ -23,6 +23,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from ja_lang import marcar_ja
 
 DB_FILES = [
     "database/A1/00-cuatro-clases/bloque-0-predicado-core.json",
@@ -239,7 +240,7 @@ UNIDAD_DE_BLOQUE = {u[5]: u for u in UNIDADES if u[5] is not None}
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
               '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
               '<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800'
-              '&family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">\n'
+              '&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">\n'
               '<link rel="stylesheet" href="../css/aprender.css">')
 
 FOOTER = '''<footer class="pie">
@@ -1005,7 +1006,7 @@ def con_onigiri(html, cara="", final=False):
         fin = ('<div class="animo">\n    <img src="../img/onigiri-feliz.svg" width="110" height="115" alt="">\n'
                '    <p class="globo">¡Muy bien! ¿Seguimos?</p>\n  </div>\n\n  ')
         html = html.replace('<nav class="pasos"', fin + '<nav class="pasos"', 1)
-    return html
+    return marcar_ja(html)
 
 
 def generar_esqueleto():
