@@ -187,7 +187,7 @@
         { "núcleo": "日本語", "furigana": "にほんご", "posposición": "が", "función": "nominativo" }
       ],
       "tópico": null, "registro": "informal",
-      "descubrimiento": "日本語が分かる — が, no を. ¿Por qué no 日本語を分かる? Compara con 日本語を勉強する (を). ¿Qué diferencia hay entre 勉強する y 分かる?",
+      "descubrimiento": "日本語が分かる — が, no を. ¿Por qué no *日本語を分かる? Compara con 日本語を勉強する (を). ¿Qué diferencia hay entre 勉強する y 分かる?",
       "sistematización": "分かる es un verbo de estado, no de acción. El estado 'entender' se predica con が marcando lo que se entiende (el japonés). 勉強する es una acción con complemento acusativo → を. La diferencia が/を refleja la diferencia estado/acción.",
       "vocabulario": [
         { "jp": "日本語", "furigana": "にほんご", "es": "japonés (idioma)", "clase": "N", "jlpt": "N5" },
