@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>「あれ」の読み直し</title>
+<style>
+body{font-family:-apple-system,"Hiragino Sans",sans-serif;margin:16px auto;max-width:640px;padding:0 12px;color:#222;line-height:1.7}
+h1{font-size:20px} h2{font-size:18px} label{display:block} input[type=password]{width:100%;box-sizing:border-box;padding:5px}
+.row{display:flex;align-items:center;gap:10px;padding:5px 0;border-top:1px solid #eee}
+.row span{flex:1;font-size:20px} .row small{font-size:14px;color:#666;margin-left:8px} .row label{font-size:14px}
+button{cursor:pointer;padding:6px 16px;border-radius:6px;border:1px solid #888;background:#fff} button.ok{background:#e8f6f1}
+#msg{color:#b00}
+</style></head><body>
+<h1>「あれ」の読み直し（Polly Kazuha）</h1>
+<p>鍵を入れて、▶で聞いて、よければ選びます。どれもだめなら「どれも違う」。最後に「ZIPを保存」。（＼ は、そこで音が下がる印です。）</p>
+<label>Access key ID <input id="ak" type="password" autocomplete="off"></label>
+<label>Secret access key <input id="sk" type="password" autocomplete="off"></label>
+<label>Region <select id="rg"><option>ap-northeast-1</option><option>us-east-1</option><option>us-west-2</option></select></label>
+<p><small>鍵はこのページのメモリにだけ置かれ、保存されません。</small></p>
+<div id="out"></div>
+<p><button id="zip">ZIPを保存</button></p><p id="msg" role="status"></p>
+<script src="https://sdk.amazonaws.com/js/aws-sdk-2.1692.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const ITEMS=[{"w": "あれ", "ro": "are", "path": "kana-go/c5e51d9fa2.mp3", "v": [["1", "ア＼レ（れで下がる）", "<speak><phoneme alphabet=\"x-amazon-pron-kana\" ph=\"ア'レ\">アレ<\/phoneme><\/speak>"]]}];
+const $=id=>document.getElementById(id),cache={},sel={};
+const say=t=>$("msg").textContent=t;
+function make(ssml){if(!$("ak").value||!$("sk").value)return Promise.reject(new Error("先にAWSの鍵を入れてください"));
+ if(!cache[ssml])cache[ssml]=new AWS.Polly({region:$("rg").value,credentials:new AWS.Credentials($("ak").value.trim(),$("sk").value.trim()),maxRetries:8})
+  .synthesizeSpeech({Engine:"neural",LanguageCode:"ja-JP",OutputFormat:"mp3",VoiceId:"Kazuha",TextType:"ssml",Text:ssml,SampleRate:"24000"}).promise()
+  .then(r=>r.AudioStream).catch(e=>{delete cache[ssml];throw e});
+ return cache[ssml];}
+ITEMS.forEach((it,n)=>{const s=document.createElement("section");const h=document.createElement("h2");h.textContent=it.w+"（"+it.ro+"）";s.append(h);
+ const row=(text,val,ssml)=>{const d=document.createElement("div");d.className="row";const l=document.createElement("label");l.style.flex="1";const r=document.createElement("input");r.type="radio";r.name="s"+n;r.onchange=()=>sel[n]=val;l.append(r," "+text);d.append(l);
+  if(ssml){const b=document.createElement("button");b.textContent="▶";b.setAttribute("aria-label",text+"を聞く");b.onclick=async()=>{say("");try{const a=await make(ssml);await new Audio(URL.createObjectURL(new Blob([a],{type:"audio/mpeg"}))).play();b.classList.add("ok")}catch(e){say("エラー: "+(e.message||e))}};d.append(b);}s.append(d);};
+ it.v.forEach(v=>row(v[0]+"．"+v[1],v[2],v[2]));row("どれも違う","NG");$("out").append(s);});
+$("zip").onclick=async()=>{say("");try{const z=new JSZip(),log=[];let n=0;
+ for(const [i,it] of ITEMS.entries()){const s=sel[i];const v=it.v.find(v=>v[2]===s);log.push(it.w+"\t"+(v?v[1]:s==="NG"?"どれも違う":"未選択"));if(v){z.file(it.path,await make(s));n++;}}
+ z.file("seleccion-kana-go3.txt",log.join("\n"));
+ const a=document.createElement("a");a.href=URL.createObjectURL(await z.generateAsync({type:"blob"}));a.download="polly-kana-go3.zip";document.body.append(a);a.click();a.remove();
+ say("ZIPを保存しました（"+n+"語）");}catch(e){say("エラー: "+(e.message||e))}};
+</script></body></html>
